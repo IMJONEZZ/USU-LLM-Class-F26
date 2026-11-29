@@ -23,4 +23,4 @@ check_logs:
 	$(location) run modal app logs vllm-inference
 
 test:
-	$(location) run pytest
+	$(location) run pytest -s

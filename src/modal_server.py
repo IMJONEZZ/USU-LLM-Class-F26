@@ -1,5 +1,4 @@
 import os
-from random import randint
 
 import modal
 
@@ -12,7 +11,10 @@ from src.config import (
     STARTUP_TIMEOUT,
     VLLM_PORT,
 )
+from src.llm import extract_probs, send_request
+from src.prompts import prompt_to_user_message
 from src.schemas import Inputs
+from src.stats import select_best
 
 model_volume = modal.Volume.from_name("base-model-store", create_if_missing=True)
 vllm_cache_vol = modal.Volume.from_name("vllm-cache", create_if_missing=True)
@@ -105,11 +107,16 @@ class Server:
 @app.function(image=inference_image)
 @modal.fastapi_endpoint(method="POST", requires_proxy_auth=True, docs=True)
 def get_idx(inputs: Inputs) -> dict:
-    # from stats import select_best
-    # prompts = prompt_to_user_message(inputs)
-    # probs = send_to_modal(prompts = prompts)
-    # random_int = select_best(probs = probs)
+    prompts = prompt_to_user_message(inputs)
+    all_probs = []
+    for p in prompts:
+        response = send_request(p)
+        probs = extract_probs(response)
+        all_probs.append(probs)
 
-    random_int = randint(0, len(inputs.candidate_questions) - 1)
-
-    return {"best_question": random_int}
+    best_question = select_best(response_probs=all_probs)
+    return {
+        "index": best_question[1],
+        "selected_by": "lowest",
+        "p_selected": best_question[0],
+    }

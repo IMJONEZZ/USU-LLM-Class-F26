@@ -1,5 +1,6 @@
 from dotenv import load_dotenv
 from requests.adapters import HTTPAdapter
+from requests.models import Response
 from urllib3.util.retry import Retry
 
 from src.config import MODAL_URL, VLLM_URL
@@ -10,7 +11,25 @@ import os
 import requests
 
 
-def send_request():
+def extract_logprobs(response: Response) -> dict:
+    top_logprobs = response.json()["choices"][0]["logprobs"]["top_logprobs"][0]
+    token_logprobs = {}
+    for token in top_logprobs:
+        if token.strip().lower() == "yes":
+            token_logprobs["Yes"] = top_logprobs[token]
+        elif token.strip().lower() == "no":
+            token_logprobs["No"] = top_logprobs[token]
+    if not token_logprobs:
+        raise ValueError("LLM did not return tokens 'Yes' or 'No'")
+    else:
+        return token_logprobs
+
+
+def return_text(response: Response) -> str:
+    return response.json()["choices"][0]["text"]
+
+
+def send_request(prompt):
     url = MODAL_URL + VLLM_URL
     retry = Retry(
         total=5, backoff_factor=60, status_forcelist=[503], allowed_methods=["POST"]
@@ -20,9 +39,15 @@ def send_request():
         "Modal-Key": os.environ["MODAL_ID"],
         "Modal-Secret": os.environ["MODAL_SECRET"],
     }
-    body = {"model": "llm", "prompt": "Who is the current president?"}
+    body = {
+        "model": "llm",
+        "prompt": prompt,
+        "max_tokens": 1,
+        "temperature": 0,
+        "logprobs": 5,
+    }
     session = requests.Session()
     session.mount("https://", HTTPAdapter(max_retries=retry))
     response = session.post(url, json=body, headers=headers, timeout=60)
     response.raise_for_status()
-    return response.json()["choices"][0]["text"]
+    return response
