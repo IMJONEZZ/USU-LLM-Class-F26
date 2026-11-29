@@ -105,10 +105,8 @@ class Server:
 @app.function(image=inference_image)
 @modal.fastapi_endpoint(method="POST", requires_proxy_auth=True, docs=True)
 def get_idx(inputs: Inputs) -> dict:
-    # from prompts import create_prompts
     # from stats import select_best
-
-    # prompts = create_prompts(inputs= inputs)
+    # prompts = prompt_to_user_message(inputs)
     # probs = send_to_modal(prompts = prompts)
     # random_int = select_best(probs = probs)
 
