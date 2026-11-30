@@ -1,4 +1,6 @@
 import os
+import secrets
+from pathlib import Path
 
 import modal
 
@@ -9,12 +11,17 @@ from src.config import (
     ROUTING_REGION,
     SCALEDOWN_WINDOW,
     STARTUP_TIMEOUT,
+    VLLM_KEY_FILE,
     VLLM_PORT,
 )
-from src.llm import extract_probs, send_request
+from src.llm import extract_logprobs, send_request
 from src.prompts import prompt_to_user_message
 from src.schemas import Inputs
 from src.stats import select_best
+
+if modal.is_local() and not Path(VLLM_KEY_FILE).exists():
+    Path(VLLM_KEY_FILE).write_text(f"VLLM_API_KEY={secrets.token_urlsafe(32)}\n")
+vllm_secret = modal.Secret.from_dotenv(filename=VLLM_KEY_FILE)
 
 model_volume = modal.Volume.from_name("base-model-store", create_if_missing=True)
 vllm_cache_vol = modal.Volume.from_name("vllm-cache", create_if_missing=True)
@@ -76,7 +83,8 @@ def download_model():
     port=VLLM_PORT,
     routing_region=ROUTING_REGION,
     target_concurrency=2,
-    unauthenticated=False,
+    unauthenticated=True,
+    secrets=[vllm_secret],
 )
 class Server:
     @modal.enter()
@@ -93,6 +101,8 @@ class Server:
             "0.0.0.0",
             "--port",
             str(VLLM_PORT),
+            "--logprobs-mode",
+            "processed_logprobs",
             "--async-scheduling",
             "--enforce-eager",  # help with the cold starts
         ]
@@ -104,14 +114,16 @@ class Server:
         self.process.terminate()
 
 
-@app.function(image=inference_image)
-@modal.fastapi_endpoint(method="POST", requires_proxy_auth=True, docs=True)
+@app.function(image=inference_image, secrets=[vllm_secret])
+@modal.fastapi_endpoint(
+    label="retrieval-ai", method="POST", requires_proxy_auth=True, docs=True
+)
 def get_idx(inputs: Inputs) -> dict:
     prompts = prompt_to_user_message(inputs)
     all_probs = []
     for p in prompts:
         response = send_request(p)
-        probs = extract_probs(response)
+        probs = extract_logprobs(response)
         all_probs.append(probs)
 
     best_question = select_best(response_probs=all_probs)

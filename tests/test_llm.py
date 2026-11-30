@@ -1,8 +1,16 @@
 from unittest.mock import Mock
 
 import pytest
+import requests
+from dotenv import load_dotenv
 
+from src.config import MODAL_URL, VLLM_URL
 from src.llm import extract_logprobs, return_text, send_request
+
+load_dotenv(".env.vllm")
+
+URL = MODAL_URL + VLLM_URL
+BODY = {"model": "llm", "prompt": "The capital of France is", "max_tokens": 1}
 
 
 def test_send_request_returns():
@@ -36,3 +44,18 @@ def test_returns_yes_and_no():
     keys = list(probs.keys())
     assert "No" in keys
     assert "Yes" in keys
+
+
+@pytest.fixture(scope="module")
+def warm_server():
+    send_request("warm up")
+
+
+def test_no_key_is_rejected(warm_server):
+    response = requests.post(URL, json=BODY, timeout=60)
+    assert response.status_code == 401
+
+
+def test_right_key_returns_text(warm_server):
+    text = return_text(send_request("The capital of France is"))
+    assert len(text) > 0

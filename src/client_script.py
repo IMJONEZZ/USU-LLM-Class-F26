@@ -1,3 +1,7 @@
+from dotenv import load_dotenv
+
+load_dotenv()
+
 import json
 import os
 
@@ -5,7 +9,7 @@ import requests
 
 from src.schemas import MCQ, HistoryRecord, Inputs, Question
 
-GATEWAY_URL = "https://madisonbsperry--vllm-inference-get-idx.us-east.modal.run"
+GATEWAY_URL = "https://madisonbsperry--retrieval-ai.us-east.modal.run"
 
 
 def transform_for_api(history_path: str) -> list[HistoryRecord]:
@@ -41,7 +45,7 @@ def transform_for_api(history_path: str) -> list[HistoryRecord]:
     return history
 
 
-def call_api(questions: list[Question], history_path: str):
+def call_api(questions: list[Question], history_path: str) -> int:
 
     history = transform_for_api(history_path)
 
@@ -60,5 +64,5 @@ def call_api(questions: list[Question], history_path: str):
     )
     response.raise_for_status()
 
-    response_idx = response.json()["best_question"]
+    response_idx = response.json()["index"]
     return response_idx

@@ -14,3 +14,4 @@ MODEL_NAME = "unsloth/Llama-3.2-1B"
 MODEL_DIR = Path("/root/.cache/models")
 
 VLLM_URL = "/v1/completions"
+VLLM_KEY_FILE = ".env.vllm"

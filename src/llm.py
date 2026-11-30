@@ -6,9 +6,32 @@ from urllib3.util.retry import Retry
 from src.config import MODAL_URL, VLLM_URL
 
 load_dotenv()
+load_dotenv(".env.vllm")
 import os
 
 import requests
+
+
+def send_request(prompt):
+    url = MODAL_URL + VLLM_URL
+    retry = Retry(
+        total=5, backoff_factor=60, status_forcelist=[503], allowed_methods=["POST"]
+    )
+
+    headers = {"Authorization": f"Bearer {os.environ['VLLM_API_KEY']}"}
+    body = {
+        "model": "llm",
+        "prompt": prompt,
+        "max_tokens": 1,
+        "temperature": 0,
+        "logprobs": 5,
+        "allowed_token_ids": [7566, 2360],
+    }
+    session = requests.Session()
+    session.mount("https://", HTTPAdapter(max_retries=retry))
+    response = session.post(url, json=body, headers=headers, timeout=60)
+    response.raise_for_status()
+    return response
 
 
 def extract_logprobs(response: Response) -> dict:
@@ -27,27 +50,3 @@ def extract_logprobs(response: Response) -> dict:
 
 def return_text(response: Response) -> str:
     return response.json()["choices"][0]["text"]
-
-
-def send_request(prompt):
-    url = MODAL_URL + VLLM_URL
-    retry = Retry(
-        total=5, backoff_factor=60, status_forcelist=[503], allowed_methods=["POST"]
-    )
-
-    headers = {
-        "Modal-Key": os.environ["MODAL_ID"],
-        "Modal-Secret": os.environ["MODAL_SECRET"],
-    }
-    body = {
-        "model": "llm",
-        "prompt": prompt,
-        "max_tokens": 1,
-        "temperature": 0,
-        "logprobs": 5,
-    }
-    session = requests.Session()
-    session.mount("https://", HTTPAdapter(max_retries=retry))
-    response = session.post(url, json=body, headers=headers, timeout=60)
-    response.raise_for_status()
-    return response
