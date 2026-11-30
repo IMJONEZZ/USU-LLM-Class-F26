@@ -13,11 +13,14 @@ from src.config import (
     STARTUP_TIMEOUT,
     VLLM_KEY_FILE,
     VLLM_PORT,
+    MAX_SEQ_LENGTH,
+    ADAPTER_DIR,
 )
 from src.llm import extract_logprobs, send_request
 from src.prompts import prompt_to_user_message
 from src.schemas import Inputs
 from src.stats import select_best
+from src.train import create_train_test_split
 
 if modal.is_local() and not Path(VLLM_KEY_FILE).exists():
     Path(VLLM_KEY_FILE).write_text(f"VLLM_API_KEY={secrets.token_urlsafe(32)}\n")
@@ -132,3 +135,38 @@ def get_idx(inputs: Inputs) -> dict:
         "selected_by": "lowest",
         "p_selected": best_question[0],
     }
+
+
+@app.function(
+    gpu=GPU, image=inference_image, secrets=[modal.Secret.from_name("hf-token")]
+)
+def train_on_gpu():
+    from unsloth import FastLanguageModel
+    from trl import SFTTrainer, SFTConfig
+
+    model, tokenizer = FastLanguageModel.from_pretrained(
+        str(MODEL_DIR / MODEL_NAME), max_seq_length=MAX_SEQ_LENGTH, load_in_4bit=True
+    )
+
+    datasets = create_train_test_split(
+        model_name=str(MODEL_DIR / MODEL_NAME),
+        max_seq_length=MAX_SEQ_LENGTH,
+        load_in_4bit=True,
+    )
+
+    model = FastLanguageModel.get_peft_model(model)
+    trainer = SFTTrainer(
+        model=model,
+        processing_class=tokenizer,
+        train_dataset=datasets["train"],
+        eval_dataset=datasets["eval"],
+        args=SFTConfig(
+            output_dir=f"{ADAPTER_DIR}/checkpoints",
+            learning_rate=2e-4,
+            optim="adamw_8bit",
+            max_length=MAX_SEQ_LENGTH,
+            logging_steps=1,
+            seed=42,
+        ),
+    )
+    trainer.train()
