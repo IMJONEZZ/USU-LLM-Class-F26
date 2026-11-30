@@ -15,3 +15,8 @@ MODEL_DIR = Path("/root/.cache/models")
 
 VLLM_URL = "/v1/completions"
 VLLM_KEY_FILE = ".env.vllm"
+
+
+# training
+MAX_SEQ_LENGTH = 2048
+ADAPTER_DIR = "/adapters"
