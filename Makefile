@@ -7,9 +7,6 @@ add_all:
 	uv run ruff format .
 	git add .
 
-download_onto_volume:
-	$(location) run modal run src/modal_server.py::download_model
-
 deploy_server:
 	$(location) run modal deploy src/modal_server.py
 
@@ -24,3 +21,8 @@ check_logs:
 
 test:
 	$(location) run pytest -s
+
+FUNC ?= train_on_gpu
+
+run_modal_function:
+	$(location) run modal run src/modal_server.py::$(FUNC)

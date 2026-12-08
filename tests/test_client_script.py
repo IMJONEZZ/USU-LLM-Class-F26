@@ -1,5 +1,3 @@
-from pathlib import Path
-
 from src.client_script import call_api, transform_for_api
 from src.schemas import MCQ, Question
 
@@ -15,7 +13,7 @@ GOOD_QUESTION = Question(
     ),
     topic="web apis",
 )
-FAKE_DATA_PATH = Path(__file__).parent.parent / "fake_data.jsonl"
+FAKE_DATA_PATH = "src/fake_data.jsonl"
 
 
 def test_transform_reads_correctly():

@@ -3,7 +3,7 @@ from requests.adapters import HTTPAdapter
 from requests.models import Response
 from urllib3.util.retry import Retry
 
-from src.config import MODAL_URL, VLLM_URL
+from src.config import MODAL_URL, NO_TOKEN_ID, VLLM_URL, YES_TOKEN_ID
 
 load_dotenv()
 load_dotenv(".env.vllm")
@@ -25,7 +25,7 @@ def send_request(prompt):
         "max_tokens": 1,
         "temperature": 0,
         "logprobs": 5,
-        "allowed_token_ids": [7566, 2360],
+        "allowed_token_ids": [YES_TOKEN_ID, NO_TOKEN_ID],
     }
     session = requests.Session()
     session.mount("https://", HTTPAdapter(max_retries=retry))

@@ -1,7 +1,9 @@
-import pytest
-import random
-from src.train import create_train_test_split
 import json
+import random
+
+import pytest
+
+from src.train import create_train_test_split
 
 N_RECORDS = 60
 SKIP_EVERY = 10

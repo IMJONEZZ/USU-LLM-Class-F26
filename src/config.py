@@ -12,6 +12,8 @@ STARTUP_TIMEOUT = 8 * MINUTES
 
 MODEL_NAME = "unsloth/Llama-3.2-1B"
 MODEL_DIR = Path("/root/.cache/models")
+RUNS_DIR = Path("/runs")
+RUN_NAME = "run1"  # use a new name for each run
 
 VLLM_URL = "/v1/completions"
 VLLM_KEY_FILE = ".env.vllm"
@@ -19,4 +21,11 @@ VLLM_KEY_FILE = ".env.vllm"
 
 # training
 MAX_SEQ_LENGTH = 2048
-ADAPTER_DIR = "/adapters"
+DATASET_PATH = "src/fake_data.jsonl"
+HISTORY_SIZE = 5
+
+
+BATCH_SIZE = 5
+
+YES_TOKEN_ID = 7566
+NO_TOKEN_ID = 2360
