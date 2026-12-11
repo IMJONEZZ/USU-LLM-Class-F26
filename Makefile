@@ -14,10 +14,10 @@ trigger_start:
 	$(location) run pytest tests/test_llm.py -s
 
 stop:
-	$(location) run modal app stop vllm-inference --yes
+	$(location) run modal app stop optimized-learning --yes
 
 check_logs:
-	$(location) run modal app logs vllm-inference
+	$(location) run modal app logs optimized-learning
 
 test:
 	$(location) run pytest -s

@@ -15,7 +15,7 @@ import requests
 def send_request(prompt):
     url = MODAL_URL + VLLM_URL
     retry = Retry(
-        total=5, backoff_factor=60, status_forcelist=[503], allowed_methods=["POST"]
+        total=20, backoff_factor=5, status_forcelist=[503], allowed_methods=["POST"]
     )
 
     headers = {"Authorization": f"Bearer {os.environ['VLLM_API_KEY']}"}

@@ -76,7 +76,14 @@ training_image = (
     .env({"HF_XET_HIGH_PERFORMANCE": "1"})
     .add_local_dir("src", remote_path="/root/src")
 )
-app = modal.App("vllm-inference")
+
+mcp_image = (
+    modal.Image.debian_slim(python_version="3.12")
+    .uv_pip_install("fastmcp==4.2.8", "pydantic", "requests", "python-dotenv")
+    .add_local_dir("src", remote_path="/root/src")
+)
+
+app = modal.App("optimized-learning")
 RUNS_IN_PROCESS = 0  # counts train_on_gpu calls in this process
 
 
@@ -143,11 +150,23 @@ class Server:
         self.process.terminate()
 
 
-@app.function(image=inference_image, secrets=[vllm_secret])
-@modal.fastapi_endpoint(
-    label="retrieval-ai", method="POST", requires_proxy_auth=True, docs=True
-)
-def get_idx(inputs: Inputs) -> dict:
+def select_hardest_question(inputs: Inputs) -> dict:
+    """Pick the candidate question the user is least likely to answer correctly.
+
+    Uses the user's answer history to predict, for each candidate question,
+    the chance they answer it correctly. Returns the candidate with the
+    lowest predicted chance.
+
+    Args:
+        inputs: The candidate questions to choose from, and the user's
+            history of past questions, answers, and confidence ratings.
+
+    Returns:
+        A dict with "index" (position of the chosen candidate in
+        candidate_questions), "selected_by" (always "lowest"), and
+        "p_selected" (the predicted chance of a correct answer for that
+        candidate).
+    """
     from src.llm import extract_logprobs, send_request
     from src.prompts import prompt_to_user_message
     from src.stats import select_best
@@ -165,6 +184,22 @@ def get_idx(inputs: Inputs) -> dict:
         "selected_by": "lowest",
         "p_selected": best_question[0],
     }
+
+
+def make_mcp_server():
+    from fastmcp import FastMCP
+
+    mcp = FastMCP("Optimized Learning Server")
+
+    mcp.tool()(select_hardest_question)
+    return mcp
+
+
+@app.function(image=mcp_image, secrets=[vllm_secret])
+@modal.asgi_app(requires_proxy_auth=True)
+def web():
+    mcp = make_mcp_server()
+    return mcp.http_app(transport="streamable-http", stateless_http=True)
 
 
 @app.function(

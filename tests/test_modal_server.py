@@ -7,7 +7,12 @@ import requests
 from dotenv import load_dotenv
 
 from src.config import MODEL_NAME
-from src.modal_server import app, download_original_model, get_idx, models_volume
+from src.modal_server import (
+    app,
+    download_original_model,
+    models_volume,
+    select_hardest_question,
+)
 from src.schemas import MCQ, Inputs, Question
 
 MIN_WEIGHTS_BYTES = (
@@ -80,7 +85,7 @@ def make_question(stem):
     return Question(question=MCQ(stem=stem, key="k", distractors=["a", "b"]), topic="t")
 
 
-def run_get_idx(n_candidates, fake_probs):
+def run_select_hardest_question(n_candidates, fake_probs):
     inputs = Inputs(
         candidate_questions=[make_question(f"q{i}") for i in range(n_candidates)],
         history=[],
@@ -89,7 +94,7 @@ def run_get_idx(n_candidates, fake_probs):
         patch("src.llm.send_request") as send,
         patch("src.llm.extract_logprobs", side_effect=fake_probs),
     ):
-        return get_idx.local(inputs), send
+        return select_hardest_question(inputs), send
 
 
 def test_picks_candidate_least_likely_correct():
@@ -98,18 +103,20 @@ def test_picks_candidate_least_likely_correct():
         {"Yes": -2.0, "No": -0.2},  # least likely correct
         {"Yes": -1.0, "No": -1.0},
     ]
-    result, _ = run_get_idx(3, probs)
+    result, _ = run_select_hardest_question(3, probs)
     assert result["index"] == 1
 
 
 def test_one_request_per_candidate():
     probs = [{"Yes": -1.0, "No": -1.0}] * 4
-    _, send = run_get_idx(4, probs)
+    _, send = run_select_hardest_question(4, probs)
     assert send.call_count == 4
 
 
 def test_result_shape():
-    result, _ = run_get_idx(2, [{"Yes": -1.0, "No": -0.5}, {"Yes": -0.5, "No": -1.0}])
+    result, _ = run_select_hardest_question(
+        2, [{"Yes": -1.0, "No": -0.5}, {"Yes": -0.5, "No": -1.0}]
+    )
     assert set(result) == {"index", "selected_by", "p_selected"}
     assert result["selected_by"] == "lowest"
     assert 0.0 <= result["p_selected"] <= 1.0
@@ -117,9 +124,11 @@ def test_result_shape():
 
 def test_missing_yes_no_raises():
     with pytest.raises(ValueError):
-        run_get_idx(1, ValueError("LLM did not return tokens 'Yes' or 'No'"))
+        run_select_hardest_question(
+            1, ValueError("LLM did not return tokens 'Yes' or 'No'")
+        )
 
 
 def test_no_candidates_raises():
     with pytest.raises(ValueError):
-        run_get_idx(0, [])
+        run_select_hardest_question(0, [])

@@ -2,14 +2,17 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+import asyncio
 import json
 import os
 
-import requests
+from fastmcp import Client
+from fastmcp.client.transports import StreamableHttpTransport
 
 from src.schemas import MCQ, HistoryRecord, Inputs, Question
 
-GATEWAY_URL = "https://madisonbsperry--retrieval-ai.us-east.modal.run"
+MCP_URL = "https://madisonbsperry--optimized-learning-web.us-east.modal.run/mcp"
+TOOL_NAME = "select_hardest_question"
 
 
 def transform_for_api(history_path: str) -> list[HistoryRecord]:
@@ -57,13 +60,12 @@ def call_api(questions: list[Question], history_path: str) -> int:
         "Modal-Secret": os.environ["MODAL_SECRET"],
     }
 
-    response = requests.post(
-        url=GATEWAY_URL,
-        json=question_input.model_dump(mode="json"),
-        headers=headers,
-        timeout=300,
-    )
-    response.raise_for_status()
+    async def call_tool():
+        transport = StreamableHttpTransport(url=MCP_URL, headers=headers)
+        async with Client(transport, timeout=300) as client:
+            return await client.call_tool(
+                TOOL_NAME, {"inputs": question_input.model_dump(mode="json")}
+            )
 
-    response_idx = response.json()["index"]
-    return response_idx
+    result = asyncio.run(call_tool())
+    return result.data["index"]

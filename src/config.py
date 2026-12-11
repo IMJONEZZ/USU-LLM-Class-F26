@@ -1,6 +1,6 @@
 from pathlib import Path
 
-MODAL_URL = "https://madisonbsperry--vllm-inference-server.us-west.modal.direct"
+MODAL_URL = "https://madisonbsperry--optimized-learning-server.us-west.modal.direct"
 
 N_GPU = 1
 MINUTES = 60
