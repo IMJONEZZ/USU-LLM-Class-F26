@@ -1,4 +1,5 @@
 import json
+import math
 import random
 
 import pytest
@@ -48,3 +49,20 @@ def test_rows_are_prompt_completion_pairs(big_history_path):
     assert train.column_names == ["prompt", "completion"]
     assert set(train["completion"]) <= {" Yes", " No"}
     assert all(prompt.endswith("<cr>") for prompt in train["prompt"])
+
+
+def test_time_folds_train_on_the_past_and_validate_on_the_next_chunk(big_history_path):
+    from src.config import TEST_FRAC
+    from src.train import build_examples, time_folds
+
+    examples = build_examples(big_history_path)
+    folds = time_folds(big_history_path, n_folds=5)
+    assert len(folds) == 5
+    for train, val in folds:
+        i = len(train)
+        assert train["prompt"] == [e["prompt"] for e in examples[:i]]
+        assert val["prompt"] == [e["prompt"] for e in examples[i : i + len(val)]]
+    # the last fold ends where the test set begins; test examples are never used
+    last_train, last_val = folds[-1]
+    n_test = math.ceil(TEST_FRAC * len(examples))
+    assert len(last_train) + len(last_val) == len(examples) - n_test

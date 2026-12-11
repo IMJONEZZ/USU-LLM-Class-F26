@@ -1,10 +1,20 @@
+import math
+import time
+
 import pandas as pd
 import torch
 from datasets import Dataset, DatasetDict
 from tqdm import tqdm
+from transformers import AutoTokenizer, TrainerCallback
 
 from src.client_script import transform_for_api
-from src.config import BATCH_SIZE, NO_TOKEN_ID, YES_TOKEN_ID
+from src.config import (
+    BATCH_SIZE,
+    NO_TOKEN_ID,
+    TEST_FRAC,
+    VAL_FRAC,
+    YES_TOKEN_ID,
+)
 from src.prompts import prompt_to_user_message, return_string
 from src.schemas import Inputs, Question
 
@@ -28,20 +38,37 @@ def build_examples(history_path):
     return examples
 
 
-def create_train_test_split(history_path) -> dict:
+def create_train_test_split(history_path) -> DatasetDict:
+    """Oldest examples train, the next ones validate, the newest test."""
     dataset = Dataset.from_list(build_examples(history_path))
-
-    train_temp = dataset.train_test_split(test_size=0.2, seed=42)
-    val_test = train_temp["test"].train_test_split(test_size=0.5, seed=42)
-
-    final_splits = DatasetDict(
+    n = len(dataset)
+    n_test = math.ceil(TEST_FRAC * n)
+    n_val = math.ceil(VAL_FRAC * n)
+    n_train = n - n_val - n_test
+    return DatasetDict(
         {
-            "train": train_temp["train"],
-            "validation": val_test["train"],
-            "test": val_test["test"],
+            "train": dataset.select(range(n_train)),
+            "validation": dataset.select(range(n_train, n_train + n_val)),
+            "test": dataset.select(range(n_train + n_val, n)),
         }
     )
-    return final_splits
+
+
+def time_folds(history_path, n_folds) -> list:
+    """Forward-chaining folds over everything except the test set.
+
+    Fold k trains on all examples before its validation chunk, so a prompt
+    never contains an answer from its own future.
+    """
+    dataset = Dataset.from_list(build_examples(history_path))
+    dev = dataset.select(range(len(dataset) - math.ceil(TEST_FRAC * len(dataset))))
+    chunk = len(dev) // (n_folds + 1)
+    first = len(dev) - n_folds * chunk
+    folds = []
+    for k in range(n_folds):
+        end = first + k * chunk
+        folds.append((dev.select(range(end)), dev.select(range(end, end + chunk))))
+    return folds
 
 
 def evaluate_dataset(dataset, tokenizer, model) -> pd.DataFrame:
@@ -73,3 +100,50 @@ def evaluate_dataset(dataset, tokenizer, model) -> pd.DataFrame:
         }
     )
     return test_results
+
+
+def score_predictions(results: pd.DataFrame) -> dict:
+    """Accuracy, plus precision and recall for Yes (0.0 when undefined)."""
+    tp = int((results.true_yes & results.pred_yes).sum())
+    fp = int((~results.true_yes & results.pred_yes).sum())
+    fn = int((results.true_yes & ~results.pred_yes).sum())
+    return {
+        "n": len(results),
+        "true_yes": int(results.true_yes.sum()),
+        "pred_yes": int(results.pred_yes.sum()),
+        "accuracy": float((results.true_yes == results.pred_yes).mean()),
+        "precision": tp / (tp + fp) if tp + fp else 0.0,
+        "recall": tp / (tp + fn) if tp + fn else 0.0,
+    }
+
+
+class StepTimer(TrainerCallback):
+    """Wall time and peak GPU memory of the optimizer steps, excluding evaluation."""
+
+    def __init__(self):
+        self.times = []
+        self.peak_allocated = 0  # bytes tensors use
+        self.peak_reserved = 0  # bytes the process holds, closer to nvidia-smi
+
+    def on_step_begin(self, args, state, control, **kwargs):
+        torch.cuda.reset_peak_memory_stats()
+        torch.cuda.synchronize()
+        self.start = time.perf_counter()
+
+    def on_step_end(self, args, state, control, **kwargs):
+        torch.cuda.synchronize()
+        self.times.append(time.perf_counter() - self.start)
+        self.peak_allocated = max(
+            self.peak_allocated, torch.cuda.max_memory_allocated()
+        )
+        self.peak_reserved = max(self.peak_reserved, torch.cuda.max_memory_reserved())
+
+
+def compute_max_length(model_path, history_path):
+    """Tokens in the longest prompt + completion, plus 1 for the end token."""
+    tokenizer = AutoTokenizer.from_pretrained(model_path)
+    examples = build_examples(history_path)
+    return (
+        max(len(tokenizer(e["prompt"] + e["completion"]).input_ids) for e in examples)
+        + 1
+    )

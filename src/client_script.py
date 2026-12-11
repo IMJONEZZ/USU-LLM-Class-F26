@@ -17,6 +17,8 @@ def transform_for_api(history_path: str) -> list[HistoryRecord]:
         history = []
         for line in h:
             record = json.loads(line)
+            if record["status"] != "answered":
+                continue  # skipped rows have no answer
 
             key = record["key"]
             answer = record["answer"]
@@ -26,7 +28,6 @@ def transform_for_api(history_path: str) -> list[HistoryRecord]:
                 if option != key
             ]
 
-            skipped = record["status"] != "answered"
             line_history = HistoryRecord(
                 question=MCQ(
                     stem=record["question"],
@@ -37,7 +38,7 @@ def transform_for_api(history_path: str) -> list[HistoryRecord]:
                 response=record["options"][answer],
                 confidence=record["confidence"],
                 correct=record["correct"],
-                skipped=skipped,
+                skipped=False,
                 date=record["ts"],
             )
             history.append(line_history)
