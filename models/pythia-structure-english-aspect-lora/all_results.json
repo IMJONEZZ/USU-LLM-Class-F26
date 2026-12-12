@@ -1,0 +1,13 @@
+{
+    "epoch": 10.0,
+    "loss": 0.00914189126342535,
+    "test_structure_loss": 0.01813465543091297,
+    "test_structure_runtime": 1.4483,
+    "test_structure_samples_per_second": 64.905,
+    "test_structure_steps_per_second": 32.453,
+    "total_flos": 8138939644944384.0,
+    "train_loss": 0.045644033363024736,
+    "train_runtime": 218.5157,
+    "train_samples_per_second": 21.188,
+    "train_steps_per_second": 2.654
+}

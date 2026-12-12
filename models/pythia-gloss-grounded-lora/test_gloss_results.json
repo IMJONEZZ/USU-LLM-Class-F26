@@ -1,0 +1,7 @@
+{
+    "epoch": 4.0,
+    "test_gloss_loss": 0.193179652094841,
+    "test_gloss_runtime": 7.6917,
+    "test_gloss_samples_per_second": 24.312,
+    "test_gloss_steps_per_second": 12.221
+}

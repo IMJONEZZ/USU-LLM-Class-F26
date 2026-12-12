@@ -6,6 +6,25 @@ __pycache__/
 # C extensions
 *.so
 
+marimo_notebooks/
+# GF generated artifacts
+*.gfo
+gf/rgl-install/
+
+# Large local resources, generated grammars, and training checkpoints.
+# The default adapter weights and tokenizers remain available for review.
+/data/dictionary.db*
+/data/wiktionary.jsonl.gz
+/gf/rgl/
+/gf/generated/
+/gf/generated-cache/
+/gf/*.pgf
+/gf_research_snapshot.zip
+/collect_gf_info.py
+/models/**/checkpoint-*/
+/models/**/training_args.bin
+
+
 # Distribution / packaging
 .Python
 build/

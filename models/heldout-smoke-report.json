@@ -1,0 +1,207 @@
+{
+  "vocabulary_audit": {
+    "training_files": [
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/structural_examples/train.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/structural_examples/validation.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/structural_examples/test.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/gloss_examples/train.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/gloss_examples/validation.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/gloss_examples/test.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/lexical_examples/train.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/lexical_examples/validation.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/lexical_examples/test.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/placement_examples/train.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/placement_examples/validation.jsonl",
+      "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/placement_examples/test.jsonl"
+    ],
+    "gloss_prompts_checked": 1584,
+    "gloss_rows_skipped": {
+      "train": {
+        "redirect": 32,
+        "excluded": 0
+      },
+      "validation": {
+        "redirect": 0,
+        "excluded": 0
+      },
+      "test": {
+        "redirect": 0,
+        "excluded": 0
+      }
+    },
+    "overlaps": []
+  },
+  "comparison": {
+    "total": 10,
+    "cases_with_output": 0,
+    "exact_reference_matches": 0,
+    "default_reference_matches": 0,
+    "alternative_only_reference_matches": 0,
+    "cases": [
+      {
+        "id": "oov01",
+        "sentence": "The sailor hugs the dolphin.",
+        "expected_support": "supported",
+        "references": [
+          "El marinero abraza al delfín.",
+          "El marinero abraza el delfín."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "error",
+        "error": "\nLoading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]\nLoading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.13it/s]\nLoading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.26it/s]\nLoading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.96it/s]\n\nLoading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]\nLoading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.60it/s]\nLoading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.26it/s]\n/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.\n  warn_once(FP_FUSION_DEFAULT_WARNING)\nTranslation could not be completed: No Spanish translation for seaman/noun/1\n",
+        "notes": "Animal object; personal a varies with context."
+      },
+      {
+        "id": "oov02",
+        "sentence": "The sculptor chisels the marble.",
+        "expected_support": "supported",
+        "references": [
+          "El escultor cincela el mármol.",
+          "La escultora cincela el mármol."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "missing",
+        "error": null,
+        "notes": "Chisel is a verb, marble is the stone, and the English does not specify the sculptor's gender."
+      },
+      {
+        "id": "oov03",
+        "sentence": "The diver punctures the gasket.",
+        "expected_support": "supported",
+        "references": [
+          "El buzo perfora la junta.",
+          "El buceador perfora la junta."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "missing",
+        "error": null,
+        "notes": "Gasket translation can depend on the device."
+      },
+      {
+        "id": "oov04",
+        "sentence": "The duck bites the snail.",
+        "expected_support": "supported",
+        "references": [
+          "El pato muerde al caracol.",
+          "El pato muerde el caracol."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "missing",
+        "error": null,
+        "notes": "Animal nouns; duck has noun and verb senses."
+      },
+      {
+        "id": "oov05",
+        "sentence": "The astronauts dismantle the telescope.",
+        "expected_support": "supported",
+        "references": [
+          "Los astronautas desmontan el telescopio.",
+          "Las astronautas desmontan el telescopio."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "missing",
+        "error": null,
+        "notes": "Plural subject and agreement; English does not determine gender."
+      },
+      {
+        "id": "oov06",
+        "sentence": "The hunter scares the mole.",
+        "expected_support": "supported",
+        "references": [
+          "El cazador asusta al topo.",
+          "El cazador asusta el topo.",
+          "La cazadora asusta al topo."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "missing",
+        "error": null,
+        "notes": "Mole is intended to mean an animal rather than a skin mark or spy, but context does not entirely exclude a spy."
+      },
+      {
+        "id": "oov07",
+        "sentence": "The plumber does not dismantle the faucet.",
+        "expected_support": "supported",
+        "references": [
+          "El fontanero no desmonta el grifo.",
+          "El plomero no desmonta el grifo.",
+          "El plomero no desmonta la llave."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "missing",
+        "error": null,
+        "notes": "Negation and regional alternatives for plumber and faucet."
+      },
+      {
+        "id": "oov08",
+        "sentence": "The violinist will tune the cello.",
+        "expected_support": "supported",
+        "references": [
+          "El violinista afinará el violonchelo.",
+          "La violinista afinará el violonchelo.",
+          "El violinista afinará el chelo."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "missing",
+        "error": null,
+        "notes": "Future tense and a subject whose gender is unspecified in English."
+      },
+      {
+        "id": "oov09",
+        "sentence": "The sailor disguises the mole.",
+        "expected_support": "supported",
+        "references": [
+          "El marinero disfraza al topo.",
+          "El marinero disfraza al infiltrado."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "missing",
+        "error": null,
+        "notes": "Mole is intended to mean a spy; compare the animal sense in oov06. The sentence alone does not rule out disguising an animal. Spanish topo can also mean either an animal or a spy, so matching that word alone cannot verify the selected English sense."
+      },
+      {
+        "id": "oov10",
+        "sentence": "The sailor hugs the dolphin and the duck bites the snail.",
+        "expected_support": "unsupported",
+        "references": [
+          "El marinero abraza al delfín y el pato muerde al caracol.",
+          "El marinero abraza el delfín y el pato muerde el caracol."
+        ],
+        "predictions": [],
+        "matched_references": [],
+        "exact_reference_match": null,
+        "default_reference_match": null,
+        "status": "missing",
+        "error": null,
+        "notes": "Two coordinated clauses; current structural schema does not represent them. Do not silently drop either clause."
+      }
+    ],
+    "interpretation": "Exact-reference matches are not semantic accuracy: unlisted valid translations, ambiguous senses, and appropriate refusals require human review."
+  }
+}

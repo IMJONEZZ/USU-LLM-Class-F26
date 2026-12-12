@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grounded Translator</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" data-page="translate"><span class="brand-mark">A<span>→</span>Ñ</span><span>Grounded<span class="brand-muted"> / translator</span></span></a>
+      <nav aria-label="Main navigation"><a href="/" data-page="translate">Translate</a><a href="/demo" data-page="demo">Live evaluation</a></nav>
+      <div class="server-status"><span class="status-dot" id="status-dot"></span><div class="status-copy"><span id="status-text">Checking server</span><span id="queue-status" class="queue-status" aria-live="polite"></span></div><button class="quiet" id="start-worker" type="button">Start models</button></div>
+    </header>
+    <main>
+      <section id="translate-page" class="page">
+        <div class="eyebrow"><span class="eyebrow-line"></span> ENGLISH <span class="arrow">→</span> SPANISH</div>
+        <h1>Translate with<br><em>meaning in mind.</em></h1>
+        <p class="intro">English analysis, dictionary grounding, and a Spanish grammar work together. Explore the result and the choices behind it.</p>
+        <form id="translate-form" class="translator-card">
+          <div class="card-top"><label for="sentence">Your sentence</label><span>ENGLISH</span></div>
+          <textarea id="sentence" maxlength="2000" required placeholder="The girl reads the letter."></textarea>
+          <div class="card-footer"><span id="char-count">0 / 2000</span><button class="primary" id="translate-button" type="submit">Translate <span>↗</span></button></div>
+        </form>
+        <div id="translate-message" class="message" role="status" aria-live="polite"></div>
+        <section id="translate-stage-card" class="translation-stages hidden" aria-label="Translation stages"></section>
+        <section id="result" class="result-card hidden" aria-live="polite">
+          <div class="card-top"><span class="label">Translation</span><span>ESPAÑOL</span></div>
+          <div id="source-trace-wrap" class="source-trace-wrap hidden"><span class="trace-label">YOUR SENTENCE · HOVER OR FOCUS A WORD</span><p id="source-trace" class="source-trace"></p></div>
+          <p id="result-text" class="translation"></p>
+          <div id="result-meta" class="result-meta"></div>
+          <div id="alternatives"></div>
+          <details id="analysis-details"><summary>See analysis &amp; decisions <span>＋</span></summary><pre id="analysis"></pre></details>
+        </section>
+        <div class="footnote"><span>01</span><p><strong>About the result</strong><br>Outputs may contain errors or unresolved choices. The models start on demand and unload after a period of inactivity.</p></div>
+      </section>
+      <section id="demo-page" class="page hidden">
+        <div class="eyebrow"><span class="eyebrow-line"></span> HELD-OUT EVALUATION</div>
+        <h1>See the system<br><em>think in real time.</em></h1>
+        <p class="intro">Run the ten held-out sentences through the live pipeline and compare each result with proposed Spanish references.</p>
+        <div class="demo-toolbar"><div><strong>10 sentences</strong><span> Unseen project vocabulary · one at a time</span></div><div><button class="secondary" id="stop-demo" type="button" disabled>Stop after current</button> <button class="primary" id="run-demo" type="button">Run live demo <span>↗</span></button></div></div>
+        <div id="demo-progress" class="message" role="status" aria-live="polite"></div>
+        <div id="demo-cases" class="demo-list"></div>
+        <div class="footnote"><span>02</span><p><strong>Reading the comparison</strong><br>Reference matches ignore capitalization and punctuation, but keep accents. An unmatched translation may still be valid; the references need independent review. A matching sentence does not necessarily establish the intended word sense.</p></div>
+      </section>
+    </main>
+    <footer><span>NEURO-SYMBOLIC TRANSLATION</span><span>LOCAL INFERENCE · EN → ES</span></footer>
+  </div>
+  <dialog id="stage-dialog" class="stage-dialog" aria-labelledby="stage-dialog-title">
+    <div class="dialog-header"><div><span class="trace-label">TRANSLATION STEP</span><h2 id="stage-dialog-title"></h2></div><button id="close-stage-dialog" class="dialog-close" type="button" aria-label="Close details">×</button></div>
+    <p id="stage-dialog-status" class="dialog-status"></p>
+    <div id="stage-dialog-summary" class="dialog-summary"></div>
+    <details open class="dialog-raw"><summary>Full stage data</summary><pre id="stage-dialog-data"></pre></details>
+  </dialog>
+</body>
+</html>

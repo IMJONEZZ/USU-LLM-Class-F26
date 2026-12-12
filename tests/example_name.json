@@ -1,0 +1,32 @@
+{
+  "text": "María reads the letter.",
+  "sentence_type": "statement",
+  "subject": {
+    "text": "María",
+    "proper_name": "María",
+    "determiner": "none",
+    "number": "singular"
+  },
+  "verb": {
+    "text": "reads",
+    "head": {
+      "lemma": "read",
+      "pos": "verb",
+      "sense_id": 0,
+      "entry_id": "58d77ce7b090e87578906eff1b3dd27317d368f39abb7e4e5f3616cdcb324dfc"
+    },
+    "tense": "present",
+    "polarity": "positive"
+  },
+  "object": {
+    "text": "the letter",
+    "head": {
+      "lemma": "letter",
+      "pos": "noun",
+      "sense_id": 1,
+      "entry_id": "996df8df8bd723abea85beca42cfa3c7af39dd9658a2a5c6f6cf98ae2df61825"
+    },
+    "determiner": "definite",
+    "number": "singular"
+  }
+}

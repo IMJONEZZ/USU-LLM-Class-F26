@@ -1,0 +1,7 @@
+{
+    "epoch": 10.0,
+    "test_structure_loss": 0.01813465543091297,
+    "test_structure_runtime": 1.4483,
+    "test_structure_samples_per_second": 64.905,
+    "test_structure_steps_per_second": 32.453
+}

@@ -1,0 +1,34 @@
+{
+  "text": "The girl eats the apple.",
+  "sentence_type": "statement",
+  "subject": {
+    "text": "the girl",
+    "head": {
+      "lemma": "girl",
+      "pos": "noun",
+      "sense_id": 0
+    },
+    "determiner": "definite",
+    "number": "singular"
+  },
+  "verb": {
+    "text": "eats",
+    "head": {
+      "lemma": "eat",
+      "pos": "verb",
+      "sense_id": 0
+    },
+    "tense": "present",
+    "polarity": "positive"
+  },
+  "object": {
+    "text": "the apple",
+    "head": {
+      "lemma": "apple",
+      "pos": "noun",
+      "sense_id": 0
+    },
+    "determiner": "definite",
+    "number": "singular"
+  }
+}

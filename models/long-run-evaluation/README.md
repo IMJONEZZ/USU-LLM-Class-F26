@@ -1,0 +1,27 @@
+# Comparison of longer-trained adapters
+
+The baseline pair is `pythia-structure-english-aspect-lora` and `pythia-gloss-grounded-lora`; the longer-trained pair was `pythia-structure-long-lora` and `pythia-gloss-long-lora`. The longer-trained adapters were removed after this comparison; rerunning their evaluation requires retraining them. Both were evaluated with the same local dictionary, inference code, GPU, constrained greedy decoding and 1024-token generation cap. These are diagnostic results, not an independent estimate of translation quality: the demonstration examples were inspected during development, and the synthetic test splits share templates or vocabulary with training and have not been independently reviewed. Exact labels and references are not exhaustive. The original adapters' precise training-data revisions are not established.
+
+## End-to-end: 10 development/demo sentences
+
+Both pairs were run through `translator.worker`, including the current source constraints, retries, gloss selection, dictionary and GF realization. The baseline returned 4/10 results and the longer-trained pair 5/10. Both matched one of the supplied references on 4/10, allowing case, punctuation and whitespace differences while preserving accents. The additional longer-run result, “él hunde el pinchazo” for “He ducks the jab,” is not a reference match and changes the intended meaning. A non-match is not automatically wrong; this example was manually inspected against the specified boxing context.
+
+The baseline rejected the boxing example because `ducks` was left unrepresented, while the longer structure model produced the labeled structure but its sense choices were wrong. For “The hungry ducks do not bite the snails,” the baseline passed source coverage but chose the medical-urinal sense of `duck`; the longer structure model left `hungry` unrepresented. Both pairs failed on the singular duck case after selecting the medical-urinal meaning. Both failed the dolphin case despite selecting the intended dolphin gloss because the dictionary resolver found no positive overlap. Errors are not interchangeable with incorrect translations, and a successful request is not a correctness judgment.
+
+Compared against assistant-authored gold structures, both pairs matched 6/10 structures exactly and passed coverage on 8/10; one correction and one regression differ between pairs. Exact comparison includes all model fields, so a difference can be a referent label or source span rather than a core subject/verb error. Case-level records including partial stages are in `baseline-pipeline.jsonl` and `long-pipeline.jsonl`.
+
+## Isolated structure: 24 synthetic test examples
+
+A fixed sample of 24 of 94 rows from `data/structural_examples/test.jsonl` was selected using `random.Random(42).sample`. Both structure models processed the same examples with `SemanticAnalyzer`, current source-candidate constraints and coverage retry. A non-generative fixture returned `__uncertain__` for all gloss selections so that gloss-model choices could not affect structural results. Exact structure includes all normalized Pydantic fields and occurrence IDs; a coverage failure is not counted as exact even if a partial output happens to match.
+
+Both models achieved 20/24 exact, 22/24 source-coverage passes and 2/24 analysis errors. All 24 saved structural predictions were identical between the models, including partial predictions for the two failures. See `baseline-structure-test.json` and `long-structure-test.json` for rows and predictions. This is a small sample from a synthetic split, not proof of equivalence.
+
+## Isolated English sense selection
+
+Given identical assistant-authored gold structures for the 10 demo cases, the baseline matched 16/27 listed exact glosses and the longer model 13/27; both had zero generation errors. `sense-comparison.json` contains target-level outputs and selected statuses. Unlisted glosses can still be reasonable; correctness is based on the supplied exact labels, not independent human review.
+
+On all 187 rows in `data/gloss_examples/test.jsonl`, the baseline matched 81/187 labels and the longer model 97/187; no rows were skipped, and neither had generation errors or ambiguous statuses. Of 12 labeled uncertain cases, the baseline abstained correctly on 0 and the longer model on 5; neither abstained on an answerable case. Every baseline label match was also matched by the longer model, with 16 additional matches. Those 16 include eight closely related `organize` examples and four `port` abstention examples, so the count should not be treated as 16 independent improvements. Counts are exact dictionary gloss/uncertainty-marker matches, not independent semantic grading or end-to-end translation accuracy. See `baseline-gloss-test.json` and `long-gloss-test.json` for per-example predictions.
+
+## Interpretation
+
+The longer gloss model improves this synthetic label-based test and learns to abstain on some ambiguous test cases, but performs worse on the inspected demo gloss labels; the same improvements have not been demonstrated on independent natural text. The structure models are tied on the samples tested, and the longer pair does not improve reference-matching end-to-end translations in these ten cases. Neither pair has shown a substantive overall translation improvement on this evidence; keep the baseline as default and assess a new human-reviewed set before deployment decisions.

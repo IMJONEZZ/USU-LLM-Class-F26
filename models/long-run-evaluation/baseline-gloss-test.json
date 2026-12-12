@@ -1,0 +1,2260 @@
+{
+  "total": 187,
+  "skipped": 0,
+  "correct": 81,
+  "accuracy": 0.43315508021390375,
+  "ambiguous": 0,
+  "abstentions": 0,
+  "uncertain_cases": 12,
+  "correct_abstentions": 0,
+  "unnecessary_abstentions": 0,
+  "errors": 0,
+  "results": [
+    {
+      "sentence": "The student solves the problem.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "student",
+        "pos": "noun"
+      },
+      "expected": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "prediction": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The student solves the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "solve",
+        "pos": "verb"
+      },
+      "expected": "To find an answer or solution to a problem or question; to work out.",
+      "prediction": "To find the values of variables that satisfy a system of equations and/or inequalities.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The student solves the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "problem",
+        "pos": "noun"
+      },
+      "expected": "A question to be answered, schoolwork exercise.",
+      "prediction": "A difficulty that has to be resolved or dealt with.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The students solve the problem.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "student",
+        "pos": "noun"
+      },
+      "expected": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "prediction": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The students solve the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "solve",
+        "pos": "verb"
+      },
+      "expected": "To find an answer or solution to a problem or question; to work out.",
+      "prediction": "To find the values of variables that satisfy a system of equations and/or inequalities.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The students solve the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "problem",
+        "pos": "noun"
+      },
+      "expected": "A question to be answered, schoolwork exercise.",
+      "prediction": "A difficulty that has to be resolved or dealt with.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The student solved the problem.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "student",
+        "pos": "noun"
+      },
+      "expected": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "prediction": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The student solved the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "solve",
+        "pos": "verb"
+      },
+      "expected": "To find an answer or solution to a problem or question; to work out.",
+      "prediction": "To find the values of variables that satisfy a system of equations and/or inequalities.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The student solved the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "problem",
+        "pos": "noun"
+      },
+      "expected": "A question to be answered, schoolwork exercise.",
+      "prediction": "A difficulty that has to be resolved or dealt with.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The student does not solve the problem.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "student",
+        "pos": "noun"
+      },
+      "expected": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "prediction": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The student does not solve the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "solve",
+        "pos": "verb"
+      },
+      "expected": "To find an answer or solution to a problem or question; to work out.",
+      "prediction": "To find the values of variables that satisfy a system of equations and/or inequalities.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The student does not solve the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "problem",
+        "pos": "noun"
+      },
+      "expected": "A question to be answered, schoolwork exercise.",
+      "prediction": "A difficulty that has to be resolved or dealt with.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The student did not solve the problem.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "student",
+        "pos": "noun"
+      },
+      "expected": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "prediction": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The student did not solve the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "solve",
+        "pos": "verb"
+      },
+      "expected": "To find an answer or solution to a problem or question; to work out.",
+      "prediction": "To find the values of variables that satisfy a system of equations and/or inequalities.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The student did not solve the problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "problem",
+        "pos": "noun"
+      },
+      "expected": "A question to be answered, schoolwork exercise.",
+      "prediction": "A difficulty that has to be resolved or dealt with.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The students solve the problems.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "student",
+        "pos": "noun"
+      },
+      "expected": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "prediction": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The students solve the problems.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "solve",
+        "pos": "verb"
+      },
+      "expected": "To find an answer or solution to a problem or question; to work out.",
+      "prediction": "To find the values of variables that satisfy a system of equations and/or inequalities.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The students solve the problems.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "problem",
+        "pos": "noun"
+      },
+      "expected": "A question to be answered, schoolwork exercise.",
+      "prediction": "A difficulty that has to be resolved or dealt with.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The clever student solves the problem quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "student",
+        "pos": "noun"
+      },
+      "expected": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "prediction": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The clever student solves the problem quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "clever",
+        "pos": "adjective"
+      },
+      "expected": "Mentally quick and resourceful; skilled at achieving what one wants in a mentally agile and inventive way.",
+      "prediction": "Good-natured; obliging.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The clever student solves the problem quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "solve",
+        "pos": "verb"
+      },
+      "expected": "To find an answer or solution to a problem or question; to work out.",
+      "prediction": "To find the values of variables that satisfy a system of equations and/or inequalities.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The clever student solves the problem quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "problem",
+        "pos": "noun"
+      },
+      "expected": "A question to be answered, schoolwork exercise.",
+      "prediction": "A difficulty that has to be resolved or dealt with.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The clever student solves the problem quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "quickly",
+        "pos": "adverb"
+      },
+      "expected": "Rapidly; with speed; fast; with expedition.",
+      "prediction": "Rapidly; with speed; fast; with expedition.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The student solved a problem.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "student",
+        "pos": "noun"
+      },
+      "expected": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "prediction": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The student solved a problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "solve",
+        "pos": "verb"
+      },
+      "expected": "To find an answer or solution to a problem or question; to work out.",
+      "prediction": "To find the values of variables that satisfy a system of equations and/or inequalities.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The student solved a problem.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "problem",
+        "pos": "noun"
+      },
+      "expected": "A question to be answered, schoolwork exercise.",
+      "prediction": "A difficulty that has to be resolved or dealt with.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The teacher checks the answer.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "teacher",
+        "pos": "noun"
+      },
+      "expected": "A person who teaches, especially one employed in a school; preceptor.",
+      "prediction": "A person who teaches, especially one employed in a school; preceptor.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher checks the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "check",
+        "pos": "verb"
+      },
+      "expected": "To inspect; to examine.",
+      "prediction": "To check out, make sense or prove to be the case after verification or interrogation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The teacher checks the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "answer",
+        "pos": "noun"
+      },
+      "expected": "A response or reply; something said or done in reaction to a statement or question.",
+      "prediction": "A response or reply; something said or done in reaction to a statement or question.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teachers check the answer.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "teacher",
+        "pos": "noun"
+      },
+      "expected": "A person who teaches, especially one employed in a school; preceptor.",
+      "prediction": "A person who teaches, especially one employed in a school; preceptor.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teachers check the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "check",
+        "pos": "verb"
+      },
+      "expected": "To inspect; to examine.",
+      "prediction": "To check out, make sense or prove to be the case after verification or interrogation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The teachers check the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "answer",
+        "pos": "noun"
+      },
+      "expected": "A response or reply; something said or done in reaction to a statement or question.",
+      "prediction": "A response or reply; something said or done in reaction to a statement or question.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher checked the answer.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "teacher",
+        "pos": "noun"
+      },
+      "expected": "A person who teaches, especially one employed in a school; preceptor.",
+      "prediction": "A person who teaches, especially one employed in a school; preceptor.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher checked the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "check",
+        "pos": "verb"
+      },
+      "expected": "To inspect; to examine.",
+      "prediction": "To check out, make sense or prove to be the case after verification or interrogation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The teacher checked the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "answer",
+        "pos": "noun"
+      },
+      "expected": "A response or reply; something said or done in reaction to a statement or question.",
+      "prediction": "A response or reply; something said or done in reaction to a statement or question.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher does not check the answer.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "teacher",
+        "pos": "noun"
+      },
+      "expected": "A person who teaches, especially one employed in a school; preceptor.",
+      "prediction": "A person who teaches, especially one employed in a school; preceptor.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher does not check the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "check",
+        "pos": "verb"
+      },
+      "expected": "To inspect; to examine.",
+      "prediction": "To check out, make sense or prove to be the case after verification or interrogation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The teacher does not check the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "answer",
+        "pos": "noun"
+      },
+      "expected": "A response or reply; something said or done in reaction to a statement or question.",
+      "prediction": "A response or reply; something said or done in reaction to a statement or question.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher did not check the answer.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "teacher",
+        "pos": "noun"
+      },
+      "expected": "A person who teaches, especially one employed in a school; preceptor.",
+      "prediction": "A person who teaches, especially one employed in a school; preceptor.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher did not check the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "check",
+        "pos": "verb"
+      },
+      "expected": "To inspect; to examine.",
+      "prediction": "To check out, make sense or prove to be the case after verification or interrogation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The teacher did not check the answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "answer",
+        "pos": "noun"
+      },
+      "expected": "A response or reply; something said or done in reaction to a statement or question.",
+      "prediction": "A response or reply; something said or done in reaction to a statement or question.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teachers check the answers.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "teacher",
+        "pos": "noun"
+      },
+      "expected": "A person who teaches, especially one employed in a school; preceptor.",
+      "prediction": "A person who teaches, especially one employed in a school; preceptor.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teachers check the answers.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "check",
+        "pos": "verb"
+      },
+      "expected": "To inspect; to examine.",
+      "prediction": "To check out, make sense or prove to be the case after verification or interrogation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The teachers check the answers.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "answer",
+        "pos": "noun"
+      },
+      "expected": "A response or reply; something said or done in reaction to a statement or question.",
+      "prediction": "A response or reply; something said or done in reaction to a statement or question.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The patient teacher checks the answer carefully.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "teacher",
+        "pos": "noun"
+      },
+      "expected": "A person who teaches, especially one employed in a school; preceptor.",
+      "prediction": "A person who teaches, especially one employed in a school; preceptor.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The patient teacher checks the answer carefully.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "patient",
+        "pos": "adjective"
+      },
+      "expected": "Willing to wait if necessary; not losing one's temper while waiting.",
+      "prediction": "Willing to wait if necessary; not losing one's temper while waiting.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The patient teacher checks the answer carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "check",
+        "pos": "verb"
+      },
+      "expected": "To inspect; to examine.",
+      "prediction": "To check out, make sense or prove to be the case after verification or interrogation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The patient teacher checks the answer carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "answer",
+        "pos": "noun"
+      },
+      "expected": "A response or reply; something said or done in reaction to a statement or question.",
+      "prediction": "A response or reply; something said or done in reaction to a statement or question.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The patient teacher checks the answer carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "carefully",
+        "pos": "adverb"
+      },
+      "expected": "With care; attentively, circumspectly.",
+      "prediction": "With care; attentively, circumspectly.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher checked an answer.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "teacher",
+        "pos": "noun"
+      },
+      "expected": "A person who teaches, especially one employed in a school; preceptor.",
+      "prediction": "A person who teaches, especially one employed in a school; preceptor.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher checked an answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "check",
+        "pos": "verb"
+      },
+      "expected": "To inspect; to examine.",
+      "prediction": "To check out, make sense or prove to be the case after verification or interrogation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The teacher checked an answer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "answer",
+        "pos": "noun"
+      },
+      "expected": "A response or reply; something said or done in reaction to a statement or question.",
+      "prediction": "A response or reply; something said or done in reaction to a statement or question.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighter rescues the animal.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "firefighter",
+        "pos": "noun"
+      },
+      "expected": "A person who has been trained to put out fires.",
+      "prediction": "A person who has been trained to put out fires.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighter rescues the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "rescue",
+        "pos": "verb"
+      },
+      "expected": "To save from any violence, danger or evil.",
+      "prediction": "To free or liberate from confinement or other physical restraint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighter rescues the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "animal",
+        "pos": "noun"
+      },
+      "expected": "A multicellular organism of the kingdom Animalia that is usually mobile, with cells that are not encased in a rigid cell wall (distinguishing them from plants and fungi) and derives energy solely from the consumption of other organisms.",
+      "prediction": "A higher animal; an animal related to humans.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighters rescue the animal.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "firefighter",
+        "pos": "noun"
+      },
+      "expected": "A person who has been trained to put out fires.",
+      "prediction": "A person who has been trained to put out fires.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighters rescue the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "rescue",
+        "pos": "verb"
+      },
+      "expected": "To save from any violence, danger or evil.",
+      "prediction": "To free or liberate from confinement or other physical restraint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighters rescue the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "animal",
+        "pos": "noun"
+      },
+      "expected": "A multicellular organism of the kingdom Animalia that is usually mobile, with cells that are not encased in a rigid cell wall (distinguishing them from plants and fungi) and derives energy solely from the consumption of other organisms.",
+      "prediction": "A higher animal; an animal related to humans.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighter rescued the animal.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "firefighter",
+        "pos": "noun"
+      },
+      "expected": "A person who has been trained to put out fires.",
+      "prediction": "A person who has been trained to put out fires.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighter rescued the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "rescue",
+        "pos": "verb"
+      },
+      "expected": "To save from any violence, danger or evil.",
+      "prediction": "To free or liberate from confinement or other physical restraint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighter rescued the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "animal",
+        "pos": "noun"
+      },
+      "expected": "A multicellular organism of the kingdom Animalia that is usually mobile, with cells that are not encased in a rigid cell wall (distinguishing them from plants and fungi) and derives energy solely from the consumption of other organisms.",
+      "prediction": "A higher animal; an animal related to humans.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighter does not rescue the animal.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "firefighter",
+        "pos": "noun"
+      },
+      "expected": "A person who has been trained to put out fires.",
+      "prediction": "A person who has been trained to put out fires.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighter does not rescue the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "rescue",
+        "pos": "verb"
+      },
+      "expected": "To save from any violence, danger or evil.",
+      "prediction": "To free or liberate from confinement or other physical restraint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighter does not rescue the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "animal",
+        "pos": "noun"
+      },
+      "expected": "A multicellular organism of the kingdom Animalia that is usually mobile, with cells that are not encased in a rigid cell wall (distinguishing them from plants and fungi) and derives energy solely from the consumption of other organisms.",
+      "prediction": "A higher animal; an animal related to humans.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighter did not rescue the animal.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "firefighter",
+        "pos": "noun"
+      },
+      "expected": "A person who has been trained to put out fires.",
+      "prediction": "A person who has been trained to put out fires.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighter did not rescue the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "rescue",
+        "pos": "verb"
+      },
+      "expected": "To save from any violence, danger or evil.",
+      "prediction": "To free or liberate from confinement or other physical restraint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighter did not rescue the animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "animal",
+        "pos": "noun"
+      },
+      "expected": "A multicellular organism of the kingdom Animalia that is usually mobile, with cells that are not encased in a rigid cell wall (distinguishing them from plants and fungi) and derives energy solely from the consumption of other organisms.",
+      "prediction": "A higher animal; an animal related to humans.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighters rescue the animals.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "firefighter",
+        "pos": "noun"
+      },
+      "expected": "A person who has been trained to put out fires.",
+      "prediction": "A person who has been trained to put out fires.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighters rescue the animals.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "rescue",
+        "pos": "verb"
+      },
+      "expected": "To save from any violence, danger or evil.",
+      "prediction": "To free or liberate from confinement or other physical restraint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighters rescue the animals.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "animal",
+        "pos": "noun"
+      },
+      "expected": "A multicellular organism of the kingdom Animalia that is usually mobile, with cells that are not encased in a rigid cell wall (distinguishing them from plants and fungi) and derives energy solely from the consumption of other organisms.",
+      "prediction": "A higher animal; an animal related to humans.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The brave firefighter rescues the animal quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "firefighter",
+        "pos": "noun"
+      },
+      "expected": "A person who has been trained to put out fires.",
+      "prediction": "A person who has been trained to put out fires.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The brave firefighter rescues the animal quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "brave",
+        "pos": "adjective"
+      },
+      "expected": "Strong in the face of fear; courageous.",
+      "prediction": "Foolish or unwise.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The brave firefighter rescues the animal quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "rescue",
+        "pos": "verb"
+      },
+      "expected": "To save from any violence, danger or evil.",
+      "prediction": "To free or liberate from confinement or other physical restraint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The brave firefighter rescues the animal quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "animal",
+        "pos": "noun"
+      },
+      "expected": "A multicellular organism of the kingdom Animalia that is usually mobile, with cells that are not encased in a rigid cell wall (distinguishing them from plants and fungi) and derives energy solely from the consumption of other organisms.",
+      "prediction": "A higher animal; an animal related to humans.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The brave firefighter rescues the animal quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "quickly",
+        "pos": "adverb"
+      },
+      "expected": "Rapidly; with speed; fast; with expedition.",
+      "prediction": "Rapidly; with speed; fast; with expedition.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighter rescued an animal.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "firefighter",
+        "pos": "noun"
+      },
+      "expected": "A person who has been trained to put out fires.",
+      "prediction": "A person who has been trained to put out fires.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighter rescued an animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "rescue",
+        "pos": "verb"
+      },
+      "expected": "To save from any violence, danger or evil.",
+      "prediction": "To free or liberate from confinement or other physical restraint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The firefighter rescued an animal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "animal",
+        "pos": "noun"
+      },
+      "expected": "A multicellular organism of the kingdom Animalia that is usually mobile, with cells that are not encased in a rigid cell wall (distinguishing them from plants and fungi) and derives energy solely from the consumption of other organisms.",
+      "prediction": "A higher animal; an animal related to humans.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parent packs the bag.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "parent",
+        "pos": "noun"
+      },
+      "expected": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "prediction": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parent packs the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "pack",
+        "pos": "verb"
+      },
+      "expected": "To put or bring things together in a limited or confined space, especially for storage or transport.",
+      "prediction": "To make up packs, bales, or bundles; to stow articles securely for transportation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parent packs the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bag",
+        "pos": "noun"
+      },
+      "expected": "A container made of leather, plastic, or other material, usually with a handle or handles, in which you carry personal items, or clothes or other things that you need for travelling. Includes shopping bags, schoolbags, suitcases, briefcases, handbags, backpacks, etc.",
+      "prediction": "A sac in animal bodies, containing some fluid or other substance.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parents pack the bag.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "parent",
+        "pos": "noun"
+      },
+      "expected": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "prediction": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parents pack the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "pack",
+        "pos": "verb"
+      },
+      "expected": "To put or bring things together in a limited or confined space, especially for storage or transport.",
+      "prediction": "To make up packs, bales, or bundles; to stow articles securely for transportation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parents pack the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bag",
+        "pos": "noun"
+      },
+      "expected": "A container made of leather, plastic, or other material, usually with a handle or handles, in which you carry personal items, or clothes or other things that you need for travelling. Includes shopping bags, schoolbags, suitcases, briefcases, handbags, backpacks, etc.",
+      "prediction": "A sac in animal bodies, containing some fluid or other substance.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parent packed the bag.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "parent",
+        "pos": "noun"
+      },
+      "expected": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "prediction": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parent packed the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "pack",
+        "pos": "verb"
+      },
+      "expected": "To put or bring things together in a limited or confined space, especially for storage or transport.",
+      "prediction": "To make up packs, bales, or bundles; to stow articles securely for transportation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parent packed the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bag",
+        "pos": "noun"
+      },
+      "expected": "A container made of leather, plastic, or other material, usually with a handle or handles, in which you carry personal items, or clothes or other things that you need for travelling. Includes shopping bags, schoolbags, suitcases, briefcases, handbags, backpacks, etc.",
+      "prediction": "A sac in animal bodies, containing some fluid or other substance.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parent does not pack the bag.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "parent",
+        "pos": "noun"
+      },
+      "expected": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "prediction": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parent does not pack the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "pack",
+        "pos": "verb"
+      },
+      "expected": "To put or bring things together in a limited or confined space, especially for storage or transport.",
+      "prediction": "To make a pack of; to arrange closely and securely in a pack; hence, to place and arrange compactly as in a pack",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parent does not pack the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bag",
+        "pos": "noun"
+      },
+      "expected": "A container made of leather, plastic, or other material, usually with a handle or handles, in which you carry personal items, or clothes or other things that you need for travelling. Includes shopping bags, schoolbags, suitcases, briefcases, handbags, backpacks, etc.",
+      "prediction": "A sac in animal bodies, containing some fluid or other substance.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parent did not pack the bag.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "parent",
+        "pos": "noun"
+      },
+      "expected": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "prediction": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parent did not pack the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "pack",
+        "pos": "verb"
+      },
+      "expected": "To put or bring things together in a limited or confined space, especially for storage or transport.",
+      "prediction": "To fill in the manner of a pack, that is, compactly and securely, as for transportation; hence, to fill closely or to repletion; to stow away within; to cause to be full; to crowd into.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parent did not pack the bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bag",
+        "pos": "noun"
+      },
+      "expected": "A container made of leather, plastic, or other material, usually with a handle or handles, in which you carry personal items, or clothes or other things that you need for travelling. Includes shopping bags, schoolbags, suitcases, briefcases, handbags, backpacks, etc.",
+      "prediction": "A sac in animal bodies, containing some fluid or other substance.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parents pack the bags.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "parent",
+        "pos": "noun"
+      },
+      "expected": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "prediction": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parents pack the bags.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "pack",
+        "pos": "verb"
+      },
+      "expected": "To put or bring things together in a limited or confined space, especially for storage or transport.",
+      "prediction": "To make up packs, bales, or bundles; to stow articles securely for transportation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parents pack the bags.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bag",
+        "pos": "noun"
+      },
+      "expected": "A container made of leather, plastic, or other material, usually with a handle or handles, in which you carry personal items, or clothes or other things that you need for travelling. Includes shopping bags, schoolbags, suitcases, briefcases, handbags, backpacks, etc.",
+      "prediction": "A sac in animal bodies, containing some fluid or other substance.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The busy parent packs the bag quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "parent",
+        "pos": "noun"
+      },
+      "expected": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "prediction": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The busy parent packs the bag quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "busy",
+        "pos": "adjective"
+      },
+      "expected": "Having much work to do; having much to get done.",
+      "prediction": "Having much work to do; having much to get done.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The busy parent packs the bag quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "pack",
+        "pos": "verb"
+      },
+      "expected": "To put or bring things together in a limited or confined space, especially for storage or transport.",
+      "prediction": "To form a compact mass, especially in order for transportation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The busy parent packs the bag quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bag",
+        "pos": "noun"
+      },
+      "expected": "A container made of leather, plastic, or other material, usually with a handle or handles, in which you carry personal items, or clothes or other things that you need for travelling. Includes shopping bags, schoolbags, suitcases, briefcases, handbags, backpacks, etc.",
+      "prediction": "A sac in animal bodies, containing some fluid or other substance.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The busy parent packs the bag quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "quickly",
+        "pos": "adverb"
+      },
+      "expected": "Rapidly; with speed; fast; with expedition.",
+      "prediction": "Rapidly; with speed; fast; with expedition.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parent packed a bag.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "parent",
+        "pos": "noun"
+      },
+      "expected": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "prediction": "A person who raises a child (which they have made, adopted, fostered, taken as their own, etc.).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parent packed a bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "pack",
+        "pos": "verb"
+      },
+      "expected": "To put or bring things together in a limited or confined space, especially for storage or transport.",
+      "prediction": "To make up packs, bales, or bundles; to stow articles securely for transportation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The parent packed a bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bag",
+        "pos": "noun"
+      },
+      "expected": "A container made of leather, plastic, or other material, usually with a handle or handles, in which you carry personal items, or clothes or other things that you need for travelling. Includes shopping bags, schoolbags, suitcases, briefcases, handbags, backpacks, etc.",
+      "prediction": "A sac in animal bodies, containing some fluid or other substance.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist paints the portrait.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "artist",
+        "pos": "noun"
+      },
+      "expected": "A person who creates art.",
+      "prediction": "A person who creates art as an occupation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist paints the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "paint",
+        "pos": "verb"
+      },
+      "expected": "To create (an image) with paints.",
+      "prediction": "To cover (something) with spots of colour, like paint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist paints the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "portrait",
+        "pos": "noun"
+      },
+      "expected": "A painting or other picture of a person, especially the head and shoulders.",
+      "prediction": "A painting or other picture of a person, especially the head and shoulders.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The artists paint the portrait.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "artist",
+        "pos": "noun"
+      },
+      "expected": "A person who creates art.",
+      "prediction": "A person who creates art as an occupation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artists paint the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "paint",
+        "pos": "verb"
+      },
+      "expected": "To create (an image) with paints.",
+      "prediction": "To color one's face by way of beautifying it.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artists paint the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "portrait",
+        "pos": "noun"
+      },
+      "expected": "A painting or other picture of a person, especially the head and shoulders.",
+      "prediction": "A print orientation where the vertical sides are longer than the horizontal sides.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist painted the portrait.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "artist",
+        "pos": "noun"
+      },
+      "expected": "A person who creates art.",
+      "prediction": "A person who creates art as an occupation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist painted the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "paint",
+        "pos": "verb"
+      },
+      "expected": "To create (an image) with paints.",
+      "prediction": "To color one's face by way of beautifying it.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist painted the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "portrait",
+        "pos": "noun"
+      },
+      "expected": "A painting or other picture of a person, especially the head and shoulders.",
+      "prediction": "A painting or other picture of a person, especially the head and shoulders.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The artist does not paint the portrait.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "artist",
+        "pos": "noun"
+      },
+      "expected": "A person who creates art.",
+      "prediction": "A person who creates art as an occupation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist does not paint the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "paint",
+        "pos": "verb"
+      },
+      "expected": "To create (an image) with paints.",
+      "prediction": "To color one's face by way of beautifying it.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist does not paint the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "portrait",
+        "pos": "noun"
+      },
+      "expected": "A painting or other picture of a person, especially the head and shoulders.",
+      "prediction": "A print orientation where the vertical sides are longer than the horizontal sides.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist did not paint the portrait.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "artist",
+        "pos": "noun"
+      },
+      "expected": "A person who creates art.",
+      "prediction": "A person who creates art as an occupation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist did not paint the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "paint",
+        "pos": "verb"
+      },
+      "expected": "To create (an image) with paints.",
+      "prediction": "To color one's face by way of beautifying it.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist did not paint the portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "portrait",
+        "pos": "noun"
+      },
+      "expected": "A painting or other picture of a person, especially the head and shoulders.",
+      "prediction": "A painting or other picture of a person, especially the head and shoulders.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The artists paint the portraits.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "artist",
+        "pos": "noun"
+      },
+      "expected": "A person who creates art.",
+      "prediction": "A person who creates art as an occupation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artists paint the portraits.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "paint",
+        "pos": "verb"
+      },
+      "expected": "To create (an image) with paints.",
+      "prediction": "To cover (something) with spots of colour, like paint.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artists paint the portraits.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "portrait",
+        "pos": "noun"
+      },
+      "expected": "A painting or other picture of a person, especially the head and shoulders.",
+      "prediction": "A painting or other picture of a person, especially the head and shoulders.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The talented artist paints the portrait carefully.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "artist",
+        "pos": "noun"
+      },
+      "expected": "A person who creates art.",
+      "prediction": "A person who creates art as an occupation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The talented artist paints the portrait carefully.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "talented",
+        "pos": "adjective"
+      },
+      "expected": "Endowed with one or more talents.",
+      "prediction": "Endowed with one or more talents.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The talented artist paints the portrait carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "paint",
+        "pos": "verb"
+      },
+      "expected": "To create (an image) with paints.",
+      "prediction": "To color one's face by way of beautifying it.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The talented artist paints the portrait carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "portrait",
+        "pos": "noun"
+      },
+      "expected": "A painting or other picture of a person, especially the head and shoulders.",
+      "prediction": "A painting or other picture of a person, especially the head and shoulders.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The talented artist paints the portrait carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "carefully",
+        "pos": "adverb"
+      },
+      "expected": "With care; attentively, circumspectly.",
+      "prediction": "With care; attentively, circumspectly.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The artist painted a portrait.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "artist",
+        "pos": "noun"
+      },
+      "expected": "A person who creates art.",
+      "prediction": "A person who creates art as an occupation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist painted a portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "paint",
+        "pos": "verb"
+      },
+      "expected": "To create (an image) with paints.",
+      "prediction": "To color one's face by way of beautifying it.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The artist painted a portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "portrait",
+        "pos": "noun"
+      },
+      "expected": "A painting or other picture of a person, especially the head and shoulders.",
+      "prediction": "A painting or other picture of a person, especially the head and shoulders.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The librarian organizes the book.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "librarian",
+        "pos": "noun"
+      },
+      "expected": "One who cares for the publications, files etc. in a library, whether staff or volunteer.",
+      "prediction": "A person who processes and organizes information.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian organizes the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "organize",
+        "pos": "verb"
+      },
+      "expected": "To arrange in working order.",
+      "prediction": "To constitute in parts, each having a special function, act, office, or relation; to systematize.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian organizes the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "book",
+        "pos": "noun"
+      },
+      "expected": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "prediction": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The librarians organize the book.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "librarian",
+        "pos": "noun"
+      },
+      "expected": "One who cares for the publications, files etc. in a library, whether staff or volunteer.",
+      "prediction": "A person who processes and organizes information.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarians organize the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "organize",
+        "pos": "verb"
+      },
+      "expected": "To arrange in working order.",
+      "prediction": "To constitute in parts, each having a special function, act, office, or relation; to systematize.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarians organize the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "book",
+        "pos": "noun"
+      },
+      "expected": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "prediction": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The librarian organized the book.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "librarian",
+        "pos": "noun"
+      },
+      "expected": "One who cares for the publications, files etc. in a library, whether staff or volunteer.",
+      "prediction": "A person who processes and organizes information.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian organized the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "organize",
+        "pos": "verb"
+      },
+      "expected": "To arrange in working order.",
+      "prediction": "To constitute in parts, each having a special function, act, office, or relation; to systematize.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian organized the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "book",
+        "pos": "noun"
+      },
+      "expected": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "prediction": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The librarian does not organize the book.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "librarian",
+        "pos": "noun"
+      },
+      "expected": "One who cares for the publications, files etc. in a library, whether staff or volunteer.",
+      "prediction": "A person who processes and organizes information.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian does not organize the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "organize",
+        "pos": "verb"
+      },
+      "expected": "To arrange in working order.",
+      "prediction": "To constitute in parts, each having a special function, act, office, or relation; to systematize.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian does not organize the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "book",
+        "pos": "noun"
+      },
+      "expected": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "prediction": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The librarian did not organize the book.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "librarian",
+        "pos": "noun"
+      },
+      "expected": "One who cares for the publications, files etc. in a library, whether staff or volunteer.",
+      "prediction": "A person who processes and organizes information.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian did not organize the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "organize",
+        "pos": "verb"
+      },
+      "expected": "To arrange in working order.",
+      "prediction": "To constitute in parts, each having a special function, act, office, or relation; to systematize.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian did not organize the book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "book",
+        "pos": "noun"
+      },
+      "expected": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "prediction": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The librarians organize the books.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "librarian",
+        "pos": "noun"
+      },
+      "expected": "One who cares for the publications, files etc. in a library, whether staff or volunteer.",
+      "prediction": "A person who processes and organizes information.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarians organize the books.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "organize",
+        "pos": "verb"
+      },
+      "expected": "To arrange in working order.",
+      "prediction": "To constitute in parts, each having a special function, act, office, or relation; to systematize.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarians organize the books.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "book",
+        "pos": "noun"
+      },
+      "expected": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "prediction": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The helpful librarian organizes the book carefully.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "librarian",
+        "pos": "noun"
+      },
+      "expected": "One who cares for the publications, files etc. in a library, whether staff or volunteer.",
+      "prediction": "A person who processes and organizes information.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The helpful librarian organizes the book carefully.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "helpful",
+        "pos": "adjective"
+      },
+      "expected": "Furnishing help; gives aid; useful.",
+      "prediction": "Furnishing help; gives aid; useful.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The helpful librarian organizes the book carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "organize",
+        "pos": "verb"
+      },
+      "expected": "To arrange in working order.",
+      "prediction": "To constitute in parts, each having a special function, act, office, or relation; to systematize.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The helpful librarian organizes the book carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "book",
+        "pos": "noun"
+      },
+      "expected": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "prediction": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The helpful librarian organizes the book carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "carefully",
+        "pos": "adverb"
+      },
+      "expected": "With care; attentively, circumspectly.",
+      "prediction": "With care; attentively, circumspectly.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The librarian organized a book.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "librarian",
+        "pos": "noun"
+      },
+      "expected": "One who cares for the publications, files etc. in a library, whether staff or volunteer.",
+      "prediction": "A person who processes and organizes information.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian organized a book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "organize",
+        "pos": "verb"
+      },
+      "expected": "To arrange in working order.",
+      "prediction": "To constitute in parts, each having a special function, act, office, or relation; to systematize.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The librarian organized a book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "book",
+        "pos": "noun"
+      },
+      "expected": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "prediction": "A collection of sheets of paper bound together to hinge at one edge, containing printed or written material, pictures, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "Ethan slept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "sleep",
+        "pos": "verb"
+      },
+      "expected": "To rest in a state of reduced consciousness.",
+      "prediction": "To rest in a state of reduced consciousness.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The bell rang loudly.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "bell",
+        "pos": "noun"
+      },
+      "expected": "A percussive instrument made of metal or other hard material, typically but not always in the shape of an inverted cup with a flared rim, which resonates when struck.",
+      "prediction": "A percussive instrument made of metal or other hard material, typically but not always in the shape of an inverted cup with a flared rim, which resonates when struck.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The bell rang loudly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "ring",
+        "pos": "verb"
+      },
+      "expected": "Of a bell, etc., to produce a resonant sound.",
+      "prediction": "To produce the sound of a bell or a similar sound.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The bell rang loudly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "loudly",
+        "pos": "adverb"
+      },
+      "expected": "In a loud manner; at a high volume.",
+      "prediction": "In a loud manner; at a high volume.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The student solved the problem yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The teacher checked the answer yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The firefighter rescued the animal yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parent packed the bag yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The artist painted the portrait yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The librarian organized the book yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The parent packs the old bag.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.adjectives.0",
+        "lemma": "old",
+        "pos": "adjective"
+      },
+      "expected": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "prediction": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The artist paints the old portrait.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.adjectives.0",
+        "lemma": "old",
+        "pos": "adjective"
+      },
+      "expected": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "prediction": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The librarian organizes the old book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.adjectives.0",
+        "lemma": "old",
+        "pos": "adjective"
+      },
+      "expected": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "prediction": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "You help Sofía.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "help",
+        "pos": "verb"
+      },
+      "expected": "To provide assistance to (someone or something).",
+      "prediction": "To provide assistance to (someone or something).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "He sees Lucas.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "see",
+        "pos": "verb"
+      },
+      "expected": "To perceive or detect someone or something with the eyes, or as if by sight.",
+      "prediction": "To perceive or detect someone or something with the eyes, or as if by sight.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "You help the student.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "help",
+        "pos": "verb"
+      },
+      "expected": "To provide assistance to (someone or something).",
+      "prediction": "To provide assistance to (someone or something).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "You help the student.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "student",
+        "pos": "noun"
+      },
+      "expected": "A person who studies or learns about a particular subject.",
+      "prediction": "A person who is formally enrolled at a school, a college or university, or another educational institution.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "He sees the farmer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "see",
+        "pos": "verb"
+      },
+      "expected": "To perceive or detect someone or something with the eyes, or as if by sight.",
+      "prediction": "To perceive or detect someone or something with the eyes, or as if by sight.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "He sees the farmer.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "farmer",
+        "pos": "noun"
+      },
+      "expected": "A person who works the land and/or who keeps livestock; anyone engaged in agriculture on a farm.",
+      "prediction": "A person who works the land and/or who keeps livestock; anyone engaged in agriculture on a farm.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "She saw the spring.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "spring",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A spray or body of water springing from the ground.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "They noticed the spring.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "spring",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A spray or body of water springing from the ground.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "We found the spring.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "spring",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A spray or body of water springing from the ground.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "He described the spring.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "spring",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A spray or body of water springing from the ground.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "She saw the ring.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "ring",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A round piece of (precious) metal worn around the finger or through the ear, nose, etc.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "They noticed the ring.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "ring",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A round piece of (precious) metal worn around the finger or through the ear, nose, etc.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "We found the ring.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "ring",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A round piece of (precious) metal worn around the finger or through the ear, nose, etc.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "He described the ring.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "ring",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A round piece of (precious) metal worn around the finger or through the ear, nose, etc.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "She saw the port.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "port",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "An opening with a valve seat such that a valve can control the flow of fluid through the opening.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "They noticed the port.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "port",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "An opening with a valve seat such that a valve can control the flow of fluid through the opening.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "We found the port.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "port",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "An opening with a valve seat such that a valve can control the flow of fluid through the opening.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "He described the port.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "port",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "An opening with a valve seat such that a valve can control the flow of fluid through the opening.",
+      "status": "resolved",
+      "correct": false
+    }
+  ],
+  "dataset": "data/gloss_examples/test.jsonl",
+  "model": "models/pythia-gloss-grounded-lora"
+}

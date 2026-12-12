@@ -1,0 +1,494 @@
+{
+  "total": 48,
+  "correct": 46,
+  "accuracy": 0.9583333333333334,
+  "abstentions": 7,
+  "errors": 0,
+  "model_calls": 48,
+  "results": [
+    {
+      "sentence": "The driver washes the old car.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "__uncertain__",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repairs the old bridge.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "__uncertain__",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "You all read the old book.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "__uncertain__",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The young child draws the picture happily.",
+      "expected": "joven",
+      "acceptable": [
+        "joven"
+      ],
+      "prediction": "joven",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repairs the bridge.",
+      "expected": "puente",
+      "acceptable": [
+        "puente"
+      ],
+      "prediction": "puente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The workers repair the bridge.",
+      "expected": "puente",
+      "acceptable": [
+        "puente"
+      ],
+      "prediction": "puente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repaired the bridge.",
+      "expected": "puente",
+      "acceptable": [
+        "puente"
+      ],
+      "prediction": "puente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker does not repair the bridge.",
+      "expected": "puente",
+      "acceptable": [
+        "puente"
+      ],
+      "prediction": "puente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker did not repair the bridge.",
+      "expected": "puente",
+      "acceptable": [
+        "puente"
+      ],
+      "prediction": "puente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The judge reviews the case.",
+      "expected": "revisar",
+      "acceptable": [
+        "revisar"
+      ],
+      "prediction": "revisar",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The judges review the case.",
+      "expected": "revisar",
+      "acceptable": [
+        "revisar"
+      ],
+      "prediction": "revisar",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The judge reviewed the case.",
+      "expected": "revisar",
+      "acceptable": [
+        "revisar"
+      ],
+      "prediction": "revisar",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The judge does not review the case.",
+      "expected": "revisar",
+      "acceptable": [
+        "revisar"
+      ],
+      "prediction": "revisar",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The judge did not review the case.",
+      "expected": "revisar",
+      "acceptable": [
+        "revisar"
+      ],
+      "prediction": "revisar",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The patient professor explains the concept clearly.",
+      "expected": "paciente",
+      "acceptable": [
+        "paciente"
+      ],
+      "prediction": "paciente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The patient professor explains the concept clearly.",
+      "expected": "claramente",
+      "acceptable": [
+        "claramente"
+      ],
+      "prediction": "claramente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The tired driver washes the car quickly.",
+      "expected": "cansado",
+      "acceptable": [
+        "cansado"
+      ],
+      "prediction": "fatigado",
+      "source": "model",
+      "correct": false
+    },
+    {
+      "sentence": "The worker repairs the bridge.",
+      "expected": "trabajador",
+      "acceptable": [
+        "trabajador"
+      ],
+      "prediction": "trabajador",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The workers repair the bridge.",
+      "expected": "trabajador",
+      "acceptable": [
+        "trabajador"
+      ],
+      "prediction": "trabajador",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repaired the bridge.",
+      "expected": "trabajador",
+      "acceptable": [
+        "trabajador"
+      ],
+      "prediction": "trabajador",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker does not repair the bridge.",
+      "expected": "trabajador",
+      "acceptable": [
+        "trabajador"
+      ],
+      "prediction": "trabajador",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker did not repair the bridge.",
+      "expected": "trabajador",
+      "acceptable": [
+        "trabajador"
+      ],
+      "prediction": "trabajador",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The workers repair the bridges.",
+      "expected": "trabajador",
+      "acceptable": [
+        "trabajador"
+      ],
+      "prediction": "trabajador",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The workers repair the bridges.",
+      "expected": "puente",
+      "acceptable": [
+        "puente"
+      ],
+      "prediction": "puente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The skilled worker repairs the bridge quickly.",
+      "expected": "trabajador",
+      "acceptable": [
+        "trabajador"
+      ],
+      "prediction": "trabajador",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The skilled worker repairs the bridge quickly.",
+      "expected": "puente",
+      "acceptable": [
+        "puente"
+      ],
+      "prediction": "puente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repaired a bridge.",
+      "expected": "trabajador",
+      "acceptable": [
+        "trabajador"
+      ],
+      "prediction": "trabajador",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repaired a bridge.",
+      "expected": "puente",
+      "acceptable": [
+        "puente"
+      ],
+      "prediction": "puente",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The judges review the cases.",
+      "expected": "revisar",
+      "acceptable": [
+        "revisar"
+      ],
+      "prediction": "revisar",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The experienced judge reviews the case carefully.",
+      "expected": "revisar",
+      "acceptable": [
+        "revisar"
+      ],
+      "prediction": "revisar",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The judge reviewed a case.",
+      "expected": "revisar",
+      "acceptable": [
+        "revisar"
+      ],
+      "prediction": "revisar",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The lamp shines brightly.",
+      "expected": "brillar",
+      "acceptable": [
+        "brillar"
+      ],
+      "prediction": "lucir",
+      "source": "model",
+      "correct": false
+    },
+    {
+      "sentence": "The good worker helps the neighbor.",
+      "expected": "bueno",
+      "acceptable": [
+        "bueno"
+      ],
+      "prediction": "bueno",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The good driver helps the neighbor.",
+      "expected": "bueno",
+      "acceptable": [
+        "bueno"
+      ],
+      "prediction": "bueno",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The good singer helps the neighbor.",
+      "expected": "bueno",
+      "acceptable": [
+        "bueno"
+      ],
+      "prediction": "bueno",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The good farmer helps the neighbor.",
+      "expected": "bueno",
+      "acceptable": [
+        "bueno"
+      ],
+      "prediction": "bueno",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The curious worker helps the neighbor.",
+      "expected": "curioso",
+      "acceptable": [
+        "curioso"
+      ],
+      "prediction": "curioso",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The curious driver helps the neighbor.",
+      "expected": "curioso",
+      "acceptable": [
+        "curioso"
+      ],
+      "prediction": "curioso",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The curious singer helps the neighbor.",
+      "expected": "curioso",
+      "acceptable": [
+        "curioso"
+      ],
+      "prediction": "curioso",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The curious farmer helps the neighbor.",
+      "expected": "curioso",
+      "acceptable": [
+        "curioso"
+      ],
+      "prediction": "curioso",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The red window is on the table.",
+      "expected": "rojo",
+      "acceptable": [
+        "rojo",
+        "colorado"
+      ],
+      "prediction": "rojo",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The red door is on the table.",
+      "expected": "rojo",
+      "acceptable": [
+        "rojo",
+        "colorado"
+      ],
+      "prediction": "rojo",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The red chair is on the table.",
+      "expected": "rojo",
+      "acceptable": [
+        "rojo",
+        "colorado"
+      ],
+      "prediction": "rojo",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The red boat is on the table.",
+      "expected": "rojo",
+      "acceptable": [
+        "rojo",
+        "colorado"
+      ],
+      "prediction": "rojo",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The old window is on the table.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "__uncertain__",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The old door is on the table.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "__uncertain__",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The old chair is on the table.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "__uncertain__",
+      "source": "model",
+      "correct": true
+    },
+    {
+      "sentence": "The old boat is on the table.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "__uncertain__",
+      "source": "model",
+      "correct": true
+    }
+  ]
+}

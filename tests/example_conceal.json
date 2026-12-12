@@ -1,0 +1,7 @@
+{
+  "text": "She conceals the purple mole.",
+  "sentence_type": "statement",
+  "subject": {"text": "She", "pronoun": "she", "referent_number": "singular", "determiner": "none", "number": "singular"},
+  "verb": {"text": "conceals", "head": {"lemma": "conceal", "pos": "verb", "sense_id": 0, "entry_id": "5b2ad181e491dc538bc1e6993389c316233ce107a1aa1c0bae679fe7359765ea"}, "tense": "present", "polarity": "positive"},
+  "object": {"text": "the purple mole", "head": {"lemma": "mole", "pos": "noun", "sense_id": 0, "entry_id": "91dd53c83e072c2c3093d1ea16db11e0f0ed5c03223111075213c694129d2d2b"}, "determiner": "definite", "number": "singular", "referent_type": "nonperson", "adjectives": [{"lemma": "purple", "pos": "adjective", "sense_id": 0, "entry_id": "a0e7c4205d64c8b0f9e6aa3294b066d9dd66fa443721c03407a8075fb002b7a9", "adjective_placement": "after"}]}
+}

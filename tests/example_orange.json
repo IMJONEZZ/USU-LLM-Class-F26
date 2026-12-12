@@ -1,0 +1,46 @@
+{
+  "text": "She peels the orange.",
+  "sentence_type": "statement",
+  "subject": {
+    "text": "She",
+    "head": null,
+    "pronoun": "she",
+    "proper_name": null,
+    "referent_type": "unknown",
+    "referent_number": "singular",
+    "determiner": "none",
+    "number": "singular",
+    "adjectives": []
+  },
+  "verb": {
+    "text": "peel",
+    "head": {
+      "lemma": "peel",
+      "pos": "verb",
+      "sense_id": 0,
+      "entry_id": "2f2c035099932bb2853f3d779899690c22eb8c918d9a237a2cc27287fbdbf002",
+      "adjective_placement": null
+    },
+    "tense": "present",
+    "past_aspect": null,
+    "polarity": "positive",
+    "adverbs": []
+  },
+  "object": {
+    "text": "the orange",
+    "head": {
+      "lemma": "orange",
+      "pos": "noun",
+      "sense_id": 1,
+      "entry_id": "ae573a61ec8a3fef823e178658b7b3245223b58b51709889728ed9a65aebe7f1",
+      "adjective_placement": null
+    },
+    "pronoun": null,
+    "proper_name": null,
+    "referent_type": "nonperson",
+    "referent_number": "unknown",
+    "determiner": "definite",
+    "number": "singular",
+    "adjectives": []
+  }
+}

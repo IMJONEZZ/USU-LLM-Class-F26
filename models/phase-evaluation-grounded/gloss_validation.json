@@ -1,0 +1,2258 @@
+{
+  "total": 187,
+  "skipped": 0,
+  "correct": 70,
+  "accuracy": 0.37433155080213903,
+  "ambiguous": 8,
+  "abstentions": 0,
+  "uncertain_cases": 12,
+  "correct_abstentions": 0,
+  "unnecessary_abstentions": 0,
+  "errors": 0,
+  "results": [
+    {
+      "sentence": "The child draws the picture.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "child",
+        "pos": "noun"
+      },
+      "expected": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "prediction": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The child draws the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "draw",
+        "pos": "verb"
+      },
+      "expected": "To produce (a figure, line, picture, representation of something, etc.) with a piece of chalk, a crayon, a pen, a pencil, or other instrument.",
+      "prediction": "To take (something) from a particular source, especially of information; to derive.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The child draws the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "picture",
+        "pos": "noun"
+      },
+      "expected": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "prediction": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The children draw the picture.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "child",
+        "pos": "noun"
+      },
+      "expected": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "prediction": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The children draw the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "draw",
+        "pos": "verb"
+      },
+      "expected": "To produce (a figure, line, picture, representation of something, etc.) with a piece of chalk, a crayon, a pen, a pencil, or other instrument.",
+      "prediction": "To take (something) from a particular source, especially of information; to derive.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The children draw the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "picture",
+        "pos": "noun"
+      },
+      "expected": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "prediction": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The child drew the picture.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "child",
+        "pos": "noun"
+      },
+      "expected": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "prediction": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The child drew the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "draw",
+        "pos": "verb"
+      },
+      "expected": "To produce (a figure, line, picture, representation of something, etc.) with a piece of chalk, a crayon, a pen, a pencil, or other instrument.",
+      "prediction": "To take (something) from a particular source, especially of information; to derive.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The child drew the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "picture",
+        "pos": "noun"
+      },
+      "expected": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "prediction": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The child does not draw the picture.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "child",
+        "pos": "noun"
+      },
+      "expected": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "prediction": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The child does not draw the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "draw",
+        "pos": "verb"
+      },
+      "expected": "To produce (a figure, line, picture, representation of something, etc.) with a piece of chalk, a crayon, a pen, a pencil, or other instrument.",
+      "prediction": "To take (something) from a particular source, especially of information; to derive.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The child does not draw the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "picture",
+        "pos": "noun"
+      },
+      "expected": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "prediction": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The child did not draw the picture.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "child",
+        "pos": "noun"
+      },
+      "expected": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "prediction": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The child did not draw the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "draw",
+        "pos": "verb"
+      },
+      "expected": "To produce (a figure, line, picture, representation of something, etc.) with a piece of chalk, a crayon, a pen, a pencil, or other instrument.",
+      "prediction": "To take (something) from a particular source, especially of information; to derive.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The child did not draw the picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "picture",
+        "pos": "noun"
+      },
+      "expected": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "prediction": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The children draw the pictures.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "child",
+        "pos": "noun"
+      },
+      "expected": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "prediction": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The children draw the pictures.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "draw",
+        "pos": "verb"
+      },
+      "expected": "To produce (a figure, line, picture, representation of something, etc.) with a piece of chalk, a crayon, a pen, a pencil, or other instrument.",
+      "prediction": "To take (something) from a particular source, especially of information; to derive.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The children draw the pictures.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "picture",
+        "pos": "noun"
+      },
+      "expected": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "prediction": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The young child draws the picture happily.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "child",
+        "pos": "noun"
+      },
+      "expected": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "prediction": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The young child draws the picture happily.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "young",
+        "pos": "adjective"
+      },
+      "expected": "In the early part of growth or life; born not long ago.",
+      "prediction": "In the early part of growth or life; born not long ago.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The young child draws the picture happily.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "draw",
+        "pos": "verb"
+      },
+      "expected": "To produce (a figure, line, picture, representation of something, etc.) with a piece of chalk, a crayon, a pen, a pencil, or other instrument.",
+      "prediction": "To take (something) from a particular source, especially of information; to derive.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The young child draws the picture happily.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "picture",
+        "pos": "noun"
+      },
+      "expected": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "prediction": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The young child draws the picture happily.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "happily",
+        "pos": "adverb"
+      },
+      "expected": "In a happy or cheerful manner; with happiness.",
+      "prediction": "With good will; in all happiness; willingly.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The child drew a picture.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "child",
+        "pos": "noun"
+      },
+      "expected": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "prediction": "A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The child drew a picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "draw",
+        "pos": "verb"
+      },
+      "expected": "To produce (a figure, line, picture, representation of something, etc.) with a piece of chalk, a crayon, a pen, a pencil, or other instrument.",
+      "prediction": "To take (something) from a particular source, especially of information; to derive.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The child drew a picture.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "picture",
+        "pos": "noun"
+      },
+      "expected": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "prediction": "A representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The driver washes the car.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "driver",
+        "pos": "noun"
+      },
+      "expected": "A person who drives a motorized vehicle such as a car, truck, bus, train, forklift, etc.",
+      "prediction": "One who drives something.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver washes the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "wash",
+        "pos": "verb"
+      },
+      "expected": "To clean with water.",
+      "prediction": "To cover with water or any liquid; to wet; to fall on and moisten.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver washes the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "car",
+        "pos": "noun"
+      },
+      "expected": "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+      "prediction": "Any vehicle designed to run on rails, especially an unpowered one towed by being connected to others.",
+      "status": "ambiguous",
+      "correct": false
+    },
+    {
+      "sentence": "The drivers wash the car.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "driver",
+        "pos": "noun"
+      },
+      "expected": "A person who drives a motorized vehicle such as a car, truck, bus, train, forklift, etc.",
+      "prediction": "One who drives something.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The drivers wash the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "wash",
+        "pos": "verb"
+      },
+      "expected": "To clean with water.",
+      "prediction": "To cover with water or any liquid; to wet; to fall on and moisten.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The drivers wash the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "car",
+        "pos": "noun"
+      },
+      "expected": "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+      "prediction": "Any vehicle designed to run on rails, especially an unpowered one towed by being connected to others.",
+      "status": "ambiguous",
+      "correct": false
+    },
+    {
+      "sentence": "The driver washed the car.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "driver",
+        "pos": "noun"
+      },
+      "expected": "A person who drives a motorized vehicle such as a car, truck, bus, train, forklift, etc.",
+      "prediction": "One who drives something.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver washed the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "wash",
+        "pos": "verb"
+      },
+      "expected": "To clean with water.",
+      "prediction": "To cover with water or any liquid; to wet; to fall on and moisten.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver washed the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "car",
+        "pos": "noun"
+      },
+      "expected": "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+      "prediction": "Any vehicle designed to run on rails, especially an unpowered one towed by being connected to others.",
+      "status": "ambiguous",
+      "correct": false
+    },
+    {
+      "sentence": "The driver does not wash the car.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "driver",
+        "pos": "noun"
+      },
+      "expected": "A person who drives a motorized vehicle such as a car, truck, bus, train, forklift, etc.",
+      "prediction": "One who drives something.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver does not wash the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "wash",
+        "pos": "verb"
+      },
+      "expected": "To clean with water.",
+      "prediction": "To cover with water or any liquid; to wet; to fall on and moisten.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver does not wash the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "car",
+        "pos": "noun"
+      },
+      "expected": "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+      "prediction": "Any vehicle designed to run on rails, especially an unpowered one towed by being connected to others.",
+      "status": "ambiguous",
+      "correct": false
+    },
+    {
+      "sentence": "The driver did not wash the car.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "driver",
+        "pos": "noun"
+      },
+      "expected": "A person who drives a motorized vehicle such as a car, truck, bus, train, forklift, etc.",
+      "prediction": "One who drives something.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver did not wash the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "wash",
+        "pos": "verb"
+      },
+      "expected": "To clean with water.",
+      "prediction": "To cover with water or any liquid; to wet; to fall on and moisten.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver did not wash the car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "car",
+        "pos": "noun"
+      },
+      "expected": "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+      "prediction": "Any vehicle designed to run on rails, especially an unpowered one towed by being connected to others.",
+      "status": "ambiguous",
+      "correct": false
+    },
+    {
+      "sentence": "The drivers wash the cars.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "driver",
+        "pos": "noun"
+      },
+      "expected": "A person who drives a motorized vehicle such as a car, truck, bus, train, forklift, etc.",
+      "prediction": "One who drives something.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The drivers wash the cars.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "wash",
+        "pos": "verb"
+      },
+      "expected": "To clean with water.",
+      "prediction": "To clean with water.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The drivers wash the cars.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "car",
+        "pos": "noun"
+      },
+      "expected": "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+      "prediction": "Any vehicle designed to run on rails, especially an unpowered one towed by being connected to others.",
+      "status": "ambiguous",
+      "correct": false
+    },
+    {
+      "sentence": "The tired driver washes the car quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "driver",
+        "pos": "noun"
+      },
+      "expected": "A person who drives a motorized vehicle such as a car, truck, bus, train, forklift, etc.",
+      "prediction": "One who drives something.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The tired driver washes the car quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "tired",
+        "pos": "adjective"
+      },
+      "expected": "In need of some rest or sleep.",
+      "prediction": "In need of some rest or sleep.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The tired driver washes the car quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "wash",
+        "pos": "verb"
+      },
+      "expected": "To clean with water.",
+      "prediction": "To cover with water or any liquid; to wet; to fall on and moisten.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The tired driver washes the car quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "car",
+        "pos": "noun"
+      },
+      "expected": "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+      "prediction": "Any vehicle designed to run on rails, especially an unpowered one towed by being connected to others.",
+      "status": "ambiguous",
+      "correct": false
+    },
+    {
+      "sentence": "The tired driver washes the car quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "quickly",
+        "pos": "adverb"
+      },
+      "expected": "Rapidly; with speed; fast; with expedition.",
+      "prediction": "Rapidly; with speed; fast; with expedition.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The driver washed a car.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "driver",
+        "pos": "noun"
+      },
+      "expected": "A person who drives a motorized vehicle such as a car, truck, bus, train, forklift, etc.",
+      "prediction": "One who drives something.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver washed a car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "wash",
+        "pos": "verb"
+      },
+      "expected": "To clean with water.",
+      "prediction": "To cover with water or any liquid; to wet; to fall on and moisten.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The driver washed a car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "car",
+        "pos": "noun"
+      },
+      "expected": "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+      "prediction": "Any vehicle designed to run on rails, especially an unpowered one towed by being connected to others.",
+      "status": "ambiguous",
+      "correct": false
+    },
+    {
+      "sentence": "The worker repairs the bridge.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "worker",
+        "pos": "noun"
+      },
+      "expected": "One who works: a person who performs labor for a living; traditionally, especially, manual labor.",
+      "prediction": "A nonreproductive social insect, such as ant, bee, termite, or wasp.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker repairs the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "repair",
+        "pos": "verb"
+      },
+      "expected": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "prediction": "To transfer oneself to another place.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker repairs the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bridge",
+        "pos": "noun"
+      },
+      "expected": "A construction spanning a waterway, ravine, or valley from a height, allowing for the passage of vehicles, pedestrians, trains, etc.",
+      "prediction": "A device which connects two or more computer buses, typically in a transparent manner.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The workers repair the bridge.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "worker",
+        "pos": "noun"
+      },
+      "expected": "One who works: a person who performs labor for a living; traditionally, especially, manual labor.",
+      "prediction": "A nonreproductive social insect, such as ant, bee, termite, or wasp.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The workers repair the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "repair",
+        "pos": "verb"
+      },
+      "expected": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "prediction": "To transfer oneself to another place.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The workers repair the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bridge",
+        "pos": "noun"
+      },
+      "expected": "A construction spanning a waterway, ravine, or valley from a height, allowing for the passage of vehicles, pedestrians, trains, etc.",
+      "prediction": "A device which connects two or more computer buses, typically in a transparent manner.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker repaired the bridge.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "worker",
+        "pos": "noun"
+      },
+      "expected": "One who works: a person who performs labor for a living; traditionally, especially, manual labor.",
+      "prediction": "A nonreproductive social insect, such as ant, bee, termite, or wasp.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker repaired the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "repair",
+        "pos": "verb"
+      },
+      "expected": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "prediction": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repaired the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bridge",
+        "pos": "noun"
+      },
+      "expected": "A construction spanning a waterway, ravine, or valley from a height, allowing for the passage of vehicles, pedestrians, trains, etc.",
+      "prediction": "A device which connects two or more computer buses, typically in a transparent manner.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker does not repair the bridge.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "worker",
+        "pos": "noun"
+      },
+      "expected": "One who works: a person who performs labor for a living; traditionally, especially, manual labor.",
+      "prediction": "A nonreproductive social insect, such as ant, bee, termite, or wasp.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker does not repair the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "repair",
+        "pos": "verb"
+      },
+      "expected": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "prediction": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The worker does not repair the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bridge",
+        "pos": "noun"
+      },
+      "expected": "A construction spanning a waterway, ravine, or valley from a height, allowing for the passage of vehicles, pedestrians, trains, etc.",
+      "prediction": "A device which connects two or more computer buses, typically in a transparent manner.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker did not repair the bridge.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "worker",
+        "pos": "noun"
+      },
+      "expected": "One who works: a person who performs labor for a living; traditionally, especially, manual labor.",
+      "prediction": "A nonreproductive social insect, such as ant, bee, termite, or wasp.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker did not repair the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "repair",
+        "pos": "verb"
+      },
+      "expected": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "prediction": "To transfer oneself to another place.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker did not repair the bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bridge",
+        "pos": "noun"
+      },
+      "expected": "A construction spanning a waterway, ravine, or valley from a height, allowing for the passage of vehicles, pedestrians, trains, etc.",
+      "prediction": "A device which connects two or more computer buses, typically in a transparent manner.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The workers repair the bridges.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "worker",
+        "pos": "noun"
+      },
+      "expected": "One who works: a person who performs labor for a living; traditionally, especially, manual labor.",
+      "prediction": "A nonreproductive social insect, such as ant, bee, termite, or wasp.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The workers repair the bridges.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "repair",
+        "pos": "verb"
+      },
+      "expected": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "prediction": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The workers repair the bridges.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bridge",
+        "pos": "noun"
+      },
+      "expected": "A construction spanning a waterway, ravine, or valley from a height, allowing for the passage of vehicles, pedestrians, trains, etc.",
+      "prediction": "A device which connects two or more computer buses, typically in a transparent manner.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The skilled worker repairs the bridge quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "worker",
+        "pos": "noun"
+      },
+      "expected": "One who works: a person who performs labor for a living; traditionally, especially, manual labor.",
+      "prediction": "A nonreproductive social insect, such as ant, bee, termite, or wasp.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The skilled worker repairs the bridge quickly.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "skilled",
+        "pos": "adjective"
+      },
+      "expected": "Having or showing skill; skillful.",
+      "prediction": "Having or showing skill; skillful.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The skilled worker repairs the bridge quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "repair",
+        "pos": "verb"
+      },
+      "expected": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "prediction": "To transfer oneself to another place.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The skilled worker repairs the bridge quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bridge",
+        "pos": "noun"
+      },
+      "expected": "A construction spanning a waterway, ravine, or valley from a height, allowing for the passage of vehicles, pedestrians, trains, etc.",
+      "prediction": "A device which connects two or more computer buses, typically in a transparent manner.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The skilled worker repairs the bridge quickly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "quickly",
+        "pos": "adverb"
+      },
+      "expected": "Rapidly; with speed; fast; with expedition.",
+      "prediction": "Rapidly; with speed; fast; with expedition.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repaired a bridge.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "worker",
+        "pos": "noun"
+      },
+      "expected": "One who works: a person who performs labor for a living; traditionally, especially, manual labor.",
+      "prediction": "A nonreproductive social insect, such as ant, bee, termite, or wasp.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker repaired a bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "repair",
+        "pos": "verb"
+      },
+      "expected": "To restore to good working order, fix, or improve damaged condition; to mend; to remedy.",
+      "prediction": "To make amends for, as for an injury, by an equivalent; to indemnify for.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The worker repaired a bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "bridge",
+        "pos": "noun"
+      },
+      "expected": "A construction spanning a waterway, ravine, or valley from a height, allowing for the passage of vehicles, pedestrians, trains, etc.",
+      "prediction": "A device which connects two or more computer buses, typically in a transparent manner.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge reviews the case.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "judge",
+        "pos": "noun"
+      },
+      "expected": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+      "prediction": "A person officiating at a sports event, a contest, or similar; referee.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge reviews the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "review",
+        "pos": "verb"
+      },
+      "expected": "To survey; to look broadly over.",
+      "prediction": "To look back over in order to correct or edit; to revise.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge reviews the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "case",
+        "pos": "noun"
+      },
+      "expected": "A legal proceeding; a lawsuit or prosecution.",
+      "prediction": "A piece of luggage that can be used to transport an apparatus such as a sewing machine.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judges review the case.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "judge",
+        "pos": "noun"
+      },
+      "expected": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+      "prediction": "A person officiating at a sports event, a contest, or similar; referee.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judges review the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "review",
+        "pos": "verb"
+      },
+      "expected": "To survey; to look broadly over.",
+      "prediction": "To look back over in order to correct or edit; to revise.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judges review the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "case",
+        "pos": "noun"
+      },
+      "expected": "A legal proceeding; a lawsuit or prosecution.",
+      "prediction": "A piece of luggage that can be used to transport an apparatus such as a sewing machine.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge reviewed the case.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "judge",
+        "pos": "noun"
+      },
+      "expected": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+      "prediction": "A person officiating at a sports event, a contest, or similar; referee.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge reviewed the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "review",
+        "pos": "verb"
+      },
+      "expected": "To survey; to look broadly over.",
+      "prediction": "To look back over in order to correct or edit; to revise.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge reviewed the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "case",
+        "pos": "noun"
+      },
+      "expected": "A legal proceeding; a lawsuit or prosecution.",
+      "prediction": "A piece of luggage that can be used to transport an apparatus such as a sewing machine.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge does not review the case.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "judge",
+        "pos": "noun"
+      },
+      "expected": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+      "prediction": "A person officiating at a sports event, a contest, or similar; referee.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge does not review the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "review",
+        "pos": "verb"
+      },
+      "expected": "To survey; to look broadly over.",
+      "prediction": "To look back over in order to correct or edit; to revise.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge does not review the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "case",
+        "pos": "noun"
+      },
+      "expected": "A legal proceeding; a lawsuit or prosecution.",
+      "prediction": "A piece of luggage that can be used to transport an apparatus such as a sewing machine.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge did not review the case.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "judge",
+        "pos": "noun"
+      },
+      "expected": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+      "prediction": "A person officiating at a sports event, a contest, or similar; referee.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge did not review the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "review",
+        "pos": "verb"
+      },
+      "expected": "To survey; to look broadly over.",
+      "prediction": "To look back over in order to correct or edit; to revise.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge did not review the case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "case",
+        "pos": "noun"
+      },
+      "expected": "A legal proceeding; a lawsuit or prosecution.",
+      "prediction": "A piece of luggage that can be used to transport an apparatus such as a sewing machine.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judges review the cases.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "judge",
+        "pos": "noun"
+      },
+      "expected": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+      "prediction": "A person officiating at a sports event, a contest, or similar; referee.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judges review the cases.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "review",
+        "pos": "verb"
+      },
+      "expected": "To survey; to look broadly over.",
+      "prediction": "To look back over in order to correct or edit; to revise.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judges review the cases.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "case",
+        "pos": "noun"
+      },
+      "expected": "A legal proceeding; a lawsuit or prosecution.",
+      "prediction": "A piece of luggage that can be used to transport an apparatus such as a sewing machine.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The experienced judge reviews the case carefully.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "judge",
+        "pos": "noun"
+      },
+      "expected": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+      "prediction": "A person officiating at a sports event, a contest, or similar; referee.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The experienced judge reviews the case carefully.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "experienced",
+        "pos": "adjective"
+      },
+      "expected": "Having experience and skill in a subject.",
+      "prediction": "Having experience and skill in a subject.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The experienced judge reviews the case carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "review",
+        "pos": "verb"
+      },
+      "expected": "To survey; to look broadly over.",
+      "prediction": "To look back over in order to correct or edit; to revise.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The experienced judge reviews the case carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "case",
+        "pos": "noun"
+      },
+      "expected": "A legal proceeding; a lawsuit or prosecution.",
+      "prediction": "A piece of luggage that can be used to transport an apparatus such as a sewing machine.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The experienced judge reviews the case carefully.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "carefully",
+        "pos": "adverb"
+      },
+      "expected": "With care; attentively, circumspectly.",
+      "prediction": "With care; attentively, circumspectly.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The judge reviewed a case.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "judge",
+        "pos": "noun"
+      },
+      "expected": "A public official whose duty it is to administer the law, especially by presiding over trials and rendering judgments; a justice.",
+      "prediction": "A person officiating at a sports event, a contest, or similar; referee.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge reviewed a case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "review",
+        "pos": "verb"
+      },
+      "expected": "To survey; to look broadly over.",
+      "prediction": "To look back over in order to correct or edit; to revise.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The judge reviewed a case.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "case",
+        "pos": "noun"
+      },
+      "expected": "A legal proceeding; a lawsuit or prosecution.",
+      "prediction": "A piece of luggage that can be used to transport an apparatus such as a sewing machine.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The editor revises the article.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "editor",
+        "pos": "noun"
+      },
+      "expected": "A person who edits or makes changes to documents.",
+      "prediction": "A person who edits or makes changes to documents.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor revises the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "revise",
+        "pos": "verb"
+      },
+      "expected": "To review, alter and amend, especially of written material.",
+      "prediction": "To review, alter and amend, especially of written material.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor revises the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "article",
+        "pos": "noun"
+      },
+      "expected": "A piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal, encyclopedia, etc.",
+      "prediction": "A part of speech that indicates, specifies and limits a noun (a, an, or the in English). In some languages the article may appear as an ending (e.g. definite article in Swedish) or there may be none (e.g. Russian, Pashto).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The editors revise the article.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "editor",
+        "pos": "noun"
+      },
+      "expected": "A person who edits or makes changes to documents.",
+      "prediction": "A person who edits or makes changes to documents.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editors revise the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "revise",
+        "pos": "verb"
+      },
+      "expected": "To review, alter and amend, especially of written material.",
+      "prediction": "To review, alter and amend, especially of written material.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editors revise the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "article",
+        "pos": "noun"
+      },
+      "expected": "A piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal, encyclopedia, etc.",
+      "prediction": "A part of speech that indicates, specifies and limits a noun (a, an, or the in English). In some languages the article may appear as an ending (e.g. definite article in Swedish) or there may be none (e.g. Russian, Pashto).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The editor revised the article.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "editor",
+        "pos": "noun"
+      },
+      "expected": "A person who edits or makes changes to documents.",
+      "prediction": "A person who edits or makes changes to documents.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor revised the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "revise",
+        "pos": "verb"
+      },
+      "expected": "To review, alter and amend, especially of written material.",
+      "prediction": "To review, alter and amend, especially of written material.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor revised the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "article",
+        "pos": "noun"
+      },
+      "expected": "A piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal, encyclopedia, etc.",
+      "prediction": "A part of speech that indicates, specifies and limits a noun (a, an, or the in English). In some languages the article may appear as an ending (e.g. definite article in Swedish) or there may be none (e.g. Russian, Pashto).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The editor does not revise the article.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "editor",
+        "pos": "noun"
+      },
+      "expected": "A person who edits or makes changes to documents.",
+      "prediction": "A person who edits or makes changes to documents.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor does not revise the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "revise",
+        "pos": "verb"
+      },
+      "expected": "To review, alter and amend, especially of written material.",
+      "prediction": "To review, alter and amend, especially of written material.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor does not revise the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "article",
+        "pos": "noun"
+      },
+      "expected": "A piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal, encyclopedia, etc.",
+      "prediction": "A part of speech that indicates, specifies and limits a noun (a, an, or the in English). In some languages the article may appear as an ending (e.g. definite article in Swedish) or there may be none (e.g. Russian, Pashto).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The editor did not revise the article.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "editor",
+        "pos": "noun"
+      },
+      "expected": "A person who edits or makes changes to documents.",
+      "prediction": "A person who edits or makes changes to documents.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor did not revise the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "revise",
+        "pos": "verb"
+      },
+      "expected": "To review, alter and amend, especially of written material.",
+      "prediction": "To review, alter and amend, especially of written material.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor did not revise the article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "article",
+        "pos": "noun"
+      },
+      "expected": "A piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal, encyclopedia, etc.",
+      "prediction": "A part of speech that indicates, specifies and limits a noun (a, an, or the in English). In some languages the article may appear as an ending (e.g. definite article in Swedish) or there may be none (e.g. Russian, Pashto).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The editors revise the articles.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "editor",
+        "pos": "noun"
+      },
+      "expected": "A person who edits or makes changes to documents.",
+      "prediction": "A person who edits or makes changes to documents.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editors revise the articles.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "revise",
+        "pos": "verb"
+      },
+      "expected": "To review, alter and amend, especially of written material.",
+      "prediction": "To review, alter and amend, especially of written material.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editors revise the articles.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "article",
+        "pos": "noun"
+      },
+      "expected": "A piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal, encyclopedia, etc.",
+      "prediction": "A part of speech that indicates, specifies and limits a noun (a, an, or the in English). In some languages the article may appear as an ending (e.g. definite article in Swedish) or there may be none (e.g. Russian, Pashto).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The careful editor revises the article thoroughly.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "editor",
+        "pos": "noun"
+      },
+      "expected": "A person who edits or makes changes to documents.",
+      "prediction": "A person who edits or makes changes to documents.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The careful editor revises the article thoroughly.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "careful",
+        "pos": "adjective"
+      },
+      "expected": "Taking care; attentive to potential danger, error or harm; cautious.",
+      "prediction": "Taking care; attentive to potential danger, error or harm; cautious.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The careful editor revises the article thoroughly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "revise",
+        "pos": "verb"
+      },
+      "expected": "To review, alter and amend, especially of written material.",
+      "prediction": "To review, alter and amend, especially of written material.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The careful editor revises the article thoroughly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "article",
+        "pos": "noun"
+      },
+      "expected": "A piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal, encyclopedia, etc.",
+      "prediction": "A part of speech that indicates, specifies and limits a noun (a, an, or the in English). In some languages the article may appear as an ending (e.g. definite article in Swedish) or there may be none (e.g. Russian, Pashto).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The careful editor revises the article thoroughly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "thoroughly",
+        "pos": "adverb"
+      },
+      "expected": "In a thorough or complete manner.",
+      "prediction": "In a thorough or complete manner.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor revised an article.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "editor",
+        "pos": "noun"
+      },
+      "expected": "A person who edits or makes changes to documents.",
+      "prediction": "A person who edits or makes changes to documents.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor revised an article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "revise",
+        "pos": "verb"
+      },
+      "expected": "To review, alter and amend, especially of written material.",
+      "prediction": "To review, alter and amend, especially of written material.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor revised an article.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "article",
+        "pos": "noun"
+      },
+      "expected": "A piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal, encyclopedia, etc.",
+      "prediction": "A part of speech that indicates, specifies and limits a noun (a, an, or the in English). In some languages the article may appear as an ending (e.g. definite article in Swedish) or there may be none (e.g. Russian, Pashto).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor explains the concept.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "professor",
+        "pos": "noun"
+      },
+      "expected": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "prediction": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The professor explains the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "explain",
+        "pos": "verb"
+      },
+      "expected": "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.",
+      "prediction": "To make something plain or intelligible.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor explains the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "concept",
+        "pos": "noun"
+      },
+      "expected": "An abstract and general idea; an abstraction.",
+      "prediction": "A description of supported operations on a type, including their syntax and semantics.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professors explain the concept.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "professor",
+        "pos": "noun"
+      },
+      "expected": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "prediction": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The professors explain the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "explain",
+        "pos": "verb"
+      },
+      "expected": "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.",
+      "prediction": "To make something plain or intelligible.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professors explain the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "concept",
+        "pos": "noun"
+      },
+      "expected": "An abstract and general idea; an abstraction.",
+      "prediction": "Understanding retained in the mind, from experience, reasoning and imagination; a generalization (generic, basic form), or abstraction (mental impression), of a particular set of instances or occurrences (specific, though different, recorded manifestations of the concept).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor explained the concept.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "professor",
+        "pos": "noun"
+      },
+      "expected": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "prediction": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The professor explained the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "explain",
+        "pos": "verb"
+      },
+      "expected": "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.",
+      "prediction": "To make something plain or intelligible.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor explained the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "concept",
+        "pos": "noun"
+      },
+      "expected": "An abstract and general idea; an abstraction.",
+      "prediction": "A description of supported operations on a type, including their syntax and semantics.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor does not explain the concept.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "professor",
+        "pos": "noun"
+      },
+      "expected": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "prediction": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The professor does not explain the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "explain",
+        "pos": "verb"
+      },
+      "expected": "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.",
+      "prediction": "To make something plain or intelligible.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor does not explain the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "concept",
+        "pos": "noun"
+      },
+      "expected": "An abstract and general idea; an abstraction.",
+      "prediction": "A description of supported operations on a type, including their syntax and semantics.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor did not explain the concept.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "professor",
+        "pos": "noun"
+      },
+      "expected": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "prediction": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The professor did not explain the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "explain",
+        "pos": "verb"
+      },
+      "expected": "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.",
+      "prediction": "To make something plain or intelligible.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor did not explain the concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "concept",
+        "pos": "noun"
+      },
+      "expected": "An abstract and general idea; an abstraction.",
+      "prediction": "A description of supported operations on a type, including their syntax and semantics.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professors explain the concepts.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "professor",
+        "pos": "noun"
+      },
+      "expected": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "prediction": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The professors explain the concepts.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "explain",
+        "pos": "verb"
+      },
+      "expected": "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.",
+      "prediction": "To make something plain or intelligible.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professors explain the concepts.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "concept",
+        "pos": "noun"
+      },
+      "expected": "An abstract and general idea; an abstraction.",
+      "prediction": "Understanding retained in the mind, from experience, reasoning and imagination; a generalization (generic, basic form), or abstraction (mental impression), of a particular set of instances or occurrences (specific, though different, recorded manifestations of the concept).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The patient professor explains the concept clearly.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "professor",
+        "pos": "noun"
+      },
+      "expected": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "prediction": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The patient professor explains the concept clearly.",
+      "target": {
+        "occurrence_id": "sentence.subject.adjectives.0",
+        "lemma": "patient",
+        "pos": "adjective"
+      },
+      "expected": "Willing to wait if necessary; not losing one's temper while waiting.",
+      "prediction": "Willing to wait if necessary; not losing one's temper while waiting.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The patient professor explains the concept clearly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "explain",
+        "pos": "verb"
+      },
+      "expected": "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.",
+      "prediction": "To make something plain or intelligible.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The patient professor explains the concept clearly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "concept",
+        "pos": "noun"
+      },
+      "expected": "An abstract and general idea; an abstraction.",
+      "prediction": "A description of supported operations on a type, including their syntax and semantics.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The patient professor explains the concept clearly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "clearly",
+        "pos": "adverb"
+      },
+      "expected": "In a clear manner.",
+      "prediction": "To a degree clearly discernible.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor explained a concept.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "professor",
+        "pos": "noun"
+      },
+      "expected": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "prediction": "A teacher or faculty member at a college or university regardless of formal rank.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The professor explained a concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "explain",
+        "pos": "verb"
+      },
+      "expected": "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of.",
+      "prediction": "To make something plain or intelligible.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The professor explained a concept.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "concept",
+        "pos": "noun"
+      },
+      "expected": "An abstract and general idea; an abstraction.",
+      "prediction": "A description of supported operations on a type, including their syntax and semantics.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "Amira laughed.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "laugh",
+        "pos": "verb"
+      },
+      "expected": "To show mirth, satisfaction, or derision, by peculiar movement of the muscles of the face, particularly of the mouth, causing a lighting up of the face and eyes, and usually accompanied by the emission of explosive or chuckling sounds from the chest and throat; to indulge in laughter.",
+      "prediction": "To show mirth, satisfaction, or derision, by peculiar movement of the muscles of the face, particularly of the mouth, causing a lighting up of the face and eyes, and usually accompanied by the emission of explosive or chuckling sounds from the chest and throat; to indulge in laughter.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The lamp shines brightly.",
+      "target": {
+        "occurrence_id": "sentence.subject.head",
+        "lemma": "lamp",
+        "pos": "noun"
+      },
+      "expected": "A piece of furniture holding one or more electric light sockets.",
+      "prediction": "A device containing oil, burnt through a wick for illumination; an oil lamp.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The lamp shines brightly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "shine",
+        "pos": "verb"
+      },
+      "expected": "To emit or reflect light so as to glow.",
+      "prediction": "To cause (something) to be smooth and shiny by rubbing; put a shine on (something); polish (something).",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "The lamp shines brightly.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "brightly",
+        "pos": "adverb"
+      },
+      "expected": "In a bright manner.",
+      "prediction": "In a bright manner.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The child drew the picture yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The driver washed the car yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repaired the bridge yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The judge reviewed the case yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The editor revised the article yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The professor explained the concept yesterday.",
+      "target": {
+        "occurrence_id": "sentence.predicate.adverbs.0",
+        "lemma": "yesterday",
+        "pos": "adverb"
+      },
+      "expected": "On the day before today.",
+      "prediction": "On the day before today.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The driver washes the old car.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.adjectives.0",
+        "lemma": "old",
+        "pos": "adjective"
+      },
+      "expected": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "prediction": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "The worker repairs the old bridge.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.adjectives.0",
+        "lemma": "old",
+        "pos": "adjective"
+      },
+      "expected": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "prediction": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "You all read the old book.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.adjectives.0",
+        "lemma": "old",
+        "pos": "adjective"
+      },
+      "expected": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "prediction": "Of an object, concept, relationship, etc., having existed for a relatively long period of time.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "I help Laura.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "help",
+        "pos": "verb"
+      },
+      "expected": "To provide assistance to (someone or something).",
+      "prediction": "To provide assistance to (someone or something).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "They see Pablo.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "see",
+        "pos": "verb"
+      },
+      "expected": "To perceive or detect someone or something with the eyes, or as if by sight.",
+      "prediction": "To perceive or detect someone or something with the eyes, or as if by sight.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "I help the doctor.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "help",
+        "pos": "verb"
+      },
+      "expected": "To provide assistance to (someone or something).",
+      "prediction": "To provide assistance to (someone or something).",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "I help the doctor.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "doctor",
+        "pos": "noun"
+      },
+      "expected": "A physician; a member of the medical profession; one who is trained and licensed to heal the sick or injured. The final examination and qualification may award a doctor degree in which case the post-nominal letters are DO, DPM, MD, DMD, or DDS in the US, or MBBS or BDS in the UK.",
+      "prediction": "A physician; a member of the medical profession; one who is trained and licensed to heal the sick or injured. The final examination and qualification may award a doctor degree in which case the post-nominal letters are DO, DPM, MD, DMD, or DDS in the US, or MBBS or BDS in the UK.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "They see the artist.",
+      "target": {
+        "occurrence_id": "sentence.predicate.head",
+        "lemma": "see",
+        "pos": "verb"
+      },
+      "expected": "To perceive or detect someone or something with the eyes, or as if by sight.",
+      "prediction": "To perceive or detect someone or something with the eyes, or as if by sight.",
+      "status": "resolved",
+      "correct": true
+    },
+    {
+      "sentence": "They see the artist.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "artist",
+        "pos": "noun"
+      },
+      "expected": "A person who creates art.",
+      "prediction": "A person who creates art as an occupation.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "She saw the seal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "seal",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A stamp used to impress a design on a soft substance such as wax.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "They noticed the seal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "seal",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A stamp used to impress a design on a soft substance such as wax.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "We found the seal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "seal",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A stamp used to impress a design on a soft substance such as wax.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "He described the seal.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "seal",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A stamp used to impress a design on a soft substance such as wax.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "She saw the club.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "club",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A heavy object, often a kind of stick, intended for use as a bludgeoning weapon or a plaything.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "They noticed the club.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "club",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A heavy object, often a kind of stick, intended for use as a bludgeoning weapon or a plaything.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "We found the club.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "club",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A heavy object, often a kind of stick, intended for use as a bludgeoning weapon or a plaything.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "He described the club.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "club",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A heavy object, often a kind of stick, intended for use as a bludgeoning weapon or a plaything.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "She saw the palm.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "palm",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "Triumph; victory.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "They noticed the palm.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "palm",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "Triumph; victory.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "We found the palm.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "palm",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "A metallic disk attached to a strap and worn in the palm of the hand; used to push the needle through the canvas, in sewing sails, etc.",
+      "status": "resolved",
+      "correct": false
+    },
+    {
+      "sentence": "He described the palm.",
+      "target": {
+        "occurrence_id": "sentence.predicate.object.head",
+        "lemma": "palm",
+        "pos": "noun"
+      },
+      "expected": "__uncertain__",
+      "prediction": "Triumph; victory.",
+      "status": "resolved",
+      "correct": false
+    }
+  ]
+}

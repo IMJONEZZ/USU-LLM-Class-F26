@@ -1,8 +1,10 @@
-# USU LLM Class — Fall 2026
+# English-to-Spanish Translator
 
-Homework-submission repository for USU LLM Class DSAI-5810/6810.
+A neuro-symbolic translator developed for USU LLM Class DSAI-5810/6810. It combines English structural analysis and dictionary sense selection with a bilingual dictionary and Grammatical Framework Spanish realization.
 
-> Assignments and course materials will be added throughout the Fall 2026 semester.
+## Local translator app
+
+See the [translator documentation index](docs/README.md) for setup, both models, the inference pipeline, API, deployment, training, and evaluation. Start with the [deployment guide](docs/deployment.md).
 
 ## Contributing
 
@@ -45,7 +47,3 @@ uv run ruff check
 uv run ruff format --check .
 uv run pytest
 ```
-
-### AI assistance
-
-The course supports Claude Code and Codex. Both assistants follow the same student-learning and academic-integrity expectations in [AGENTS.md](AGENTS.md).

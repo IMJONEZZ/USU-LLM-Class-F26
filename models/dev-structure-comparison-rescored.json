@@ -1,0 +1,2302 @@
+{
+  "dataset": "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/heldout_evaluation/dev_structure.jsonl",
+  "note": "Development examples have been inspected and are not an unbiased final test. Rescored saved predictions after lemma whitespace normalization and stricter source-form alignment; no model was rerun.",
+  "models": {
+    "baseline": {
+      "model": "models/pythia-structure-english-aspect-lora",
+      "total": 10,
+      "exact": 3,
+      "field_correct": {
+        "tense": 10,
+        "past_aspect": 10,
+        "polarity": 10,
+        "subject": 8,
+        "predicate": 3
+      },
+      "errors": 0,
+      "results": [
+        {
+          "sentence": "The hungry duck bites the snail.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": false,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "The hungry duck bites the snail.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry duck",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "duck",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "nonperson",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snail",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "The hungry duck bites the snail.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry duck",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "duck",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "person",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snail",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": [
+                {
+                  "occurrence_id": "sentence.predicate.adverbs.0",
+                  "lemma": "fast",
+                  "pos": "adverb"
+                }
+              ]
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis added or misplaced adverb 'fast': no matching English form was found in 'The hungry duck bites the snail.'."
+          }
+        },
+        {
+          "sentence": "He ducks the jab.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "He ducks the jab.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "duck",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the jab",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "jab",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "He ducks the jab.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "jab",
+                "pos": "verb"
+              },
+              "object": null,
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis left English words unrepresented: ducks. The sentence may use an unsupported construction or the model may have omitted words."
+          }
+        },
+        {
+          "sentence": "The hungry mole bites the snail.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": false,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "The hungry mole bites the snail.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry mole",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "mole",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "nonperson",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snail",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "The hungry mole bites the snail.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry mole",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "mole",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "person",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snail",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": [
+                {
+                  "occurrence_id": "sentence.predicate.adverbs.0",
+                  "lemma": "biting",
+                  "pos": "adverb"
+                }
+              ]
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis added or misplaced adverb 'biting': no matching English form was found in 'The hungry mole bites the snail.'."
+          }
+        },
+        {
+          "sentence": "She conceals the purple mole.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "She conceals the purple mole.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "conceal",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the purple mole",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "mole",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": [
+                  {
+                    "occurrence_id": "sentence.predicate.object.adjectives.0",
+                    "lemma": "purple",
+                    "pos": "adjective"
+                  }
+                ]
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "She conceals the purple mole.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "conceal",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the purple mole",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "mole",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis left English words unrepresented: purple. The sentence may use an unsupported construction or the model may have omitted words."
+          }
+        },
+        {
+          "sentence": "She peels the orange.",
+          "exact": true,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": true
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "She peels the orange.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "peel",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the orange",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "orange",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "She peels the orange.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "peel",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the orange",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "orange",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": true,
+            "reason": null
+          }
+        },
+        {
+          "sentence": "She peels the orange squash.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "She peels the orange squash.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "peel",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the orange squash",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "squash",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": [
+                  {
+                    "occurrence_id": "sentence.predicate.object.adjectives.0",
+                    "lemma": "orange",
+                    "pos": "adjective"
+                  }
+                ]
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "She peels the orange squash.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "peel",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the orange squash",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "squash",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis left English words unrepresented: orange. The sentence may use an unsupported construction or the model may have omitted words."
+          }
+        },
+        {
+          "sentence": "He gently hugs the dolphin.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "He gently hugs the dolphin.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "hug",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the dolphin",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "dolphin",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": [
+                {
+                  "occurrence_id": "sentence.predicate.adverbs.0",
+                  "lemma": "gently",
+                  "pos": "adverb"
+                }
+              ]
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "He gently hugs the dolphin.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "gently",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the dolphin",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "dolphin",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis left English words unrepresented: hugs. The sentence may use an unsupported construction or the model may have omitted words."
+          }
+        },
+        {
+          "sentence": "He silently unfastens the buckle.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "He silently unfastens the buckle.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "unfasten",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the buckle",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "buckle",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": [
+                {
+                  "occurrence_id": "sentence.predicate.adverbs.0",
+                  "lemma": "silently",
+                  "pos": "adverb"
+                }
+              ]
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "He silently unfastens the buckle.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "silently",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the buckle",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "buckle",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "person",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis left English words unrepresented: unfastens. The sentence may use an unsupported construction or the model may have omitted words."
+          }
+        },
+        {
+          "sentence": "The hungry ducks do not bite the snails.",
+          "exact": true,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": true
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "The hungry ducks do not bite the snails.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "negative",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry ducks",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "duck",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "nonperson",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "plural",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snails",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "plural",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "The hungry ducks do not bite the snails.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "negative",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry ducks",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "duck",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "nonperson",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "plural",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snails",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "plural",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": true,
+            "reason": null
+          }
+        },
+        {
+          "sentence": "The violinist will tune the cello.",
+          "exact": true,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": true
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "The violinist will tune the cello.",
+            "sentence_type": "statement",
+            "tense": "future",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The violinist",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "violinist",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "person",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "tune",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the cello",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "cello",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "The violinist will tune the cello.",
+            "sentence_type": "statement",
+            "tense": "future",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The violinist",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "violinist",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "person",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "tune",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the cello",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "cello",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": true,
+            "reason": null
+          }
+        }
+      ],
+      "source_coverage_passed": 3
+    },
+    "candidate": {
+      "model": "models/pythia-structure-preverbal-v1",
+      "total": 10,
+      "exact": 4,
+      "field_correct": {
+        "tense": 10,
+        "past_aspect": 10,
+        "polarity": 10,
+        "subject": 7,
+        "predicate": 6
+      },
+      "errors": 0,
+      "results": [
+        {
+          "sentence": "The hungry duck bites the snail.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": false,
+            "predicate": true
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "The hungry duck bites the snail.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry duck",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "duck",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "nonperson",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snail",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "The hungry duck bites the snail.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry duck",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "duck",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "person",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snail",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": true,
+            "reason": null
+          }
+        },
+        {
+          "sentence": "He ducks the jab.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "He ducks the jab.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "duck",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the jab",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "jab",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "He ducks the jab.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "jab",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the jab",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "jab",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis left English words unrepresented: ducks. The sentence may use an unsupported construction or the model may have omitted words."
+          }
+        },
+        {
+          "sentence": "The hungry mole bites the snail.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": false,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "The hungry mole bites the snail.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry mole",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "mole",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "nonperson",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snail",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "The hungry mole bites the snail.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry mole",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "mole",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "person",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bit",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snail",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis added or misplaced verb 'bit': no matching English form was found in 'The hungry mole bites the snail.'."
+          }
+        },
+        {
+          "sentence": "She conceals the purple mole.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "She conceals the purple mole.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "conceal",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the purple mole",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "mole",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": [
+                  {
+                    "occurrence_id": "sentence.predicate.object.adjectives.0",
+                    "lemma": "purple",
+                    "pos": "adjective"
+                  }
+                ]
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "She conceals the purple mole.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "conceal",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the purple mole",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "mole",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis left English words unrepresented: purple. The sentence may use an unsupported construction or the model may have omitted words."
+          }
+        },
+        {
+          "sentence": "She peels the orange.",
+          "exact": true,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": true
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "She peels the orange.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "peel",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the orange",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "orange",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "She peels the orange.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "peel",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the orange",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "orange",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": true,
+            "reason": null
+          }
+        },
+        {
+          "sentence": "She peels the orange squash.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": false
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "She peels the orange squash.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "peel",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the orange squash",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "squash",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": [
+                  {
+                    "occurrence_id": "sentence.predicate.object.adjectives.0",
+                    "lemma": "orange",
+                    "pos": "adjective"
+                  }
+                ]
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "She peels the orange squash.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "She",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "she",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "peel",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the orange squash",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "squash",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis left English words unrepresented: orange. The sentence may use an unsupported construction or the model may have omitted words."
+          }
+        },
+        {
+          "sentence": "He gently hugs the dolphin.",
+          "exact": true,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": true
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "He gently hugs the dolphin.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "hug",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the dolphin",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "dolphin",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": [
+                {
+                  "occurrence_id": "sentence.predicate.adverbs.0",
+                  "lemma": "gently",
+                  "pos": "adverb"
+                }
+              ]
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "He gently hugs the dolphin.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "hug",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the dolphin",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "dolphin",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": [
+                {
+                  "occurrence_id": "sentence.predicate.adverbs.0",
+                  "lemma": "gently",
+                  "pos": "adverb"
+                }
+              ]
+            }
+          },
+          "source_coverage": {
+            "passed": true,
+            "reason": null
+          }
+        },
+        {
+          "sentence": "He silently unfastens the buckle.",
+          "exact": true,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": true
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "He silently unfastens the buckle.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "unfasten",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the buckle",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "buckle",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": [
+                {
+                  "occurrence_id": "sentence.predicate.adverbs.0",
+                  "lemma": "silently",
+                  "pos": "adverb"
+                }
+              ]
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "He silently unfastens the buckle.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "He",
+              "head": null,
+              "proper_name": null,
+              "referent_type": "unknown",
+              "pronoun": {
+                "lemma": "he",
+                "person": 3,
+                "referent_number": "singular"
+              },
+              "determiner": "none",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "unfasten",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the buckle",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "buckle",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": [
+                {
+                  "occurrence_id": "sentence.predicate.adverbs.0",
+                  "lemma": "silently",
+                  "pos": "adverb"
+                }
+              ]
+            }
+          },
+          "source_coverage": {
+            "passed": true,
+            "reason": null
+          }
+        },
+        {
+          "sentence": "The hungry ducks do not bite the snails.",
+          "exact": false,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": false,
+            "predicate": true
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "The hungry ducks do not bite the snails.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "negative",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry ducks",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "duck",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "nonperson",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "plural",
+              "adjectives": [
+                {
+                  "occurrence_id": "sentence.subject.adjectives.0",
+                  "lemma": "hungry",
+                  "pos": "adjective"
+                }
+              ]
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snails",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "plural",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "The hungry ducks do not bite the snails.",
+            "sentence_type": "statement",
+            "tense": "present",
+            "past_aspect": "not_applicable",
+            "polarity": "negative",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The hungry ducks",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "duck",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "nonperson",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "plural",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "bite",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the snails",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "snail",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "plural",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": false,
+            "reason": "Structural analysis left English words unrepresented: hungry. The sentence may use an unsupported construction or the model may have omitted words."
+          }
+        },
+        {
+          "sentence": "The violinist will tune the cello.",
+          "exact": true,
+          "fields": {
+            "tense": true,
+            "past_aspect": true,
+            "polarity": true,
+            "subject": true,
+            "predicate": true
+          },
+          "expected": {
+            "schema_version": "1.0",
+            "text": "The violinist will tune the cello.",
+            "sentence_type": "statement",
+            "tense": "future",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The violinist",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "violinist",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "person",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "tune",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the cello",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "cello",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "prediction": {
+            "schema_version": "1.0",
+            "text": "The violinist will tune the cello.",
+            "sentence_type": "statement",
+            "tense": "future",
+            "past_aspect": "not_applicable",
+            "polarity": "positive",
+            "subject": {
+              "type": "noun_phrase",
+              "text": "The violinist",
+              "head": {
+                "occurrence_id": "sentence.subject.head",
+                "lemma": "violinist",
+                "pos": "noun"
+              },
+              "proper_name": null,
+              "referent_type": "person",
+              "pronoun": null,
+              "determiner": "definite",
+              "number": "singular",
+              "adjectives": []
+            },
+            "predicate": {
+              "head": {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "tune",
+                "pos": "verb"
+              },
+              "object": {
+                "type": "noun_phrase",
+                "text": "the cello",
+                "head": {
+                  "occurrence_id": "sentence.predicate.object.head",
+                  "lemma": "cello",
+                  "pos": "noun"
+                },
+                "proper_name": null,
+                "referent_type": "nonperson",
+                "pronoun": null,
+                "determiner": "definite",
+                "number": "singular",
+                "adjectives": []
+              },
+              "adverbs": []
+            }
+          },
+          "source_coverage": {
+            "passed": true,
+            "reason": null
+          }
+        }
+      ],
+      "source_coverage_passed": 5
+    }
+  }
+}

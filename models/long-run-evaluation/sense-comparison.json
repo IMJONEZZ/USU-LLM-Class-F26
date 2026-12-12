@@ -1,0 +1,738 @@
+{
+  "dataset": "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/heldout_evaluation/sentences.jsonl",
+  "note": "Uses assistant-authored gold structure and glosses on inspected development cases; not an unbiased final test.",
+  "models": {
+    "baseline": {
+      "model": "models/pythia-gloss-grounded-lora",
+      "total": 27,
+      "exact_gloss_matches": 16,
+      "resolved_matches": 16,
+      "errors": 0,
+      "results": [
+        {
+          "id": "heldout-v4-name-01",
+          "sentence": "Sofia rinses the carrot.",
+          "lemma": "rinse",
+          "pos": "verb",
+          "expected_meaning": "wash quickly with water",
+          "acceptable_glosses": [
+            "To wash (something) quickly using water and no soap."
+          ],
+          "status": "resolved",
+          "gloss": "To wash (something) quickly using water and no soap.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v4-name-01",
+          "sentence": "Sofia rinses the carrot.",
+          "lemma": "carrot",
+          "pos": "noun",
+          "expected_meaning": "carrot",
+          "acceptable_glosses": [
+            "A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, family Apiaceae, especially the subspecies sativus."
+          ],
+          "status": "resolved",
+          "gloss": "A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, family Apiaceae, especially the subspecies sativus.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v3-easy-02",
+          "sentence": "She rinses the broccoli.",
+          "lemma": "rinse",
+          "pos": "verb",
+          "expected_meaning": "wash quickly with water",
+          "acceptable_glosses": [
+            "To wash (something) quickly using water and no soap."
+          ],
+          "status": "resolved",
+          "gloss": "To wash (something) quickly using water and no soap.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v3-easy-02",
+          "sentence": "She rinses the broccoli.",
+          "lemma": "broccoli",
+          "pos": "noun",
+          "expected_meaning": "broccoli",
+          "acceptable_glosses": [
+            "A plant, Brassica oleracea var. italica, of the cabbage family, Brassicaceae; especially, the tree-shaped flower and stalk that are eaten as a vegetable."
+          ],
+          "status": "resolved",
+          "gloss": "A plant, Brassica oleracea var. italica, of the cabbage family, Brassicaceae; especially, the tree-shaped flower and stalk that are eaten as a vegetable.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v3-easy-03",
+          "sentence": "He rinses the toothbrush.",
+          "lemma": "rinse",
+          "pos": "verb",
+          "expected_meaning": "wash quickly with water",
+          "acceptable_glosses": [
+            "To wash (something) quickly using water and no soap."
+          ],
+          "status": "resolved",
+          "gloss": "To wash (something) quickly using water and no soap.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v3-easy-03",
+          "sentence": "He rinses the toothbrush.",
+          "lemma": "toothbrush",
+          "pos": "noun",
+          "expected_meaning": "toothbrush",
+          "acceptable_glosses": [
+            "A brush, used with toothpaste, for cleaning the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "A brush, used with toothpaste, for cleaning the teeth.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "duck",
+          "pos": "noun",
+          "expected_meaning": "waterbird",
+          "acceptable_glosses": [
+            "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet, distinguished from swans and geese by generally being smaller and shorter-necked."
+          ],
+          "status": "resolved",
+          "gloss": "A long-necked medical urinal for men; a bed urinal.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "grip or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To cause sharp pain or damage to; to hurt or injure.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Affected by hunger; having the physical need for food.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A slow person; a sluggard.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-02",
+          "sentence": "He ducks the jab.",
+          "lemma": "duck",
+          "pos": "verb",
+          "expected_meaning": "lower the body to avoid a blow",
+          "acceptable_glosses": [
+            "To quickly lower (the head or body), often in order to prevent it from being struck by something."
+          ],
+          "status": "resolved",
+          "gloss": "To lower (something) into water; to thrust or plunge under liquid and suddenly withdraw.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-02",
+          "sentence": "He ducks the jab.",
+          "lemma": "jab",
+          "pos": "noun",
+          "expected_meaning": "boxing blow",
+          "acceptable_glosses": [
+            "A quick stab or blow; a poking or thrusting motion.",
+            "A short straight punch."
+          ],
+          "status": "resolved",
+          "gloss": "A vaccination, whether or not delivered by means of a conventional injection.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "mole",
+          "pos": "noun",
+          "expected_meaning": "pigmented skin mark",
+          "acceptable_glosses": [
+            "A naevus, a pigmented, slightly raised, and sometimes hairy spot on the skin."
+          ],
+          "status": "resolved",
+          "gloss": "An internal spy; a person who involves themself with an enemy organisation, especially an intelligence or governmental organisation, to determine and betray its secrets from within.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "conceal",
+          "pos": "verb",
+          "expected_meaning": "hide from view",
+          "acceptable_glosses": [
+            "To hide something from view or from public knowledge, to try to keep something secret."
+          ],
+          "status": "resolved",
+          "gloss": "To hide something from view or from public knowledge, to try to keep something secret.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "purple",
+          "pos": "adjective",
+          "expected_meaning": "purple colour",
+          "acceptable_glosses": [
+            "Of a purple hue."
+          ],
+          "status": "resolved",
+          "gloss": "Of a purple hue.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-05",
+          "sentence": "She peels the orange.",
+          "lemma": "orange",
+          "pos": "noun",
+          "expected_meaning": "citrus fruit",
+          "acceptable_glosses": [
+            "Any round citrus fruit with a yellow-red colour when ripe and a sour-sweet taste; the fruit of the orange tree."
+          ],
+          "status": "resolved",
+          "gloss": "Any round citrus fruit with a yellow-red colour when ripe and a sour-sweet taste; the fruit of the orange tree.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-05",
+          "sentence": "She peels the orange.",
+          "lemma": "peel",
+          "pos": "verb",
+          "expected_meaning": "remove the outer covering",
+          "acceptable_glosses": [
+            "To remove the skin or outer covering of.",
+            "To remove something from the outer or top layer of."
+          ],
+          "status": "resolved",
+          "gloss": "To remove the skin or outer covering of.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "hug",
+          "pos": "verb",
+          "expected_meaning": "embrace with the arms",
+          "acceptable_glosses": [
+            "To embrace by holding closely, especially in the arms."
+          ],
+          "status": "resolved",
+          "gloss": "To hold fast; to cling to; to cherish.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "dolphin",
+          "pos": "noun",
+          "expected_meaning": "aquatic mammal",
+          "acceptable_glosses": [
+            "A carnivorous cetacean, typically with a beak-like snout, famed for their intelligence and occasional willingness to approach humans."
+          ],
+          "status": "resolved",
+          "gloss": "A carnivorous cetacean, typically with a beak-like snout, famed for their intelligence and occasional willingness to approach humans.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "gently",
+          "pos": "adverb",
+          "expected_meaning": "with gentleness",
+          "acceptable_glosses": [
+            "In a gentle manner; to a gentle degree.",
+            "In a manner characterized by gentleness",
+            "Without strong force or quickness: softly, lightly."
+          ],
+          "status": "resolved",
+          "gloss": "In a gentle manner; to a gentle degree.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "duck",
+          "pos": "noun",
+          "expected_meaning": "waterbird",
+          "acceptable_glosses": [
+            "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet, distinguished from swans and geese by generally being smaller and shorter-necked."
+          ],
+          "status": "resolved",
+          "gloss": "A long-necked medical urinal for men; a bed urinal.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Affected by hunger; having the physical need for food.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "attack or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To cause sharp pain or damage to; to hurt or injure.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A slow person; a sluggard.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "tune",
+          "pos": "verb",
+          "expected_meaning": "adjust the pitch of a musical instrument",
+          "acceptable_glosses": [
+            "To adjust (a musical instrument) so that it produces the correct pitches."
+          ],
+          "status": "ambiguous",
+          "gloss": "To adjust the frequency of a transmitter or receiver, such as on a radio or TV transmitter or receiver, so as to send or receive an electromagnetic signal through a desired frequency band or channel.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "violinist",
+          "pos": "noun",
+          "expected_meaning": "person playing the violin",
+          "acceptable_glosses": [
+            "A person who plays the violin."
+          ],
+          "status": "resolved",
+          "gloss": "A person who plays the violin.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "cello",
+          "pos": "noun",
+          "expected_meaning": "bowed bass instrument",
+          "acceptable_glosses": [
+            "A bowed bass instrument held between the knees."
+          ],
+          "status": "resolved",
+          "gloss": "A bowed bass instrument held between the knees.",
+          "exact_gloss_match": true
+        }
+      ]
+    },
+    "candidate": {
+      "model": "models/pythia-gloss-long-lora",
+      "total": 27,
+      "exact_gloss_matches": 13,
+      "resolved_matches": 13,
+      "errors": 0,
+      "results": [
+        {
+          "id": "heldout-v4-name-01",
+          "sentence": "Sofia rinses the carrot.",
+          "lemma": "rinse",
+          "pos": "verb",
+          "expected_meaning": "wash quickly with water",
+          "acceptable_glosses": [
+            "To wash (something) quickly using water and no soap."
+          ],
+          "status": "resolved",
+          "gloss": "To wash (something) quickly using water and no soap.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v4-name-01",
+          "sentence": "Sofia rinses the carrot.",
+          "lemma": "carrot",
+          "pos": "noun",
+          "expected_meaning": "carrot",
+          "acceptable_glosses": [
+            "A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, family Apiaceae, especially the subspecies sativus."
+          ],
+          "status": "resolved",
+          "gloss": "A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, family Apiaceae, especially the subspecies sativus.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v3-easy-02",
+          "sentence": "She rinses the broccoli.",
+          "lemma": "rinse",
+          "pos": "verb",
+          "expected_meaning": "wash quickly with water",
+          "acceptable_glosses": [
+            "To wash (something) quickly using water and no soap."
+          ],
+          "status": "resolved",
+          "gloss": "To wash (something) quickly using water and no soap.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v3-easy-02",
+          "sentence": "She rinses the broccoli.",
+          "lemma": "broccoli",
+          "pos": "noun",
+          "expected_meaning": "broccoli",
+          "acceptable_glosses": [
+            "A plant, Brassica oleracea var. italica, of the cabbage family, Brassicaceae; especially, the tree-shaped flower and stalk that are eaten as a vegetable."
+          ],
+          "status": "resolved",
+          "gloss": "A plant, Brassica oleracea var. italica, of the cabbage family, Brassicaceae; especially, the tree-shaped flower and stalk that are eaten as a vegetable.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v3-easy-03",
+          "sentence": "He rinses the toothbrush.",
+          "lemma": "rinse",
+          "pos": "verb",
+          "expected_meaning": "wash quickly with water",
+          "acceptable_glosses": [
+            "To wash (something) quickly using water and no soap."
+          ],
+          "status": "resolved",
+          "gloss": "To wash (something) quickly using water and no soap.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v3-easy-03",
+          "sentence": "He rinses the toothbrush.",
+          "lemma": "toothbrush",
+          "pos": "noun",
+          "expected_meaning": "toothbrush",
+          "acceptable_glosses": [
+            "A brush, used with toothpaste, for cleaning the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "A brush, used with toothpaste, for cleaning the teeth.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "duck",
+          "pos": "noun",
+          "expected_meaning": "waterbird",
+          "acceptable_glosses": [
+            "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet, distinguished from swans and geese by generally being smaller and shorter-necked."
+          ],
+          "status": "resolved",
+          "gloss": "A long-necked medical urinal for men; a bed urinal.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "grip or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To bite a baited hook or other lure and thus be caught.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Not rich or fertile; poor; barren; starved.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A locomotive with a prime mover but no traction motors, used to provide extra electrical power to another locomotive.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-02",
+          "sentence": "He ducks the jab.",
+          "lemma": "duck",
+          "pos": "verb",
+          "expected_meaning": "lower the body to avoid a blow",
+          "acceptable_glosses": [
+            "To quickly lower (the head or body), often in order to prevent it from being struck by something."
+          ],
+          "status": "resolved",
+          "gloss": "To lower (something) into water; to thrust or plunge under liquid and suddenly withdraw.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-02",
+          "sentence": "He ducks the jab.",
+          "lemma": "jab",
+          "pos": "noun",
+          "expected_meaning": "boxing blow",
+          "acceptable_glosses": [
+            "A quick stab or blow; a poking or thrusting motion.",
+            "A short straight punch."
+          ],
+          "status": "resolved",
+          "gloss": "A medical hypodermic injection (vaccination or inoculation).",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "mole",
+          "pos": "noun",
+          "expected_meaning": "pigmented skin mark",
+          "acceptable_glosses": [
+            "A naevus, a pigmented, slightly raised, and sometimes hairy spot on the skin."
+          ],
+          "status": "resolved",
+          "gloss": "A kind of self-propelled excavator used to form underground drains, or to clear underground pipelines.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "conceal",
+          "pos": "verb",
+          "expected_meaning": "hide from view",
+          "acceptable_glosses": [
+            "To hide something from view or from public knowledge, to try to keep something secret."
+          ],
+          "status": "resolved",
+          "gloss": "To hide something from view or from public knowledge, to try to keep something secret.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "purple",
+          "pos": "adjective",
+          "expected_meaning": "purple colour",
+          "acceptable_glosses": [
+            "Of a purple hue."
+          ],
+          "status": "resolved",
+          "gloss": "Of a purple hue.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-05",
+          "sentence": "She peels the orange.",
+          "lemma": "orange",
+          "pos": "noun",
+          "expected_meaning": "citrus fruit",
+          "acceptable_glosses": [
+            "Any round citrus fruit with a yellow-red colour when ripe and a sour-sweet taste; the fruit of the orange tree."
+          ],
+          "status": "resolved",
+          "gloss": "Orange juice.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-05",
+          "sentence": "She peels the orange.",
+          "lemma": "peel",
+          "pos": "verb",
+          "expected_meaning": "remove the outer covering",
+          "acceptable_glosses": [
+            "To remove the skin or outer covering of.",
+            "To remove something from the outer or top layer of."
+          ],
+          "status": "resolved",
+          "gloss": "To remove the skin or outer covering of.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "hug",
+          "pos": "verb",
+          "expected_meaning": "embrace with the arms",
+          "acceptable_glosses": [
+            "To embrace by holding closely, especially in the arms."
+          ],
+          "status": "resolved",
+          "gloss": "To hold fast; to cling to; to cherish.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "dolphin",
+          "pos": "noun",
+          "expected_meaning": "aquatic mammal",
+          "acceptable_glosses": [
+            "A carnivorous cetacean, typically with a beak-like snout, famed for their intelligence and occasional willingness to approach humans."
+          ],
+          "status": "resolved",
+          "gloss": "A carnivorous cetacean, typically with a beak-like snout, famed for their intelligence and occasional willingness to approach humans.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "gently",
+          "pos": "adverb",
+          "expected_meaning": "with gentleness",
+          "acceptable_glosses": [
+            "In a gentle manner; to a gentle degree.",
+            "In a manner characterized by gentleness",
+            "Without strong force or quickness: softly, lightly."
+          ],
+          "status": "resolved",
+          "gloss": "In a gentle manner; to a gentle degree.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "duck",
+          "pos": "noun",
+          "expected_meaning": "waterbird",
+          "acceptable_glosses": [
+            "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet, distinguished from swans and geese by generally being smaller and shorter-necked."
+          ],
+          "status": "resolved",
+          "gloss": "A long-necked medical urinal for men; a bed urinal.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Not rich or fertile; poor; barren; starved.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "attack or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To bite a baited hook or other lure and thus be caught.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A slow person; a sluggard.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "tune",
+          "pos": "verb",
+          "expected_meaning": "adjust the pitch of a musical instrument",
+          "acceptable_glosses": [
+            "To adjust (a musical instrument) so that it produces the correct pitches."
+          ],
+          "status": "ambiguous",
+          "gloss": "To adjust the frequency of a transmitter or receiver, such as on a radio or TV transmitter or receiver, so as to send or receive an electromagnetic signal through a desired frequency band or channel.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "violinist",
+          "pos": "noun",
+          "expected_meaning": "person playing the violin",
+          "acceptable_glosses": [
+            "A person who plays the violin."
+          ],
+          "status": "resolved",
+          "gloss": "A person who plays the violin.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "cello",
+          "pos": "noun",
+          "expected_meaning": "bowed bass instrument",
+          "acceptable_glosses": [
+            "A bowed bass instrument held between the knees."
+          ],
+          "status": "resolved",
+          "gloss": "A bowed bass instrument held between the knees.",
+          "exact_gloss_match": true
+        }
+      ]
+    }
+  }
+}
