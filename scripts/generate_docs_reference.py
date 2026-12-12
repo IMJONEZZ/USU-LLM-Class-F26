@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Regenerate a small, dependency-free reference from repository artifacts."""
 
 import ast
