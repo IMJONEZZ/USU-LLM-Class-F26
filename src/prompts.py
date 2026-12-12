@@ -1,3 +1,5 @@
+"""Build the text prompts that the model scores."""
+
 from src.schemas import Inputs
 
 PAPERS_PROMPT = """
@@ -10,10 +12,12 @@ incorrectly.
 
 
 def combine_options(q):
+    """Return the question's wrong options followed by the correct key."""
     return [d for d in q.question.distractors] + [q.question.key]
 
 
 def return_string(text):
+    """Return ``"Yes"`` for a true value and ``"No"`` for a false one."""
     if text:
         return "Yes"
     else:
@@ -21,6 +25,19 @@ def return_string(text):
 
 
 def prompt_to_user_message(inputs: Inputs) -> list[str]:
+    """Build one prompt for each candidate question.
+
+    Every prompt holds the user's answered history (skipped records are left
+    out), with a Yes or No for whether each answer was correct and the
+    confidence, followed by the candidate question and an open ``<cr>`` tag
+    for the model to complete.
+
+    Args:
+        inputs: The candidate questions and the user's history.
+
+    Returns:
+        One prompt string per candidate, in the same order.
+    """
     prompt = f"{PAPERS_PROMPT}<history>:"
     for q in inputs.history:
         if not q.skipped:

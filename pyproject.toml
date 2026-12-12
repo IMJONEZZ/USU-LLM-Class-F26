@@ -22,6 +22,7 @@ dev = [
     "pytest>=9.1.1",
     "pytest-cov>=7.1.0",
     "ruff>=0.16.4",
+    "sphinx>=9.2.0",
 ]
 
 [tool.pytest.ini_options]

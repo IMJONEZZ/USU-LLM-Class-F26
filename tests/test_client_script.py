@@ -17,7 +17,7 @@ GOOD_QUESTION = Question(
     ),
     topic="web apis",
 )
-FAKE_DATA_PATH = "src/fake_data.jsonl"
+FAKE_DATA_PATH = "data/fake_data.jsonl"
 
 
 def test_transform_reads_correctly():

@@ -180,3 +180,7 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 .env.vllm
+
+# Local data: ignored, except the fake sample the tests read
+data/*
+!data/fake_data.jsonl

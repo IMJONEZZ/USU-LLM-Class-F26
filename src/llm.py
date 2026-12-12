@@ -1,3 +1,5 @@
+"""Send prompts to the vLLM server and read the Yes and No log probabilities."""
+
 from dotenv import load_dotenv
 from requests.adapters import HTTPAdapter
 from requests.models import Response
@@ -13,6 +15,22 @@ import requests
 
 
 def send_request(prompt):
+    """Send one prompt to the vLLM server and return the HTTP response.
+
+    Asks for a single token, limited to the Yes and No token ids, with the
+    top 5 log probabilities. A 503 (the server is still starting) is retried
+    up to 20 times with a growing wait. The key comes from the
+    ``VLLM_API_KEY`` environment variable.
+
+    Args:
+        prompt: The full prompt text.
+
+    Returns:
+        The ``requests`` response.
+
+    Raises:
+        requests.HTTPError: The server answered with an error status.
+    """
     url = MODAL_URL + VLLM_URL
     retry = Retry(
         total=20, backoff_factor=5, status_forcelist=[503], allowed_methods=["POST"]
@@ -35,6 +53,16 @@ def send_request(prompt):
 
 
 def extract_logprobs(response: Response) -> dict:
+    """Read the Yes and No log probabilities out of a server response.
+
+    Tokens match ignoring case and surrounding spaces.
+
+    Returns:
+        A dict with the key ``"Yes"``, ``"No"`` or both.
+
+    Raises:
+        ValueError: The response contains neither token.
+    """
     top_logprobs = response.json()["choices"][0]["logprobs"]["top_logprobs"][0]
     token_logprobs = {}
     for token in top_logprobs:

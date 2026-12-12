@@ -1,3 +1,9 @@
+"""Settings shared by the server, the client and training.
+
+This covers the Modal URLs and regions, the Yes and No token ids, the data
+paths and split sizes, and the training and search settings.
+"""
+
 from pathlib import Path
 
 MODAL_URL = "https://madisonbsperry--optimized-learning-server.us-west.modal.direct"
@@ -21,7 +27,7 @@ VLLM_KEY_FILE = ".env.vllm"
 
 
 # training
-DATASET_PATH = "src/data.jsonl"
+DATASET_PATH = "data/data.jsonl"
 
 
 BATCH_SIZE = 5  # evaluation batch size

@@ -2,7 +2,16 @@
 
 Homework-submission repository for USU LLM Class DSAI-5810/6810.
 
-> Assignments and course materials will be added throughout the Fall 2026 semester.
+## Optimized Learning
+
+This project picks the next question to show a learner. A fine-tuned language model reads the learner's answer history and predicts, for each candidate question, whether they would answer it correctly. An MCP server on [Modal](https://modal.com) returns the candidate with the lowest predicted chance, through one tool, `select_hardest_question`.
+
+The full documentation covers usage, the MCP server, retraining and the API reference. Build it with `make docs`, then open `docs/_build/html/index.html`.
+
+### Data and keys
+
+- `data/` holds the answer history. Git ignores it, except `data/fake_data.jsonl`, which the tests read.
+- The client needs `MODAL_ID` and `MODAL_SECRET` in `.env`. Downloading the base model needs `HF_TOKEN`. See the Usage page of the documentation.
 
 ## Contributing
 
@@ -16,15 +25,17 @@ Then sync the project:
 uv sync
 ```
 
-### Start experimenting
-
-Run the entrypoint script:
+### Common commands
 
 ```bash
-uv run src/main.py
+make deploy_server   # deploy the vLLM server and the MCP server to Modal
+make check_logs      # stream the logs of the deployed app
+make stop            # stop the deployed app
+make test            # run every test, including the ones that call the live server
+make docs            # build the documentation
 ```
 
-If you prefer a Jupyter notebook:
+To work in a Jupyter notebook:
 
 ```bash
 uv run --with jupyter jupyter lab

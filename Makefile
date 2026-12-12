@@ -26,3 +26,6 @@ FUNC ?= train_on_gpu
 
 run_modal_function:
 	$(location) run modal run src/modal_server.py::$(FUNC)
+.PHONY: docs
+docs:
+	$(location) run sphinx-build -M html docs docs/_build

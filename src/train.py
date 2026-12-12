@@ -1,3 +1,5 @@
+"""Turn answer history into training data, score predictions and time training steps."""
+
 import math
 import time
 
@@ -20,6 +22,18 @@ from src.schemas import Inputs, Question
 
 
 def build_examples(history_path):
+    """Build one training example for each non-skipped history record.
+
+    The prompt holds up to the 5 records before it as history, then the
+    question. The completion is ``" Yes"`` if the user answered correctly and
+    ``" No"`` if not.
+
+    Args:
+        history_path: Path of the JSONL history file.
+
+    Returns:
+        A list of dicts with the keys ``prompt`` and ``completion``.
+    """
     records = transform_for_api(history_path)
     examples = []
     for i, past in enumerate(records):
@@ -72,6 +86,20 @@ def time_folds(history_path, n_folds) -> list:
 
 
 def evaluate_dataset(dataset, tokenizer, model) -> pd.DataFrame:
+    """Predict Yes or No for every prompt in a dataset.
+
+    Runs the model in batches and compares the Yes and No logits at the last
+    token. The prediction is Yes when the Yes logit is higher.
+
+    Args:
+        dataset: Has the columns ``prompt`` and ``completion``.
+        tokenizer: Must pad on the left, so the last position is a real token.
+        model: The language model.
+
+    Returns:
+        A table with one row per prompt and the columns ``true_yes``,
+        ``pred_yes``, ``yes_logit`` and ``no_logit``.
+    """
     test_prompts = dataset["prompt"]
 
     test_pred_yes = []
@@ -126,11 +154,13 @@ class StepTimer(TrainerCallback):
         self.peak_reserved = 0  # bytes the process holds, closer to nvidia-smi
 
     def on_step_begin(self, args, state, control, **kwargs):
+        """Reset the memory peaks and start the clock."""
         torch.cuda.reset_peak_memory_stats()
         torch.cuda.synchronize()
         self.start = time.perf_counter()
 
     def on_step_end(self, args, state, control, **kwargs):
+        """Record the step's wall time and update the memory peaks."""
         torch.cuda.synchronize()
         self.times.append(time.perf_counter() - self.start)
         self.peak_allocated = max(

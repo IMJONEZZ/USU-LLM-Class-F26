@@ -1,3 +1,5 @@
+"""The Modal app: the vLLM server, the MCP server and the training jobs."""
+
 import json
 import os
 import secrets
@@ -72,6 +74,8 @@ training_image = (
     )
     .env({"HF_XET_HIGH_PERFORMANCE": "1"})
     .add_local_dir("src", remote_path="/root/src")
+    # training reads DATASET_PATH, which is relative to /root
+    .add_local_dir("data", remote_path="/root/data")
 )
 
 mcp_image = (
@@ -90,6 +94,13 @@ RUNS_IN_PROCESS = 0  # counts train_on_gpu calls in this process
     secrets=[modal.Secret.from_dotenv()],
 )  # .as_posix() converts a path object into a string
 def download_original_model():
+    """Copy the base model weights from Hugging Face onto the models volume.
+
+    Does nothing when ``model.safetensors`` is already on the volume. Needs
+    ``HF_TOKEN`` in the container environment.
+
+    Run with make download_model
+    """
     from huggingface_hub import snapshot_download
 
     if (MODEL_DIR / MODEL_NAME / "model.safetensors").exists():
@@ -118,8 +129,15 @@ def download_original_model():
     secrets=[vllm_secret],
 )
 class Server:
+    """The vLLM server that scores prompts on a GPU.
+
+    It starts when a request arrives and shuts down after ``SCALEDOWN_WINDOW``
+    without requests.
+    """
+
     @modal.enter()
     def start(self):
+        """Start ``vllm serve`` on the merged model in a subprocess."""
         import subprocess
 
         cmd = [
@@ -144,6 +162,7 @@ class Server:
 
     @modal.exit()
     def stop(self):
+        """Stop the vLLM subprocess."""
         self.process.terminate()
 
 
@@ -184,6 +203,7 @@ def select_hardest_question(inputs: Inputs) -> dict:
 
 
 def make_mcp_server():
+    """Build the MCP server with ``select_hardest_question`` as its only tool."""
     from fastmcp import FastMCP
 
     mcp = FastMCP("Optimized Learning Server")
@@ -195,6 +215,10 @@ def make_mcp_server():
 @app.function(image=mcp_image, secrets=[vllm_secret])
 @modal.asgi_app(requires_proxy_auth=True)
 def web():
+    """Serve the MCP server over HTTP at ``/mcp``.
+
+    Stateless streamable HTTP, behind Modal proxy auth.
+    """
     mcp = make_mcp_server()
     return mcp.http_app(transport="streamable-http", stateless_http=True)
 
@@ -206,6 +230,14 @@ def web():
     volumes={MODEL_DIR: models_volume},
 )
 def get_test_predictions(path: str):
+    """Score the test split with the model at ``path``.
+
+    Used on the untrained base model to get a baseline.
+
+    Returns:
+        The dict from ``score_predictions``: counts, accuracy, precision and
+        recall.
+    """
     from unsloth import FastLanguageModel
 
     from src.train import (
@@ -243,6 +275,22 @@ def get_test_predictions(path: str):
     max_inputs=1,  # fresh container per run, so no model/optimizer/cache carries over
 )
 def train_on_gpu(cfg: dict | None = None):
+    """Fine-tune the base model with LoRA on one GPU.
+
+    ``cfg`` overrides the keys of ``TRAIN_DEFAULTS``. Three more keys pick the
+    kind of run: ``fold`` trains on one time-ordered cross-validation fold,
+    ``final`` trains on train plus validation and scores the test split, and
+    ``scores`` also returns the per-example logits.
+
+    Args:
+        cfg: ``None`` for a full run that saves the adapter to the runs
+            volume. A dict for a sweep run, which saves nothing (a ``final``
+            run saves its adapter under ``final_seed<seed>``).
+
+    Returns:
+        A dict of metrics: eval loss before and after training, the last
+        training loss, step times, memory peaks and the merged config.
+    """
     # cfg=None: full run that saves the adapter. cfg=dict: sweep run, saves nothing.
     # Neither merges; use merge_adapter for that.
     global RUNS_IN_PROCESS
@@ -353,6 +401,11 @@ def train_on_gpu(cfg: dict | None = None):
     volumes={MODEL_DIR: models_volume, RUNS_DIR: runs_volume},
 )
 def merge_adapter():
+    """Merge the adapter of ``SERVED_MODEL`` into a 16-bit model for vLLM.
+
+    Saves the merged model and copies the tokenizer files next to it on the
+    models volume.
+    """
     # Merges runs/SERVED_MODEL/adapter
     # into a 16-bit model for vLLM.
     import shutil
@@ -375,6 +428,15 @@ def merge_adapter():
 
 @app.local_entrypoint()
 def sweep(out: str = "/tmp/pi-scratchpad/sweep3/results.json"):
+    """Run every ``SWEEP`` config for every seed, in parallel on Modal.
+
+    A failed run is recorded as an error and does not stop the sweep.
+
+    Args:
+        out: JSON file to write. It holds every run and a per-config summary
+            (mean and standard deviation of eval loss, seconds per example
+            and peak memory).
+    """
     # one A10 per run, in parallel; a failed run (e.g. out of memory) is recorded, not fatal
     jobs = [{**cfg, "seed": s} for cfg in SWEEP for s in SEEDS]
     results = []
@@ -428,6 +490,19 @@ def sweep(out: str = "/tmp/pi-scratchpad/sweep3/results.json"):
 def tune(
     out: str = "/tmp/pi-scratchpad/tune1", n_trials: int = N_TRIALS, grid: bool = False
 ):
+    """Search hyperparameters with Optuna.
+
+    Each trial is one config. Its folds and seeds train in parallel on Modal,
+    and the trial's value is the mean eval loss. A trial with any failed run
+    is pruned.
+
+    Args:
+        out: Folder for ``study.db`` and ``trials.csv``. Running again with the
+            same folder resumes the study, and ``n_trials`` adds that many more.
+        n_trials: How many trials to run.
+        grid: ``True`` tries the combinations in ``FINAL_SPACE`` instead of
+            sampling ``SEARCH_SPACE``.
+    """
     # Optuna runs here; each trial's folds x seeds run on Modal in parallel.
     # Re-running with the same out resumes the study; n_trials adds that many more.
     # grid=True runs every combination in FINAL_SPACE once instead of sampling SEARCH_SPACE.
@@ -485,6 +560,11 @@ def tune(
 
 @app.local_entrypoint()
 def final(out: str = "/tmp/pi-scratchpad/final1"):
+    """Train ``FINAL_CONFIG`` once per seed and score the untrained baseline.
+
+    Args:
+        out: Folder that receives ``final.json`` with the runs and the baseline.
+    """
     # Trained model: FINAL_CONFIG once per seed. Baseline: the untrained base model.
     # Baseline loss is the first eval of each run (before any update); LoRA starts as a no-op.
     jobs = [{**FINAL_CONFIG, "seed": s} for s in SEEDS]

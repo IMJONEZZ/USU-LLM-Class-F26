@@ -1,3 +1,5 @@
+"""Client of the MCP server: build the tool input from a history file and call the tool."""
+
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -16,6 +18,17 @@ TOOL_NAME = "select_hardest_question"
 
 
 def transform_for_api(history_path: str) -> list[HistoryRecord]:
+    """Read a history file (one JSON object per line) into history records.
+
+    Rows whose status is not ``"answered"`` are dropped. The options other
+    than the key become the distractors.
+
+    Args:
+        history_path: Path of the JSONL history file.
+
+    Returns:
+        One ``HistoryRecord`` per answered row.
+    """
     with open(history_path, "r") as h:
         history = []
         for line in h:
@@ -50,6 +63,18 @@ def transform_for_api(history_path: str) -> list[HistoryRecord]:
 
 
 def call_api(questions: list[Question], history_path: str) -> int:
+    """Ask the MCP server which candidate question to show next.
+
+    The ``MODAL_ID`` and ``MODAL_SECRET`` environment variables are sent as
+    the proxy auth headers.
+
+    Args:
+        questions: The candidate questions.
+        history_path: Path of the user's history file.
+
+    Returns:
+        The position of the chosen question in ``questions``.
+    """
 
     history = transform_for_api(history_path)
 
