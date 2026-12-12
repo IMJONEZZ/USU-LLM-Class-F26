@@ -15,7 +15,6 @@ from src.config import (
     MODEL_NAME,
     N_FOLDS,
     N_TRIALS,
-    NO_TOKEN_ID,
     ROUTING_REGION,
     RUN_NAME,
     RUNS_DIR,
@@ -26,10 +25,8 @@ from src.config import (
     STARTUP_TIMEOUT,
     SWEEP,
     TRAIN_DEFAULTS,
-    UPDATES,
     VLLM_KEY_FILE,
     VLLM_PORT,
-    YES_TOKEN_ID,
 )
 from src.schemas import Inputs
 
@@ -507,92 +504,3 @@ def final(out: str = "/tmp/pi-scratchpad/final1"):
     print("baseline predictions:", baseline)
     for r in runs:
         print("trained seed", r["cfg"]["seed"], r["test"])
-
-
-@app.function(
-    gpu=GPU,
-    image=inference_image,
-    volumes={MODEL_DIR: models_volume},
-    single_use_containers=True,  # one vLLM engine per process
-)
-def check_logprobs(mode: str, prompts: list[str]):
-    # Does exp(logprob_yes) + exp(logprob_no) sum to ~1? Same request as src/llm.py,
-    # with and without allowed_token_ids, under one --logprobs-mode.
-    import math
-
-    from vllm import LLM, SamplingParams
-
-    llm = LLM(
-        f"{MODEL_DIR}/merged/{SERVED_MODEL}",
-        dtype="float32",  # same as the server
-        logprobs_mode=mode,
-        enforce_eager=True,
-        max_model_len=2048,
-    )
-    rows = []
-    for allowed in (True, False):
-        params = SamplingParams(
-            max_tokens=1,
-            temperature=0,
-            logprobs=5
-            if allowed
-            else 20,  # without the whitelist, look deeper for Yes/No
-            allowed_token_ids=[YES_TOKEN_ID, NO_TOKEN_ID] if allowed else None,
-        )
-        for i, out in enumerate(llm.generate(prompts, params)):
-            lps = out.outputs[0].logprobs[0]  # token id -> Logprob
-            y = lps[YES_TOKEN_ID].logprob if YES_TOKEN_ID in lps else None
-            n = lps[NO_TOKEN_ID].logprob if NO_TOKEN_ID in lps else None
-            total = sum(math.exp(v) for v in (y, n) if v is not None)
-            rows.append(
-                {
-                    "mode": mode,
-                    "allowed_ids": allowed,
-                    "prompt": i,
-                    "lp_yes": y,
-                    "lp_no": n,
-                    "sum_exp": total,
-                }
-            )
-    return rows
-
-
-@app.local_entrypoint()
-def logprob_check(out: str = "/tmp/pi-scratchpad/logprob_check"):
-    from src.train import create_train_test_split
-
-    prompts = list(create_train_test_split(DATASET_PATH)["test"]["prompt"])
-    modes = ["raw_logprobs", "processed_logprobs"]
-    rows = [
-        r
-        for batch in check_logprobs.starmap([(m, prompts) for m in modes])
-        for r in batch
-    ]
-    Path(out).mkdir(parents=True, exist_ok=True)
-    Path(out, "rows.json").write_text(json.dumps(rows, indent=1))
-    for r in rows:
-        f = lambda v: "missing" if v is None else f"{v:.4f}"
-        print(
-            f"{r['mode']:18} allowed_ids={r['allowed_ids']!s:5} prompt {r['prompt']}  yes {f(r['lp_yes'])}  no {f(r['lp_no'])}  sum {r['sum_exp']:.4f}"
-        )
-
-
-@app.local_entrypoint()
-def calib_check(out: str = "/tmp/pi-scratchpad/calib1"):
-    # Final config at each update count, on every time-ordered fold and seed.
-    # Returns per-example scores so src/calibration.py can compute AUC and calibration.
-    from src.calibration import report
-
-    base = {k: FINAL_CONFIG[k] for k in ("lr", "lora_r", "batch_size")}
-    jobs = [
-        {**base, "max_steps": u, "fold": f, "seed": s, "scores": True}
-        for u in UPDATES
-        for f in range(N_FOLDS)
-        for s in SEEDS
-    ]
-    results = list(train_on_gpu.map(jobs, return_exceptions=True))
-    ok = [r for r in results if not isinstance(r, Exception)]
-    print(len(jobs) - len(ok), "of", len(jobs), "runs failed")
-    Path(out).mkdir(parents=True, exist_ok=True)
-    Path(out, "runs.json").write_text(json.dumps(ok))
-    report(ok)

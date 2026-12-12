@@ -46,7 +46,3 @@ def extract_logprobs(response: Response) -> dict:
         raise ValueError("LLM did not return tokens 'Yes' or 'No'")
     else:
         return token_logprobs
-
-
-def return_text(response: Response) -> str:
-    return response.json()["choices"][0]["text"]

@@ -2,7 +2,6 @@ from pathlib import Path
 
 MODAL_URL = "https://madisonbsperry--optimized-learning-server.us-west.modal.direct"
 
-N_GPU = 1
 MINUTES = 60
 VLLM_PORT = 8000
 ROUTING_REGION = "us-west"
@@ -23,7 +22,6 @@ VLLM_KEY_FILE = ".env.vllm"
 
 # training
 DATASET_PATH = "src/data.jsonl"
-HISTORY_SIZE = 5
 
 
 BATCH_SIZE = 5  # evaluation batch size

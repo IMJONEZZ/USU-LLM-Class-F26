@@ -1,11 +1,11 @@
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 import pytest
 import requests
 from dotenv import load_dotenv
 
-from src.config import MODAL_URL, VLLM_URL
-from src.llm import extract_logprobs, return_text, send_request
+from src.config import MODAL_URL, NO_TOKEN_ID, VLLM_URL, YES_TOKEN_ID
+from src.llm import extract_logprobs, send_request
 
 load_dotenv(".env.vllm")
 
@@ -15,8 +15,7 @@ BODY = {"model": "llm", "prompt": "The capital of France is", "max_tokens": 1}
 
 def test_send_request_returns():
     response = send_request("who is the current president of the united states?")
-    text = return_text(response)
-    assert isinstance(text, str)
+    assert isinstance(response.json()["choices"][0]["text"], str)
 
 
 def fake_response(top_logprobs):
@@ -57,5 +56,46 @@ def test_no_key_is_rejected(warm_server):
 
 
 def test_right_key_returns_text(warm_server):
-    text = return_text(send_request("The capital of France is"))
-    assert len(text) > 0
+    response = send_request("The capital of France is")
+    assert len(response.json()["choices"][0]["text"]) > 0
+
+
+def test_send_request_asks_for_one_yes_no_token_with_the_api_key(monkeypatch):
+    monkeypatch.setenv("VLLM_API_KEY", "test-key")
+    with patch("src.llm.requests.Session") as session_cls:
+        session = session_cls.return_value
+        response = send_request("hello")
+
+    assert session.post.call_args.args == (URL,)
+    kwargs = session.post.call_args.kwargs
+    assert kwargs["headers"] == {"Authorization": "Bearer test-key"}
+    assert kwargs["json"] == {
+        "model": "llm",
+        "prompt": "hello",
+        "max_tokens": 1,
+        "temperature": 0,
+        "logprobs": 5,
+        "allowed_token_ids": [YES_TOKEN_ID, NO_TOKEN_ID],
+    }
+    session.post.return_value.raise_for_status.assert_called_once()
+    assert response is session.post.return_value
+
+
+def test_send_request_retries_503_while_the_server_starts(monkeypatch):
+    monkeypatch.setenv("VLLM_API_KEY", "test-key")
+    with patch("src.llm.requests.Session") as session_cls:
+        send_request("hello")
+
+    prefix, adapter = session_cls.return_value.mount.call_args.args
+    assert prefix == "https://"
+    assert adapter.max_retries.total == 20
+    assert 503 in adapter.max_retries.status_forcelist
+
+
+def test_send_request_raises_on_an_error_status(monkeypatch):
+    monkeypatch.setenv("VLLM_API_KEY", "test-key")
+    with patch("src.llm.requests.Session") as session_cls:
+        post = session_cls.return_value.post
+        post.return_value.raise_for_status.side_effect = requests.HTTPError("401")
+        with pytest.raises(requests.HTTPError):
+            send_request("hello")
