@@ -14,7 +14,7 @@ def answer_question(question: str) -> str:
 with gr.Blocks(title="RAG Question Answering") as demo:
     gr.Markdown("# RAG Question Answering")
 
-    # Question goes in a textbox, similar to most chatbot interfaces
+    # Question goes in a textbox similar to most chatbot interfaces
     question = gr.Textbox(
         label="Your question",
         placeholder="Ask a question...",
