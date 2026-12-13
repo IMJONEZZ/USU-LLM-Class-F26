@@ -25,6 +25,10 @@ class WorkerError(Exception):
     pass
 
 
+class WorkerBusy(WorkerError):
+    pass
+
+
 class WorkerManager:
     """One persistent worker; requests are serialized and idle time starts at completion."""
 
@@ -32,7 +36,7 @@ class WorkerManager:
         self,
         command,
         *,
-        idle_seconds=300,
+        idle_seconds=1800,
         startup_timeout=240,
         request_timeout=300,
         env=None,
@@ -177,8 +181,13 @@ class WorkerManager:
                     process.wait(timeout=5)
 
     def stop(self):
-        self._terminate()
-        return self.status()
+        with self.condition:
+            if self.waiting:
+                raise WorkerBusy(
+                    "Cannot stop models while translations are active or queued"
+                )
+            self._terminate()
+            return self.status()
 
     def translate(self, sentence, past_aspect=None, on_progress=None):
         prepare_started = time.monotonic()
@@ -359,6 +368,7 @@ def create_handler(manager, origins, eval_file):
             static = {
                 "/": ("index.html", "text/html"),
                 "/demo": ("index.html", "text/html"),
+                "/presentation": ("index.html", "text/html"),
                 "/app.js": ("app.js", "text/javascript"),
                 "/style.css": ("style.css", "text/css"),
             }
@@ -369,7 +379,12 @@ def create_handler(manager, origins, eval_file):
 
         def do_POST(self):
             path = urlsplit(self.path).path
-            if path not in {"/api/start", "/api/translate", "/api/translate-stream"}:
+            if path not in {
+                "/api/start",
+                "/api/stop",
+                "/api/translate",
+                "/api/translate-stream",
+            }:
                 return self._send(404, {"error": "Not found"})
             origin = self.headers.get("Origin")
             if (
@@ -389,6 +404,8 @@ def create_handler(manager, origins, eval_file):
                     raise TypeError("Expected a JSON object")
                 if path == "/api/start":
                     return self._send(202, manager.start())
+                if path == "/api/stop":
+                    return self._send(200, manager.stop())
                 sentence = body.get("sentence")
                 aspect = body.get("past_aspect")
                 if (
@@ -410,6 +427,8 @@ def create_handler(manager, origins, eval_file):
                 TypeError,
             ) as exc:
                 return self._send(400, {"error": str(exc)})
+            except WorkerBusy as exc:
+                return self._send(409, {"error": str(exc), "worker": manager.status()})
             except WorkerError as exc:
                 return self._send(503, {"error": str(exc), "worker": manager.status()})
 
@@ -458,7 +477,7 @@ def main():
     parser.add_argument("--port", type=int, default=8000)
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--gloss-model", default=DEFAULT_GLOSS)
-    parser.add_argument("--idle-seconds", type=float, default=300)
+    parser.add_argument("--idle-seconds", type=float, default=1800)
     parser.add_argument("--startup-timeout", type=float, default=240)
     parser.add_argument("--request-timeout", type=float, default=300)
     parser.add_argument("--max-new-tokens", type=int, default=1024)

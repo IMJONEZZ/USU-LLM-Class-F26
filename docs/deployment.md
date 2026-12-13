@@ -33,7 +33,7 @@ ls data/dictionary.db models/pythia-structure-english-aspect-lora/adapter_config
 PYTHONPATH=src uv run python -m translator.server
 ```
 
-Open `http://127.0.0.1:8000/` or `/demo`. The CPU server defaults to loopback port 8000. It starts one worker on demand, selects CUDA if available, and unloads after 300 seconds idle. Defaults: startup timeout 240 seconds, request timeout 300 seconds, max generation 1024 tokens. Status and errors are visible in the UI and server terminal. For a longer idle interval:
+Open `http://127.0.0.1:8000/`, `/demo`, or `/presentation`. The CPU server defaults to loopback port 8000. It starts one worker on demand, selects CUDA if available, and unloads after 1,800 seconds (30 minutes) idle. The status bar can also stop idle models manually. Defaults: startup timeout 240 seconds, request timeout 300 seconds, max generation 1024 tokens. Status and errors are visible in the UI and server terminal. To choose a different idle interval:
 
 ```bash
 PYTHONPATH=src uv run python -m translator.server --idle-seconds 600

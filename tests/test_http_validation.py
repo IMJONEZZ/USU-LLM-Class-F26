@@ -7,7 +7,7 @@ from http.server import ThreadingHTTPServer
 
 import pytest
 
-from src.translator.server import WorkerError, create_handler
+from src.translator.server import WorkerBusy, WorkerError, create_handler
 
 
 class FakeManager:
@@ -19,6 +19,11 @@ class FakeManager:
 
     def start(self):
         return self.status()
+
+    def stop(self):
+        if self.requests:
+            raise WorkerBusy("Translations are active or queued")
+        return {"state": "stopped"}
 
     def translate(self, sentence, aspect, on_progress=None):
         self.requests.append((sentence, aspect))
@@ -139,3 +144,21 @@ def test_missing_static_route_and_corrupt_demo_return_errors(server, tmp_path):
     (tmp_path / "cases.jsonl").write_text("not json\n")
     status, _, body = request(http, "GET", "/api/demo")
     assert status == 500 and "Could not load demo cases" in json.loads(body)["error"]
+
+
+def test_presentation_is_available_on_direct_navigation(server):
+    http, _ = server
+    status, headers, body = request(http, "GET", "/presentation")
+    assert status == 200
+    assert headers["Content-Type"].startswith("text/html")
+    assert b'id="presentation-page"' in body
+    assert b'id="presentation-form"' in body
+
+
+def test_stop_endpoint_reports_status_and_rejects_busy_worker(server):
+    http, manager = server
+    status, _, body = request(http, "POST", "/api/stop")
+    assert status == 200 and json.loads(body)["state"] == "stopped"
+    manager.requests.append(("in progress", None))
+    status, _, body = request(http, "POST", "/api/stop")
+    assert status == 409 and "active or queued" in json.loads(body)["error"]

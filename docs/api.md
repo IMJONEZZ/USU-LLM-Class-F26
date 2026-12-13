@@ -6,6 +6,7 @@ The built-in server provides JSON HTTP endpoints and a streaming endpoint. By de
 | --- | --- |
 | `GET /api/status` | Returns `state`, `device`, `idle_timeout_seconds`, `idle_seconds_remaining`, `pending_requests`, and `error`. |
 | `POST /api/start` | Requests asynchronous worker startup; returns status with HTTP 202. |
+| `POST /api/stop` | Stops the worker and returns status; returns HTTP 409 if translations are active or queued. The CPU server remains running. |
 | `POST /api/translate` | Waits and returns one JSON result. |
 | `POST /api/translate-stream` | Streams progress, stage artifacts and final result as server-sent events (SSE). |
 | `GET /api/demo` | Returns `{ "cases": [...] }` for the current development/demo examples. |

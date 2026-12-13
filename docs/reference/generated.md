@@ -211,7 +211,7 @@ Defaults are Python source expressions. Runtime defaults may be resolved after p
 | `--port` | `8000` | `—` |
 | `--model` | `DEFAULT_MODEL` | `—` |
 | `--gloss-model` | `DEFAULT_GLOSS` | `—` |
-| `--idle-seconds` | `300` | `—` |
+| `--idle-seconds` | `1800` | `—` |
 | `--startup-timeout` | `240` | `—` |
 | `--request-timeout` | `300` | `—` |
 | `--max-new-tokens` | `1024` | `—` |

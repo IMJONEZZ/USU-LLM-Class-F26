@@ -24,13 +24,15 @@ function post(path, data = {}) { return api(path, {method: 'POST', headers: {'Co
 function showPage(page, push = false) {
   $('translate-page').classList.toggle('hidden', page !== 'translate');
   $('demo-page').classList.toggle('hidden', page !== 'demo');
+  $('presentation-page').classList.toggle('hidden', page !== 'presentation');
   document.querySelectorAll('nav [data-page]').forEach(a => a.classList.toggle('active', a.dataset.page === page));
-  if (push) history.pushState({page}, '', page === 'demo' ? '/demo' : '/');
+  if (push) history.pushState({page}, '', page === 'demo' ? '/demo' : page === 'presentation' ? '/presentation' : '/');
   if (page === 'demo' && !demoCases.length) loadCases();
 }
 document.querySelectorAll('[data-page]').forEach(a => a.addEventListener('click', (e) => { e.preventDefault(); showPage(a.dataset.page, true); }));
-window.addEventListener('popstate', () => showPage(location.pathname === '/demo' ? 'demo' : 'translate'));
-showPage(location.pathname === '/demo' ? 'demo' : 'translate');
+function pageFromPath() { return location.pathname === '/demo' ? 'demo' : location.pathname === '/presentation' ? 'presentation' : 'translate'; }
+window.addEventListener('popstate', () => showPage(pageFromPath()));
+showPage(pageFromPath());
 
 async function refreshStatus() {
   try {
@@ -41,8 +43,9 @@ async function refreshStatus() {
     $('status-dot').className = `status-dot ${status.state}`;
     $('status-text').title = status.error || (status.idle_seconds_remaining != null ? `Unload in ${status.idle_seconds_remaining}s if idle` : '');
     $('start-worker').disabled = ['starting', 'ready', 'busy'].includes(status.state);
+    $('stop-worker').disabled = !['starting', 'ready'].includes(status.state) || Number(status.pending_requests || 0) > 0;
     renderQueueStatus();
-  } catch { lastWorkerStatus = null; $('status-text').textContent = 'Backend offline'; $('status-dot').className = 'status-dot error'; $('queue-status').textContent = ''; $('start-worker').disabled = true; }
+  } catch { lastWorkerStatus = null; $('status-text').textContent = 'Backend offline'; $('status-dot').className = 'status-dot error'; $('queue-status').textContent = ''; $('start-worker').disabled = true; $('stop-worker').disabled = true; }
 }
 function renderQueueStatus() {
   const count = Number(lastWorkerStatus?.pending_requests || 0);
@@ -59,6 +62,11 @@ function updateQueue(event) {
 }
 setInterval(refreshStatus, 2500); setInterval(renderQueueStatus, 200); refreshStatus();
 $('start-worker').addEventListener('click', async () => { try { await post('/api/start'); await refreshStatus(); } catch (e) { $('status-text').textContent = e.message; } });
+$('stop-worker').addEventListener('click', async () => {
+  $('stop-worker').disabled = true;
+  try { await post('/api/stop'); await refreshStatus(); }
+  catch (e) { $('status-text').textContent = e.message; }
+});
 $('sentence').addEventListener('input', e => $('char-count').textContent = `${e.target.value.length} / 2000`);
 $('translate-form').addEventListener('submit', async (e) => {
   e.preventDefault();
@@ -147,6 +155,60 @@ async function streamTranslation(sentence, onProgress) {
   }
   return finalResult;
 }
+
+const slides = Array.from(document.querySelectorAll('.slide'));
+slides.forEach((slide, index) => {
+  const kicker = slide.querySelector('.slide-kicker');
+  if (kicker) kicker.textContent = `${String(index + 1).padStart(2, '0')} / ${kicker.textContent.split(' / ').slice(1).join(' / ')}`;
+});
+let slideIndex = 0;
+function showSlide(index) {
+  slideIndex = Math.max(0, Math.min(index, slides.length - 1));
+  slides.forEach((slide, i) => slide.classList.toggle('hidden', i !== slideIndex));
+  $('slide-counter').textContent = `${String(slideIndex + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+  $('slide-prev').disabled = slideIndex === 0;
+  $('slide-next').disabled = slideIndex === slides.length - 1;
+}
+$('slide-prev').addEventListener('click', () => showSlide(slideIndex - 1));
+$('slide-next').addEventListener('click', () => showSlide(slideIndex + 1));
+document.addEventListener('keydown', event => {
+  if ($('presentation-page').classList.contains('hidden') || $('stage-dialog').open || event.altKey || event.ctrlKey || event.metaKey || event.target.closest('input, textarea, select, [contenteditable="true"]')) return;
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault(); showSlide(slideIndex + (event.key === 'ArrowRight' ? 1 : -1));
+  }
+});
+showSlide(0);
+
+$('presentation-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const sentence = $('presentation-sentence').value.trim();
+  if (!sentence) return;
+  const card = $('presentation-stages'), output = $('presentation-output'), message = $('presentation-message');
+  card.stageData = {}; card.replaceChildren(createStageProgress(card)); card.classList.remove('hidden');
+  output.replaceChildren(); output.classList.add('hidden');
+  message.className = 'message'; message.textContent = 'Preparing models if needed, then translating…';
+  $('presentation-run').disabled = true;
+  const clock = setInterval(() => refreshTimers(card), 100);
+  try {
+    const response = await streamTranslation(sentence, progress => updateStage(card, progress));
+    const result = response.result;
+    applyArtifacts(card, result.stages);
+    const label = document.createElement('small'); label.textContent = 'SPANISH TRANSLATION';
+    const translation = document.createElement('p'); translation.textContent = result.translation;
+    output.append(label, translation);
+    if (result.translations?.length > 1) {
+      const alternatives = document.createElement('p'); alternatives.className = 'presentation-alternatives';
+      alternatives.textContent = `Alternatives: ${result.translations.slice(1).join(' / ')}${result.truncated ? ' (truncated)' : ''}`;
+      output.append(alternatives);
+    }
+    output.classList.remove('hidden'); message.textContent = '';
+  } catch (error) {
+    applyArtifacts(card, error.details?.stages);
+    message.className = 'message error'; message.textContent = `Could not translate: ${error.message}`;
+  } finally {
+    clearInterval(clock); finishActiveStages(card); $('presentation-run').disabled = false; refreshStatus();
+  }
+});
 
 function updateStage(card, event) {
   if (event.stage === 'Worker / queue') { updateQueue(event); return; }

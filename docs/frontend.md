@@ -1,6 +1,10 @@
 # Frontend and inspection
 
-The static frontend lives in `src/translator/web/index.html`, `app.js`, and `style.css`, served by the Python backend at `/` and `/demo`. The Translate page sends one request; the demo runs ten development examples sequentially and compares returned alternatives against listed references after normalization. A stop button prevents scheduling further examples after the active request completes. The header displays worker status, pending requests and the latest queue/startup timing.
+The static frontend lives in `src/translator/web/index.html`, `app.js`, and `style.css`, served by the Python backend at `/`, `/demo`, and `/presentation`. The Translate page sends one request; the demo runs ten development examples sequentially and compares returned alternatives against listed references after normalization. A stop button prevents scheduling further examples after the active request completes. The header displays worker status, pending requests and the latest queue/startup timing.
+
+The presentation follows the project outline with previous/next buttons and arrow-key navigation. Its live demo slide sends an editable sentence through the same streaming endpoint and shows clickable stage details; a link opens the full ten-example demo. Speaker notes are expandable on each slide. Start the models before presenting to avoid a cold-start delay.
+
+The header's Stop models button releases the idle inference worker while keeping the CPU server online. It is disabled while translations are active or queued; the server also enforces this rule. The worker unloads automatically after 30 minutes of inactivity by default.
 
 The app sends `POST /api/translate-stream` and reads SSE events to update six clickable stages: structure, meaning disambiguation, grammar adaptation, Spanish word selection, GF grammar preparation and realization. A dialog shows a deterministic summary and the recorded artifact; stage data may be partial on failure. Summaries do not use an additional model. Stage timers are wall-clock durations, not GPU kernel benchmarks. Queue timing includes startup/waiting and is shown in the header.
 

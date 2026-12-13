@@ -7,7 +7,7 @@ from http.server import ThreadingHTTPServer
 
 import pytest
 
-from src.translator.server import WorkerError, WorkerManager, create_handler
+from src.translator.server import WorkerBusy, WorkerError, WorkerManager, create_handler
 from src.translator.worker import extract_result
 
 FAKE_WORKER = r"""
@@ -65,6 +65,30 @@ def test_worker_not_stopped_while_translating():
     try:
         assert manager.translate("wait")["ok"] is True
         wait_for(lambda: manager.status()["state"] == "stopped")
+    finally:
+        manager.close()
+
+
+def test_manual_stop_rejects_active_translation_and_allows_restart():
+    manager = WorkerManager(
+        [sys.executable, "-u", "-c", FAKE_WORKER],
+        idle_seconds=5,
+        startup_timeout=3,
+        request_timeout=3,
+    )
+    results = []
+    try:
+        thread = threading.Thread(
+            target=lambda: results.append(manager.translate("wait"))
+        )
+        thread.start()
+        wait_for(lambda: manager.status()["state"] == "busy")
+        with pytest.raises(WorkerBusy):
+            manager.stop()
+        thread.join(timeout=3)
+        assert results[0]["ok"]
+        assert manager.stop()["state"] == "stopped"
+        assert manager.translate("after stop")["ok"]
     finally:
         manager.close()
 
