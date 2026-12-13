@@ -1,8 +1,21 @@
 """Tests for per-game Gradio conversation state and callbacks."""
 
+import importlib
+
 import pytest
 
-import frontend
+import pipeline
+
+# ``data/`` is gitignored, so a clean CI checkout has no upcoming_games.json.
+# Supply fixture games while importing frontend, which loads its choices then.
+original_game_loader = pipeline.load_upcoming_games
+pipeline.load_upcoming_games = lambda: [
+    {"teams": ["Test Away", "Test Home"], "prediction": [21, 17]}
+]
+try:
+    frontend = importlib.import_module("frontend")
+finally:
+    pipeline.load_upcoming_games = original_game_loader
 
 
 def test_chat_turn_accumulates_context_and_keeps_game_histories(monkeypatch):
