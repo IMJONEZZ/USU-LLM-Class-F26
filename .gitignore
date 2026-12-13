@@ -49,6 +49,14 @@ coverage.xml
 *.py,cover
 .hypothesis/
 .pytest_cache/
+.pytest_tmp/
+/tests/.pipeline_games.json
+/tests/.qwen_adapter/
+/tests/.team_stats.json
+/tests/.summary_games.json
+/tests/.test_game_prompt.txt
+/tests/.test_season_prompt.txt
+/tests/inference_summary_41.json
 cover/
 
 # Translations
@@ -179,3 +187,9 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# data and models
+data
+models
+prompts
+training_scripts
