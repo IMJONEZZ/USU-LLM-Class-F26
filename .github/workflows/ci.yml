@@ -12,6 +12,11 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      - name: Fetch pinned GF resource grammar source
+        run: |
+          git clone --filter=blob:none --no-checkout https://github.com/GrammaticalFramework/gf-rgl.git gf/rgl
+          git -C gf/rgl checkout 678b4b6ddc88701ed3d48b39c911c96472cf8dab
+
       - name: Set up uv
         uses: astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d # v10.0.1
         with:

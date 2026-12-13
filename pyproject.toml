@@ -4,7 +4,21 @@ version = "0.1.0"
 description = "Repository for USU LLM Class DSAI-5810/6810, Fall 2026"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "accelerate>=1.16.0",
+    "apertium>=0.2.4",
+    "argostranslate>=1.11.0",
+    "jsonschema>=4.26.0",
+    "lm-format-enforcer>=0.11.3",
+    "marimo>=0.25.2",
+    "peft",
+    "pgf>=1.1",
+    "pydantic>=2.14.3",
+    "spacy>=3.8.18",
+    "torch>=2.15.0",
+    "tqdm>=4.70.1",
+    "transformers[torch]>=4.57,<5",
+]
 
 [dependency-groups]
 dev = [
@@ -14,4 +28,16 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
+pythonpath = [".", "src"]
 addopts = "--cov=src --cov-fail-under=80"
+
+[tool.ruff]
+extend-exclude = ["gf/rgl", "collect_gf_info.py"]
+
+[[tool.uv.index]]
+name = "pytorch-cu134"
+url = "https://download.pytorch.org/whl/cu134"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu134", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]

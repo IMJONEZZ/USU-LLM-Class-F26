@@ -1,0 +1,153 @@
+{
+  "total": 16,
+  "correct": 10,
+  "accuracy": 0.625,
+  "abstentions": 2,
+  "errors": 0,
+  "results": [
+    {
+      "sentence": "The good worker helps the neighbor.",
+      "expected": "before",
+      "acceptable": [
+        "before"
+      ],
+      "prediction": "after",
+      "correct": false
+    },
+    {
+      "sentence": "The good driver helps the neighbor.",
+      "expected": "before",
+      "acceptable": [
+        "before"
+      ],
+      "prediction": "after",
+      "correct": false
+    },
+    {
+      "sentence": "The good singer helps the neighbor.",
+      "expected": "before",
+      "acceptable": [
+        "before"
+      ],
+      "prediction": "after",
+      "correct": false
+    },
+    {
+      "sentence": "The good farmer helps the neighbor.",
+      "expected": "before",
+      "acceptable": [
+        "before"
+      ],
+      "prediction": "after",
+      "correct": false
+    },
+    {
+      "sentence": "The curious worker helps the neighbor.",
+      "expected": "after",
+      "acceptable": [
+        "after"
+      ],
+      "prediction": "after",
+      "correct": true
+    },
+    {
+      "sentence": "The curious driver helps the neighbor.",
+      "expected": "after",
+      "acceptable": [
+        "after"
+      ],
+      "prediction": "after",
+      "correct": true
+    },
+    {
+      "sentence": "The curious singer helps the neighbor.",
+      "expected": "after",
+      "acceptable": [
+        "after"
+      ],
+      "prediction": "after",
+      "correct": true
+    },
+    {
+      "sentence": "The curious farmer helps the neighbor.",
+      "expected": "after",
+      "acceptable": [
+        "after"
+      ],
+      "prediction": "after",
+      "correct": true
+    },
+    {
+      "sentence": "The red window is on the table.",
+      "expected": "after",
+      "acceptable": [
+        "after"
+      ],
+      "prediction": "after",
+      "correct": true
+    },
+    {
+      "sentence": "The red door is on the table.",
+      "expected": "after",
+      "acceptable": [
+        "after"
+      ],
+      "prediction": "after",
+      "correct": true
+    },
+    {
+      "sentence": "The red chair is on the table.",
+      "expected": "after",
+      "acceptable": [
+        "after"
+      ],
+      "prediction": "after",
+      "correct": true
+    },
+    {
+      "sentence": "The red boat is on the table.",
+      "expected": "after",
+      "acceptable": [
+        "after"
+      ],
+      "prediction": "after",
+      "correct": true
+    },
+    {
+      "sentence": "The old window is on the table.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "after",
+      "correct": false
+    },
+    {
+      "sentence": "The old door is on the table.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "__uncertain__",
+      "correct": true
+    },
+    {
+      "sentence": "The old chair is on the table.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "after",
+      "correct": false
+    },
+    {
+      "sentence": "The old boat is on the table.",
+      "expected": "__uncertain__",
+      "acceptable": [
+        "__uncertain__"
+      ],
+      "prediction": "__uncertain__",
+      "correct": true
+    }
+  ]
+}

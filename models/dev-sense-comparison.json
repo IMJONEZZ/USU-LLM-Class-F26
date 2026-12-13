@@ -1,0 +1,846 @@
+{
+  "dataset": "/mnt/c/users/conno/onedrive/documents/usu phd/usu-llm-class-f26/data/heldout_evaluation/sentences.jsonl",
+  "note": "Uses assistant-authored gold structure and glosses on inspected development cases; not an unbiased final test.",
+  "models": {
+    "baseline": {
+      "model": "models/pythia-gloss-grounded-lora",
+      "total": 31,
+      "exact_gloss_matches": 15,
+      "resolved_matches": 14,
+      "errors": 0,
+      "results": [
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "duck",
+          "pos": "noun",
+          "expected_meaning": "waterbird",
+          "acceptable_glosses": [
+            "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet, distinguished from swans and geese by generally being smaller and shorter-necked."
+          ],
+          "status": "resolved",
+          "gloss": "A long-necked medical urinal for men; a bed urinal.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "grip or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To cause sharp pain or damage to; to hurt or injure.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Affected by hunger; having the physical need for food.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A slow person; a sluggard.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-02",
+          "sentence": "He ducks the jab.",
+          "lemma": "duck",
+          "pos": "verb",
+          "expected_meaning": "lower the body to avoid a blow",
+          "acceptable_glosses": [
+            "To quickly lower (the head or body), often in order to prevent it from being struck by something."
+          ],
+          "status": "resolved",
+          "gloss": "To lower (something) into water; to thrust or plunge under liquid and suddenly withdraw.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-02",
+          "sentence": "He ducks the jab.",
+          "lemma": "jab",
+          "pos": "noun",
+          "expected_meaning": "boxing blow",
+          "acceptable_glosses": [
+            "A quick stab or blow; a poking or thrusting motion.",
+            "A short straight punch."
+          ],
+          "status": "resolved",
+          "gloss": "A vaccination, whether or not delivered by means of a conventional injection.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-03",
+          "sentence": "The hungry mole bites the snail.",
+          "lemma": "mole",
+          "pos": "noun",
+          "expected_meaning": "burrowing mammal",
+          "acceptable_glosses": [
+            "Any of several small, burrowing, insectivorous mammals of the family Talpidae."
+          ],
+          "status": "resolved",
+          "gloss": "An internal spy; a person who involves themself with an enemy organisation, especially an intelligence or governmental organisation, to determine and betray its secrets from within.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-03",
+          "sentence": "The hungry mole bites the snail.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Affected by hunger; having the physical need for food.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-03",
+          "sentence": "The hungry mole bites the snail.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "attack or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To cause sharp pain or damage to; to hurt or injure.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-03",
+          "sentence": "The hungry mole bites the snail.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A slow person; a sluggard.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "mole",
+          "pos": "noun",
+          "expected_meaning": "pigmented skin mark",
+          "acceptable_glosses": [
+            "A naevus, a pigmented, slightly raised, and sometimes hairy spot on the skin."
+          ],
+          "status": "resolved",
+          "gloss": "An internal spy; a person who involves themself with an enemy organisation, especially an intelligence or governmental organisation, to determine and betray its secrets from within.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "conceal",
+          "pos": "verb",
+          "expected_meaning": "hide from view",
+          "acceptable_glosses": [
+            "To hide something from view or from public knowledge, to try to keep something secret."
+          ],
+          "status": "resolved",
+          "gloss": "To hide something from view or from public knowledge, to try to keep something secret.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "purple",
+          "pos": "adjective",
+          "expected_meaning": "purple colour",
+          "acceptable_glosses": [
+            "Of a purple hue."
+          ],
+          "status": "resolved",
+          "gloss": "Of a purple hue.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-05",
+          "sentence": "She peels the orange.",
+          "lemma": "orange",
+          "pos": "noun",
+          "expected_meaning": "citrus fruit",
+          "acceptable_glosses": [
+            "Any round citrus fruit with a yellow-red colour when ripe and a sour-sweet taste; the fruit of the orange tree."
+          ],
+          "status": "resolved",
+          "gloss": "Any round citrus fruit with a yellow-red colour when ripe and a sour-sweet taste; the fruit of the orange tree.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-05",
+          "sentence": "She peels the orange.",
+          "lemma": "peel",
+          "pos": "verb",
+          "expected_meaning": "remove the outer covering",
+          "acceptable_glosses": [
+            "To remove the skin or outer covering of.",
+            "To remove something from the outer or top layer of."
+          ],
+          "status": "resolved",
+          "gloss": "To remove the skin or outer covering of.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-06",
+          "sentence": "She peels the orange squash.",
+          "lemma": "orange",
+          "pos": "adjective",
+          "expected_meaning": "orange-coloured",
+          "acceptable_glosses": [
+            "Having the colour of the fruit of an orange tree; yellowred; reddish-yellow."
+          ],
+          "status": "resolved",
+          "gloss": "Having the colour of the fruit of an orange tree; yellowred; reddish-yellow.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-06",
+          "sentence": "She peels the orange squash.",
+          "lemma": "squash",
+          "pos": "noun",
+          "expected_meaning": "edible fruit of a squash plant",
+          "acceptable_glosses": [
+            "A plant and its fruit of any of a few species of the genus Cucurbita, or gourd kind."
+          ],
+          "status": "resolved",
+          "gloss": "A place or a situation where people have limited space to move.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-06",
+          "sentence": "She peels the orange squash.",
+          "lemma": "peel",
+          "pos": "verb",
+          "expected_meaning": "remove the outer covering",
+          "acceptable_glosses": [
+            "To remove the skin or outer covering of.",
+            "To remove something from the outer or top layer of."
+          ],
+          "status": "resolved",
+          "gloss": "To remove one's clothing.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "hug",
+          "pos": "verb",
+          "expected_meaning": "embrace with the arms",
+          "acceptable_glosses": [
+            "To embrace by holding closely, especially in the arms."
+          ],
+          "status": "resolved",
+          "gloss": "To hold fast; to cling to; to cherish.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "dolphin",
+          "pos": "noun",
+          "expected_meaning": "aquatic mammal",
+          "acceptable_glosses": [
+            "A carnivorous cetacean, typically with a beak-like snout, famed for their intelligence and occasional willingness to approach humans."
+          ],
+          "status": "resolved",
+          "gloss": "A carnivorous cetacean, typically with a beak-like snout, famed for their intelligence and occasional willingness to approach humans.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "gently",
+          "pos": "adverb",
+          "expected_meaning": "with gentleness",
+          "acceptable_glosses": [
+            "In a gentle manner; to a gentle degree.",
+            "In a manner characterized by gentleness",
+            "Without strong force or quickness: softly, lightly."
+          ],
+          "status": "ambiguous",
+          "gloss": "In a manner characterized by gentleness",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-08",
+          "sentence": "He silently unfastens the buckle.",
+          "lemma": "buckle",
+          "pos": "noun",
+          "expected_meaning": "fastening device",
+          "acceptable_glosses": [
+            "A metal clasp with a hinged tongue or a spike through which a belt or strap is passed and penetrated by the tongue or spike, in order to fasten the ends of the belt together or to secure the strap to something else."
+          ],
+          "status": "resolved",
+          "gloss": "A metal clasp with a hinged tongue or a spike through which a belt or strap is passed and penetrated by the tongue or spike, in order to fasten the ends of the belt together or to secure the strap to something else.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-08",
+          "sentence": "He silently unfastens the buckle.",
+          "lemma": "silently",
+          "pos": "adverb",
+          "expected_meaning": "without noise",
+          "acceptable_glosses": [
+            "In a silent manner; making no noise."
+          ],
+          "status": "resolved",
+          "gloss": "In a silent manner; making no noise.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-08",
+          "sentence": "He silently unfastens the buckle.",
+          "lemma": "unfasten",
+          "pos": "verb",
+          "expected_meaning": "disconnect a fastening",
+          "acceptable_glosses": [
+            "To detach from any connecting agency or link; to disconnect."
+          ],
+          "status": "resolved",
+          "gloss": "To detach from any connecting agency or link; to disconnect.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "duck",
+          "pos": "noun",
+          "expected_meaning": "waterbird",
+          "acceptable_glosses": [
+            "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet, distinguished from swans and geese by generally being smaller and shorter-necked."
+          ],
+          "status": "resolved",
+          "gloss": "A long-necked medical urinal for men; a bed urinal.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Affected by hunger; having the physical need for food.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "attack or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To cause sharp pain or damage to; to hurt or injure.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A slow person; a sluggard.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "tune",
+          "pos": "verb",
+          "expected_meaning": "adjust the pitch of a musical instrument",
+          "acceptable_glosses": [
+            "To adjust (a musical instrument) so that it produces the correct pitches."
+          ],
+          "status": "ambiguous",
+          "gloss": "To adjust the frequency of a transmitter or receiver, such as on a radio or TV transmitter or receiver, so as to send or receive an electromagnetic signal through a desired frequency band or channel.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "violinist",
+          "pos": "noun",
+          "expected_meaning": "person playing the violin",
+          "acceptable_glosses": [
+            "A person who plays the violin."
+          ],
+          "status": "resolved",
+          "gloss": "A person who plays the violin.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "cello",
+          "pos": "noun",
+          "expected_meaning": "bowed bass instrument",
+          "acceptable_glosses": [
+            "A bowed bass instrument held between the knees."
+          ],
+          "status": "resolved",
+          "gloss": "A bowed bass instrument held between the knees.",
+          "exact_gloss_match": true
+        }
+      ]
+    },
+    "candidate": {
+      "model": "models/pythia-gloss-contrastive-v1",
+      "total": 31,
+      "exact_gloss_matches": 10,
+      "resolved_matches": 9,
+      "errors": 0,
+      "results": [
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "duck",
+          "pos": "noun",
+          "expected_meaning": "waterbird",
+          "acceptable_glosses": [
+            "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet, distinguished from swans and geese by generally being smaller and shorter-necked."
+          ],
+          "status": "resolved",
+          "gloss": "One of the weights used to hold a spline in place for the purpose of drawing a curve.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "grip or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To take or keep a firm hold.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Affected by hunger; having the physical need for food.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-01",
+          "sentence": "The hungry duck bites the snail.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A spiral cam, or a flat piece of metal of spirally curved outline, used for giving motion to, or changing the position of, another part, as the hammer tail of a striking clock.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-02",
+          "sentence": "He ducks the jab.",
+          "lemma": "duck",
+          "pos": "verb",
+          "expected_meaning": "lower the body to avoid a blow",
+          "acceptable_glosses": [
+            "To quickly lower (the head or body), often in order to prevent it from being struck by something."
+          ],
+          "status": "resolved",
+          "gloss": "To lower (something) into water; to thrust or plunge under liquid and suddenly withdraw.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-02",
+          "sentence": "He ducks the jab.",
+          "lemma": "jab",
+          "pos": "noun",
+          "expected_meaning": "boxing blow",
+          "acceptable_glosses": [
+            "A quick stab or blow; a poking or thrusting motion.",
+            "A short straight punch."
+          ],
+          "status": "resolved",
+          "gloss": "A medical hypodermic injection (vaccination or inoculation).",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-03",
+          "sentence": "The hungry mole bites the snail.",
+          "lemma": "mole",
+          "pos": "noun",
+          "expected_meaning": "burrowing mammal",
+          "acceptable_glosses": [
+            "Any of several small, burrowing, insectivorous mammals of the family Talpidae."
+          ],
+          "status": "resolved",
+          "gloss": "A kind of self-propelled excavator used to form underground drains, or to clear underground pipelines.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-03",
+          "sentence": "The hungry mole bites the snail.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Affected by hunger; having the physical need for food.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-03",
+          "sentence": "The hungry mole bites the snail.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "attack or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To bite a baited hook or other lure and thus be caught.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-03",
+          "sentence": "The hungry mole bites the snail.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A spiral cam, or a flat piece of metal of spirally curved outline, used for giving motion to, or changing the position of, another part, as the hammer tail of a striking clock.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "mole",
+          "pos": "noun",
+          "expected_meaning": "pigmented skin mark",
+          "acceptable_glosses": [
+            "A naevus, a pigmented, slightly raised, and sometimes hairy spot on the skin."
+          ],
+          "status": "resolved",
+          "gloss": "A moll, a bitch, a slut.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "conceal",
+          "pos": "verb",
+          "expected_meaning": "hide from view",
+          "acceptable_glosses": [
+            "To hide something from view or from public knowledge, to try to keep something secret."
+          ],
+          "status": "resolved",
+          "gloss": "To hide something from view or from public knowledge, to try to keep something secret.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-04",
+          "sentence": "She conceals the purple mole.",
+          "lemma": "purple",
+          "pos": "adjective",
+          "expected_meaning": "purple colour",
+          "acceptable_glosses": [
+            "Of a purple hue."
+          ],
+          "status": "resolved",
+          "gloss": "Of language, extravagantly ornate, like purple prose.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-05",
+          "sentence": "She peels the orange.",
+          "lemma": "orange",
+          "pos": "noun",
+          "expected_meaning": "citrus fruit",
+          "acceptable_glosses": [
+            "Any round citrus fruit with a yellow-red colour when ripe and a sour-sweet taste; the fruit of the orange tree."
+          ],
+          "status": "resolved",
+          "gloss": "A pen, pencil, crayon, etc., made of orange pigment.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-05",
+          "sentence": "She peels the orange.",
+          "lemma": "peel",
+          "pos": "verb",
+          "expected_meaning": "remove the outer covering",
+          "acceptable_glosses": [
+            "To remove the skin or outer covering of.",
+            "To remove something from the outer or top layer of."
+          ],
+          "status": "resolved",
+          "gloss": "To remove one's clothing.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-06",
+          "sentence": "She peels the orange squash.",
+          "lemma": "orange",
+          "pos": "adjective",
+          "expected_meaning": "orange-coloured",
+          "acceptable_glosses": [
+            "Having the colour of the fruit of an orange tree; yellowred; reddish-yellow."
+          ],
+          "status": "resolved",
+          "gloss": "Having the colour of the fruit of an orange tree; yellowred; reddish-yellow.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-06",
+          "sentence": "She peels the orange squash.",
+          "lemma": "squash",
+          "pos": "noun",
+          "expected_meaning": "edible fruit of a squash plant",
+          "acceptable_glosses": [
+            "A plant and its fruit of any of a few species of the genus Cucurbita, or gourd kind."
+          ],
+          "status": "resolved",
+          "gloss": "A preparation made by placing material on a slide (flat, rectangular piece of glass), covering it and applying pressure.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-06",
+          "sentence": "She peels the orange squash.",
+          "lemma": "peel",
+          "pos": "verb",
+          "expected_meaning": "remove the outer covering",
+          "acceptable_glosses": [
+            "To remove the skin or outer covering of.",
+            "To remove something from the outer or top layer of."
+          ],
+          "status": "resolved",
+          "gloss": "To remove one's clothing.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "hug",
+          "pos": "verb",
+          "expected_meaning": "embrace with the arms",
+          "acceptable_glosses": [
+            "To embrace by holding closely, especially in the arms."
+          ],
+          "status": "resolved",
+          "gloss": "To hold fast; to cling to; to cherish.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "dolphin",
+          "pos": "noun",
+          "expected_meaning": "aquatic mammal",
+          "acceptable_glosses": [
+            "A carnivorous cetacean, typically with a beak-like snout, famed for their intelligence and occasional willingness to approach humans."
+          ],
+          "status": "resolved",
+          "gloss": "A carnivorous cetacean, typically with a beak-like snout, famed for their intelligence and occasional willingness to approach humans.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-07",
+          "sentence": "He gently hugs the dolphin.",
+          "lemma": "gently",
+          "pos": "adverb",
+          "expected_meaning": "with gentleness",
+          "acceptable_glosses": [
+            "In a gentle manner; to a gentle degree.",
+            "In a manner characterized by gentleness",
+            "Without strong force or quickness: softly, lightly."
+          ],
+          "status": "ambiguous",
+          "gloss": "In a manner characterized by gentleness",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-08",
+          "sentence": "He silently unfastens the buckle.",
+          "lemma": "buckle",
+          "pos": "noun",
+          "expected_meaning": "fastening device",
+          "acceptable_glosses": [
+            "A metal clasp with a hinged tongue or a spike through which a belt or strap is passed and penetrated by the tongue or spike, in order to fasten the ends of the belt together or to secure the strap to something else."
+          ],
+          "status": "resolved",
+          "gloss": "An upward, elongated displacement of a roof membrane, frequently occurring over deck joints or insulation, which may indicate movement of the roof assembly.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-08",
+          "sentence": "He silently unfastens the buckle.",
+          "lemma": "silently",
+          "pos": "adverb",
+          "expected_meaning": "without noise",
+          "acceptable_glosses": [
+            "In a silent manner; making no noise."
+          ],
+          "status": "resolved",
+          "gloss": "In a silent manner; making no noise.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-08",
+          "sentence": "He silently unfastens the buckle.",
+          "lemma": "unfasten",
+          "pos": "verb",
+          "expected_meaning": "disconnect a fastening",
+          "acceptable_glosses": [
+            "To detach from any connecting agency or link; to disconnect."
+          ],
+          "status": "resolved",
+          "gloss": "To come unloosed or untied.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "duck",
+          "pos": "noun",
+          "expected_meaning": "waterbird",
+          "acceptable_glosses": [
+            "Any of certain aquatic birds of the family Anatidae, having a flat bill and webbed feet, distinguished from swans and geese by generally being smaller and shorter-necked."
+          ],
+          "status": "resolved",
+          "gloss": "One of the weights used to hold a spline in place for the purpose of drawing a curve.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "hungry",
+          "pos": "adjective",
+          "expected_meaning": "having the physical need for food",
+          "acceptable_glosses": [
+            "Affected by hunger; having the physical need for food."
+          ],
+          "status": "resolved",
+          "gloss": "Affected by hunger; having the physical need for food.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "bite",
+          "pos": "verb",
+          "expected_meaning": "attack or cut with teeth",
+          "acceptable_glosses": [
+            "To attack with the teeth.",
+            "To cut into something by clamping the teeth."
+          ],
+          "status": "resolved",
+          "gloss": "To take or keep a firm hold.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-09",
+          "sentence": "The hungry ducks do not bite the snails.",
+          "lemma": "snail",
+          "pos": "noun",
+          "expected_meaning": "shelled gastropod",
+          "acceptable_glosses": [
+            "Any of very many animals (either hermaphroditic or nonhermaphroditic), of the class Gastropoda, having a coiled shell."
+          ],
+          "status": "resolved",
+          "gloss": "A spiral cam, or a flat piece of metal of spirally curved outline, used for giving motion to, or changing the position of, another part, as the hammer tail of a striking clock.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "tune",
+          "pos": "verb",
+          "expected_meaning": "adjust the pitch of a musical instrument",
+          "acceptable_glosses": [
+            "To adjust (a musical instrument) so that it produces the correct pitches."
+          ],
+          "status": "resolved",
+          "gloss": "To make more precise, intense, or effective; to put into a proper state or disposition.",
+          "exact_gloss_match": false
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "violinist",
+          "pos": "noun",
+          "expected_meaning": "person playing the violin",
+          "acceptable_glosses": [
+            "A person who plays the violin."
+          ],
+          "status": "resolved",
+          "gloss": "A person who plays the violin.",
+          "exact_gloss_match": true
+        },
+        {
+          "id": "heldout-v2-10",
+          "sentence": "The violinist will tune the cello.",
+          "lemma": "cello",
+          "pos": "noun",
+          "expected_meaning": "bowed bass instrument",
+          "acceptable_glosses": [
+            "A bowed bass instrument held between the knees."
+          ],
+          "status": "resolved",
+          "gloss": "A bowed bass instrument held between the knees.",
+          "exact_gloss_match": true
+        }
+      ]
+    }
+  }
+}

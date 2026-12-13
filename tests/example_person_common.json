@@ -1,0 +1,34 @@
+{
+  "text": "María helps the girl.",
+  "sentence_type": "statement",
+  "subject": {
+    "text": "María",
+    "proper_name": "María",
+    "referent_type": "person",
+    "determiner": "none",
+    "number": "singular"
+  },
+  "verb": {
+    "text": "helps",
+    "head": {
+      "lemma": "help",
+      "pos": "verb",
+      "sense_id": 0,
+      "entry_id": "e9777325030950b9d5a721b19464098d455e5d260402393bd330d37408b4d799"
+    },
+    "tense": "present",
+    "polarity": "positive"
+  },
+  "object": {
+    "text": "the girl",
+    "head": {
+      "lemma": "girl",
+      "pos": "noun",
+      "sense_id": 0,
+      "entry_id": "b6092a2b97822f636f70bcab771ead8103817ea0423491a6d75d1f26e12e5cb4"
+    },
+    "referent_type": "person",
+    "determiner": "definite",
+    "number": "singular"
+  }
+}

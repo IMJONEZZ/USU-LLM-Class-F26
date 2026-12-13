@@ -1,0 +1,860 @@
+{
+  "total": 8,
+  "exact": 4,
+  "field_correct": {
+    "tense": 7,
+    "past_aspect": 7,
+    "polarity": 8,
+    "subject": 6,
+    "predicate": 5
+  },
+  "errors": 0,
+  "results": [
+    {
+      "sentence": "The child draws the picture.",
+      "exact": true,
+      "fields": {
+        "tense": true,
+        "past_aspect": true,
+        "polarity": true,
+        "subject": true,
+        "predicate": true
+      },
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The child draws the picture.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The child",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "child",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "draw",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the picture",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "picture",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The child draws the picture.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The child",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "child",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "draw",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the picture",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "picture",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      }
+    },
+    {
+      "sentence": "The child drew the picture.",
+      "exact": true,
+      "fields": {
+        "tense": true,
+        "past_aspect": true,
+        "polarity": true,
+        "subject": true,
+        "predicate": true
+      },
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The child drew the picture.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The child",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "child",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "draw",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the picture",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "picture",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The child drew the picture.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The child",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "child",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "draw",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the picture",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "picture",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      }
+    },
+    {
+      "sentence": "The young child draws the picture happily.",
+      "exact": true,
+      "fields": {
+        "tense": true,
+        "past_aspect": true,
+        "polarity": true,
+        "subject": true,
+        "predicate": true
+      },
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The young child draws the picture happily.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The young child",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "child",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": [
+            {
+              "occurrence_id": "sentence.subject.adjectives.0",
+              "lemma": "young",
+              "pos": "adjective"
+            }
+          ]
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "draw",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the picture",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "picture",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": [
+            {
+              "occurrence_id": "sentence.predicate.adverbs.0",
+              "lemma": "happily",
+              "pos": "adverb"
+            }
+          ]
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The young child draws the picture happily.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The young child",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "child",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": [
+            {
+              "occurrence_id": "sentence.subject.adjectives.0",
+              "lemma": "young",
+              "pos": "adjective"
+            }
+          ]
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "draw",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the picture",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "picture",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": [
+            {
+              "occurrence_id": "sentence.predicate.adverbs.0",
+              "lemma": "happily",
+              "pos": "adverb"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sentence": "She visited the library.",
+      "exact": true,
+      "fields": {
+        "tense": true,
+        "past_aspect": true,
+        "polarity": true,
+        "subject": true,
+        "predicate": true
+      },
+      "expected": {
+        "schema_version": "1.0",
+        "text": "She visited the library.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "She",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "she",
+            "person": 3,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "visit",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the library",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "library",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "She visited the library.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "She",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "she",
+            "person": 3,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "visit",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the library",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "library",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      }
+    },
+    {
+      "sentence": "The driver washes the old car.",
+      "exact": false,
+      "fields": {
+        "tense": false,
+        "past_aspect": false,
+        "polarity": true,
+        "subject": true,
+        "predicate": false
+      },
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The driver washes the old car.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The driver",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "driver",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "wash",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the old car",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "car",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": [
+              {
+                "occurrence_id": "sentence.predicate.object.adjectives.0",
+                "lemma": "old",
+                "pos": "adjective"
+              }
+            ]
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The driver washes the old car.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The driver",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "driver",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "wash",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the old car",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "car",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      }
+    },
+    {
+      "sentence": "I help Laura.",
+      "exact": false,
+      "fields": {
+        "tense": true,
+        "past_aspect": true,
+        "polarity": true,
+        "subject": false,
+        "predicate": false
+      },
+      "expected": {
+        "schema_version": "1.0",
+        "text": "I help Laura.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "I",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "I",
+            "person": 1,
+            "referent_number": "unknown"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "help",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "Laura",
+            "head": null,
+            "proper_name": "Laura",
+            "referent_type": "person",
+            "pronoun": null,
+            "determiner": "none",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "I help Laura.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "I",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "I",
+            "person": 1,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "help",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "Laura",
+            "head": null,
+            "proper_name": null,
+            "referent_type": "unknown",
+            "pronoun": {
+              "lemma": "he",
+              "person": 2,
+              "referent_number": "singular"
+            },
+            "determiner": "none",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      }
+    },
+    {
+      "sentence": "They see Pablo.",
+      "exact": false,
+      "fields": {
+        "tense": true,
+        "past_aspect": true,
+        "polarity": true,
+        "subject": true,
+        "predicate": false
+      },
+      "expected": {
+        "schema_version": "1.0",
+        "text": "They see Pablo.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "They",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "they",
+            "person": 3,
+            "referent_number": "unknown"
+          },
+          "determiner": "none",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "see",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "Pablo",
+            "head": null,
+            "proper_name": "Pablo",
+            "referent_type": "person",
+            "pronoun": null,
+            "determiner": "none",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "They see Pablo.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "They",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "they",
+            "person": 3,
+            "referent_number": "unknown"
+          },
+          "determiner": "none",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "see",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "Pablo",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "pablo",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "person",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      }
+    },
+    {
+      "sentence": "I help the doctor.",
+      "exact": false,
+      "fields": {
+        "tense": true,
+        "past_aspect": true,
+        "polarity": true,
+        "subject": false,
+        "predicate": true
+      },
+      "expected": {
+        "schema_version": "1.0",
+        "text": "I help the doctor.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "I",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "I",
+            "person": 1,
+            "referent_number": "unknown"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "help",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the doctor",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "doctor",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "person",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "I help the doctor.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "I",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "I",
+            "person": 1,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "help",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the doctor",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "doctor",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "person",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      }
+    }
+  ]
+}

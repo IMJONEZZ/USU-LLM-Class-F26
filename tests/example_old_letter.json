@@ -1,0 +1,43 @@
+{
+  "text": "The girl reads the old letter.",
+  "sentence_type": "statement",
+  "subject": {
+    "text": "The girl",
+    "head": {
+      "lemma": "girl",
+      "pos": "noun",
+      "sense_id": 0,
+      "entry_id": "b6092a2b97822f636f70bcab771ead8103817ea0423491a6d75d1f26e12e5cb4"
+    },
+    "determiner": "definite",
+    "number": "singular"
+  },
+  "verb": {
+    "text": "reads",
+    "head": {
+      "lemma": "read",
+      "pos": "verb",
+      "sense_id": 0,
+      "entry_id": "58d77ce7b090e87578906eff1b3dd27317d368f39abb7e4e5f3616cdcb324dfc"
+    },
+    "tense": "present",
+    "polarity": "positive"
+  },
+  "object": {
+    "text": "the old letter",
+    "head": {
+      "lemma": "letter",
+      "pos": "noun",
+      "sense_id": 1,
+      "entry_id": "996df8df8bd723abea85beca42cfa3c7af39dd9658a2a5c6f6cf98ae2df61825"
+    },
+    "adjectives": [{
+      "lemma": "old",
+      "pos": "adjective",
+      "sense_id": 0,
+      "entry_id": "02e46621c5e764c9cbe3edd92d467ab84f42b382248b98952c5b16bf045936d3"
+    }],
+    "determiner": "definite",
+    "number": "singular"
+  }
+}

@@ -1,0 +1,2399 @@
+{
+  "dataset": "data/structural_examples/test.jsonl",
+  "selection": "24 rows sampled with Python random.Random(42)",
+  "model": "models/pythia-structure-long-lora",
+  "total": 24,
+  "exact": 20,
+  "coverage": 22,
+  "errors": 2,
+  "results": [
+    {
+      "sentence": "The parent used to pack the bag.",
+      "group": "parent|pack|bag",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The parent used to pack the bag.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "habitual_or_ongoing",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The parent used to pack the bag.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "habitual_or_ongoing",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The patient teacher checks the answer carefully.",
+      "group": "teacher|check|answer",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The patient teacher checks the answer carefully.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The patient teacher",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "teacher",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": [
+            {
+              "occurrence_id": "sentence.subject.adjectives.0",
+              "lemma": "patient",
+              "pos": "adjective"
+            }
+          ]
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "check",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the answer",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "answer",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": [
+            {
+              "occurrence_id": "sentence.predicate.adverbs.0",
+              "lemma": "carefully",
+              "pos": "adverb"
+            }
+          ]
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The patient teacher checks the answer carefully.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The patient",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "patient",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "check",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the answer",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "answer",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": false,
+      "exact": false,
+      "error": "Structural analysis left English words unrepresented: teacher, carefully. The sentence may use an unsupported construction or the model may have omitted words."
+    },
+    {
+      "sentence": "The student does not solve the problem.",
+      "group": "student|solve|problem",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The student does not solve the problem.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The student",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "student",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "solve",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the problem",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "problem",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The student does not solve the problem.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The student",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "student",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "solve",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the problem",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "problem",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The artist does not paint the portrait.",
+      "group": "artist|paint|portrait",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The artist does not paint the portrait.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The artist",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "artist",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "paint",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the portrait",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "portrait",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The artist does not paint the portrait.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The artist",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "artist",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "paint",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the portrait",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "portrait",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The parent packed a bag.",
+      "group": "parent|pack|bag",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The parent packed a bag.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "a bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "indefinite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The parent packed a bag.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "a bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "indefinite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The parent did not pack the bag.",
+      "group": "parent|pack|bag",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The parent did not pack the bag.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The parent did not pack the bag.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The firefighters rescue the animal.",
+      "group": "firefighter|rescue|animal",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The firefighters rescue the animal.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The firefighters",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "firefighter",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "rescue",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the animal",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "animal",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "unknown",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The firefighters rescue the animal.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The firefighters",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "firefighter",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "rescue",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the animal",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "animal",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": false,
+      "error": null
+    },
+    {
+      "sentence": "The teachers check the answers.",
+      "group": "teacher|check|answer",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The teachers check the answers.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The teachers",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "teacher",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "check",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the answers",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "answer",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "plural",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The teachers check the answers.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The teachers",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "teacher",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "check",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the answers",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "answer",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "plural",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "You all will open the window.",
+      "group": "pronoun_case:You all open the window.",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "You all will open the window.",
+        "sentence_type": "statement",
+        "tense": "future",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "You all",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "you",
+            "person": 2,
+            "referent_number": "plural"
+          },
+          "determiner": "none",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "open",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the window",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "window",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "You all will open the window.",
+        "sentence_type": "statement",
+        "tense": "future",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "You all",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "you",
+            "person": 2,
+            "referent_number": "plural"
+          },
+          "determiner": "none",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "open",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the window",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "window",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The teacher does not check the answer.",
+      "group": "teacher|check|answer",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The teacher does not check the answer.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The teacher",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "teacher",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "check",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the answer",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "answer",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The teacher does not check the answer.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The teacher",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "teacher",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "check",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the answer",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "answer",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The student used to solve the problem.",
+      "group": "student|solve|problem",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The student used to solve the problem.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "habitual_or_ongoing",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The student",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "student",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "solve",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the problem",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "problem",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The student used to solve the problem.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "habitual_or_ongoing",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The student",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "student",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "use",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the problem",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "problem",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": false,
+      "exact": false,
+      "error": "Structural analysis left English words unrepresented: solve. The sentence may use an unsupported construction or the model may have omitted words."
+    },
+    {
+      "sentence": "You all open the window.",
+      "group": "pronoun_case:You all open the window.",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "You all open the window.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "You all",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "you",
+            "person": 2,
+            "referent_number": "plural"
+          },
+          "determiner": "none",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "open",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the window",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "window",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "You all open the window.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "You all",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "you",
+            "person": 2,
+            "referent_number": "plural"
+          },
+          "determiner": "none",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "open",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the window",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "window",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The student did not solve the problem.",
+      "group": "student|solve|problem",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The student did not solve the problem.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The student",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "student",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "solve",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the problem",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "problem",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The student did not solve the problem.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The student",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "student",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "solve",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the problem",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "problem",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "He sees Lucas.",
+      "group": "person-object:He|see|Lucas",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "He sees Lucas.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "He",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "he",
+            "person": 3,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "see",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "Lucas",
+            "head": null,
+            "proper_name": "Lucas",
+            "referent_type": "person",
+            "pronoun": null,
+            "determiner": "none",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "He sees Lucas.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "He",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "he",
+            "person": 3,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "see",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "Lucas",
+            "head": null,
+            "proper_name": "Lucas",
+            "referent_type": "person",
+            "pronoun": null,
+            "determiner": "none",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The artist painted the portrait yesterday.",
+      "group": "artist|paint|portrait",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The artist painted the portrait yesterday.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "completed",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The artist",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "artist",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "paint",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the portrait",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "portrait",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": [
+            {
+              "occurrence_id": "sentence.predicate.adverbs.0",
+              "lemma": "yesterday",
+              "pos": "adverb"
+            }
+          ]
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The artist painted the portrait yesterday.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "completed",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The artist",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "artist",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "paint",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the portrait",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "portrait",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": [
+            {
+              "occurrence_id": "sentence.predicate.adverbs.0",
+              "lemma": "yesterday",
+              "pos": "adverb"
+            }
+          ]
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The parent does not pack the bag.",
+      "group": "parent|pack|bag",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The parent does not pack the bag.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The parent does not pack the bag.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The parents pack the bags.",
+      "group": "parent|pack|bag",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The parents pack the bags.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parents",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bags",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "plural",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The parents pack the bags.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parents",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bags",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "plural",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The parent will not pack the bag.",
+      "group": "parent|pack|bag",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The parent will not pack the bag.",
+        "sentence_type": "statement",
+        "tense": "future",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The parent will not pack the bag.",
+        "sentence_type": "statement",
+        "tense": "future",
+        "past_aspect": "not_applicable",
+        "polarity": "negative",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parent",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The firefighter rescued the animal yesterday.",
+      "group": "firefighter|rescue|animal",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The firefighter rescued the animal yesterday.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "completed",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The firefighter",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "firefighter",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "rescue",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the animal",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "animal",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "unknown",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": [
+            {
+              "occurrence_id": "sentence.predicate.adverbs.0",
+              "lemma": "yesterday",
+              "pos": "adverb"
+            }
+          ]
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The firefighter rescued the animal yesterday.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "completed",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The firefighter",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "firefighter",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "rescue",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the animal",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "animal",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": [
+            {
+              "occurrence_id": "sentence.predicate.adverbs.0",
+              "lemma": "yesterday",
+              "pos": "adverb"
+            }
+          ]
+        }
+      },
+      "source_coverage": true,
+      "exact": false,
+      "error": null
+    },
+    {
+      "sentence": "They themself will open the door.",
+      "group": "pronoun_case:They themself open the door.",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "They themself will open the door.",
+        "sentence_type": "statement",
+        "tense": "future",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "They themself",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "they",
+            "person": 3,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "open",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the door",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "door",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "They themself will open the door.",
+        "sentence_type": "statement",
+        "tense": "future",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "They themself",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "they",
+            "person": 3,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "open",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the door",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "door",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The parents pack the bag.",
+      "group": "parent|pack|bag",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The parents pack the bag.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parents",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The parents pack the bag.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The parents",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "parent",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "plural",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "pack",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the bag",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "bag",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The librarian used to organize the book.",
+      "group": "librarian|organize|book",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The librarian used to organize the book.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "habitual_or_ongoing",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The librarian",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "librarian",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "organize",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the book",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "book",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The librarian used to organize the book.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "habitual_or_ongoing",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The librarian",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "librarian",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "organize",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the book",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "book",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": []
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "I smiled.",
+      "group": "pronoun:I smiled.",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "I smiled.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "I",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "I",
+            "person": 1,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "smile",
+            "pos": "verb"
+          },
+          "object": null,
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "I smiled.",
+        "sentence_type": "statement",
+        "tense": "past",
+        "past_aspect": "unknown",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "I",
+          "head": null,
+          "proper_name": null,
+          "referent_type": "unknown",
+          "pronoun": {
+            "lemma": "I",
+            "person": 1,
+            "referent_number": "singular"
+          },
+          "determiner": "none",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "smile",
+            "pos": "verb"
+          },
+          "object": null,
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    },
+    {
+      "sentence": "The artist paints the old portrait.",
+      "group": "artist|paint|portrait",
+      "expected": {
+        "schema_version": "1.0",
+        "text": "The artist paints the old portrait.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The artist",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "artist",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "paint",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the old portrait",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "portrait",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": [
+              {
+                "occurrence_id": "sentence.predicate.object.adjectives.0",
+                "lemma": "old",
+                "pos": "adjective"
+              }
+            ]
+          },
+          "adverbs": []
+        }
+      },
+      "prediction": {
+        "schema_version": "1.0",
+        "text": "The artist paints the old portrait.",
+        "sentence_type": "statement",
+        "tense": "present",
+        "past_aspect": "not_applicable",
+        "polarity": "positive",
+        "subject": {
+          "type": "noun_phrase",
+          "text": "The artist",
+          "head": {
+            "occurrence_id": "sentence.subject.head",
+            "lemma": "artist",
+            "pos": "noun"
+          },
+          "proper_name": null,
+          "referent_type": "person",
+          "pronoun": null,
+          "determiner": "definite",
+          "number": "singular",
+          "adjectives": []
+        },
+        "predicate": {
+          "head": {
+            "occurrence_id": "sentence.predicate.head",
+            "lemma": "paint",
+            "pos": "verb"
+          },
+          "object": {
+            "type": "noun_phrase",
+            "text": "the old portrait",
+            "head": {
+              "occurrence_id": "sentence.predicate.object.head",
+              "lemma": "portrait",
+              "pos": "noun"
+            },
+            "proper_name": null,
+            "referent_type": "nonperson",
+            "pronoun": null,
+            "determiner": "definite",
+            "number": "singular",
+            "adjectives": [
+              {
+                "occurrence_id": "sentence.predicate.object.adjectives.0",
+                "lemma": "old",
+                "pos": "adjective"
+              }
+            ]
+          },
+          "adverbs": []
+        }
+      },
+      "source_coverage": true,
+      "exact": true,
+      "error": null
+    }
+  ]
+}

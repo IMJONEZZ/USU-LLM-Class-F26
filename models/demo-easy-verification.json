@@ -1,0 +1,290 @@
+{
+  "models": [
+    "models/pythia-structure-english-aspect-lora",
+    "models/pythia-gloss-grounded-lora"
+  ],
+  "note": "Development examples selected after observing these results; not an independent evaluation.",
+  "predictions": [
+    {
+      "id": "heldout-v4-name-01",
+      "status": "ok",
+      "translations": [
+        "Sofia enjuaga la zanahoria"
+      ],
+      "stdout": "Structure model device: cuda:0\nGrounded semantic analysis:\n{\n  \"schema_version\": \"1.0\",\n  \"text\": \"Sofia rinses the carrot.\",\n  \"sentence_type\": \"statement\",\n  \"tense\": \"present\",\n  \"past_aspect\": \"not_applicable\",\n  \"polarity\": \"positive\",\n  \"subject\": {\n    \"type\": \"noun_phrase\",\n    \"text\": \"Sofia\",\n    \"head\": null,\n    \"proper_name\": \"Sofia\",\n    \"referent_type\": \"unknown\",\n    \"pronoun\": null,\n    \"determiner\": \"none\",\n    \"number\": \"singular\",\n    \"adjectives\": []\n  },\n  \"predicate\": {\n    \"head\": {\n      \"occurrence_id\": \"sentence.predicate.head\",\n      \"lemma\": \"rinse\",\n      \"pos\": \"verb\"\n    },\n    \"object\": {\n      \"type\": \"noun_phrase\",\n      \"text\": \"the carrot\",\n      \"head\": {\n        \"occurrence_id\": \"sentence.predicate.object.head\",\n        \"lemma\": \"carrot\",\n        \"pos\": \"noun\"\n      },\n      \"proper_name\": null,\n      \"referent_type\": \"nonperson\",\n      \"pronoun\": null,\n      \"determiner\": \"definite\",\n      \"number\": \"singular\",\n      \"adjectives\": []\n    },\n    \"adverbs\": []\n  }\n}\nsentence.predicate.head: resolved: To wash (something) quickly using water and no soap.\nsentence.predicate.object.head: resolved: A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, family Apiaceae, especially the subspecies sativus.\nSense usage metadata:\n[{\"occurrence_id\": \"sentence.predicate.head\", \"tags\": [\"transitive\"], \"topics\": []}, {\"occurrence_id\": \"sentence.predicate.object.head\", \"tags\": [\"countable\", \"uncountable\"], \"topics\": []}]\nSemantic JSON:\n{\n  \"text\": \"Sofia rinses the carrot.\",\n  \"sentence_type\": \"statement\",\n  \"subject\": {\n    \"text\": \"Sofia\",\n    \"head\": null,\n    \"pronoun\": null,\n    \"proper_name\": \"Sofia\",\n    \"referent_type\": \"unknown\",\n    \"referent_number\": \"unknown\",\n    \"determiner\": \"none\",\n    \"number\": \"singular\",\n    \"adjectives\": []\n  },\n  \"verb\": {\n    \"text\": \"rinse\",\n    \"head\": {\n      \"lemma\": \"rinse\",\n      \"pos\": \"verb\",\n      \"sense_id\": 0,\n      \"entry_id\": \"b2160c8b84e867dcf69ed8fe9be5ac60fd6d52957aceac8c0e611c04922b21c5\",\n      \"adjective_placement\": null\n    },\n    \"tense\": \"present\",\n    \"past_aspect\": null,\n    \"polarity\": \"positive\",\n    \"adverbs\": []\n  },\n  \"object\": {\n    \"text\": \"the carrot\",\n    \"head\": {\n      \"lemma\": \"carrot\",\n      \"pos\": \"noun\",\n      \"sense_id\": 0,\n      \"entry_id\": \"2324fb3c7b0ce82ca1d57c115c6bf35fb8f269ac3779ef9015c185134901c654\",\n      \"adjective_placement\": null\n    },\n    \"pronoun\": null,\n    \"proper_name\": null,\n    \"referent_type\": \"nonperson\",\n    \"referent_number\": \"unknown\",\n    \"determiner\": \"definite\",\n    \"number\": \"singular\",\n    \"adjectives\": []\n  }\n}\nGF lexicon cache: miss\n\nSpanish: Sofia enjuaga la zanahoria\n"
+    },
+    {
+      "id": "heldout-v3-easy-02",
+      "status": "ok",
+      "translations": [
+        "ella enjuaga el brócoli"
+      ],
+      "stdout": "Structure model device: cuda:0\nGrounded semantic analysis:\n{\n  \"schema_version\": \"1.0\",\n  \"text\": \"She rinses the broccoli.\",\n  \"sentence_type\": \"statement\",\n  \"tense\": \"present\",\n  \"past_aspect\": \"not_applicable\",\n  \"polarity\": \"positive\",\n  \"subject\": {\n    \"type\": \"noun_phrase\",\n    \"text\": \"She\",\n    \"head\": null,\n    \"proper_name\": null,\n    \"referent_type\": \"unknown\",\n    \"pronoun\": {\n      \"lemma\": \"she\",\n      \"person\": 3,\n      \"referent_number\": \"singular\"\n    },\n    \"determiner\": \"none\",\n    \"number\": \"singular\",\n    \"adjectives\": []\n  },\n  \"predicate\": {\n    \"head\": {\n      \"occurrence_id\": \"sentence.predicate.head\",\n      \"lemma\": \"rinse\",\n      \"pos\": \"verb\"\n    },\n    \"object\": {\n      \"type\": \"noun_phrase\",\n      \"text\": \"the broccoli\",\n      \"head\": {\n        \"occurrence_id\": \"sentence.predicate.object.head\",\n        \"lemma\": \"broccoli\",\n        \"pos\": \"noun\"\n      },\n      \"proper_name\": null,\n      \"referent_type\": \"nonperson\",\n      \"pronoun\": null,\n      \"determiner\": \"definite\",\n      \"number\": \"singular\",\n      \"adjectives\": []\n    },\n    \"adverbs\": []\n  }\n}\nsentence.predicate.head: resolved: To wash (something) quickly using water and no soap.\nsentence.predicate.object.head: resolved: A plant, Brassica oleracea var. italica, of the cabbage family, Brassicaceae; especially, the tree-shaped flower and stalk that are eaten as a vegetable.\nSense usage metadata:\n[{\"occurrence_id\": \"sentence.predicate.head\", \"tags\": [\"transitive\"], \"topics\": []}, {\"occurrence_id\": \"sentence.predicate.object.head\", \"tags\": [\"countable\", \"uncountable\"], \"topics\": []}]\nSemantic JSON:\n{\n  \"text\": \"She rinses the broccoli.\",\n  \"sentence_type\": \"statement\",\n  \"subject\": {\n    \"text\": \"She\",\n    \"head\": null,\n    \"pronoun\": \"she\",\n    \"proper_name\": null,\n    \"referent_type\": \"unknown\",\n    \"referent_number\": \"singular\",\n    \"determiner\": \"none\",\n    \"number\": \"singular\",\n    \"adjectives\": []\n  },\n  \"verb\": {\n    \"text\": \"rinse\",\n    \"head\": {\n      \"lemma\": \"rinse\",\n      \"pos\": \"verb\",\n      \"sense_id\": 0,\n      \"entry_id\": \"b2160c8b84e867dcf69ed8fe9be5ac60fd6d52957aceac8c0e611c04922b21c5\",\n      \"adjective_placement\": null\n    },\n    \"tense\": \"present\",\n    \"past_aspect\": null,\n    \"polarity\": \"positive\",\n    \"adverbs\": []\n  },\n  \"object\": {\n    \"text\": \"the broccoli\",\n    \"head\": {\n      \"lemma\": \"broccoli\",\n      \"pos\": \"noun\",\n      \"sense_id\": 0,\n      \"entry_id\": \"7cd36551f4c2d7e3658c0adfbd746df064f6b699b5ceb6a313ce36602ff30baf\",\n      \"adjective_placement\": null\n    },\n    \"pronoun\": null,\n    \"proper_name\": null,\n    \"referent_type\": \"nonperson\",\n    \"referent_number\": \"unknown\",\n    \"determiner\": \"definite\",\n    \"number\": \"singular\",\n    \"adjectives\": []\n  }\n}\nGF lexicon cache: miss\n\nSpanish: ella enjuaga el brócoli\n"
+    },
+    {
+      "id": "heldout-v3-easy-03",
+      "status": "ok",
+      "translations": [
+        "él enjuaga el cepillo de dientes"
+      ],
+      "stdout": "Structure model device: cuda:0\nGrounded semantic analysis:\n{\n  \"schema_version\": \"1.0\",\n  \"text\": \"He rinses the toothbrush.\",\n  \"sentence_type\": \"statement\",\n  \"tense\": \"present\",\n  \"past_aspect\": \"not_applicable\",\n  \"polarity\": \"positive\",\n  \"subject\": {\n    \"type\": \"noun_phrase\",\n    \"text\": \"He\",\n    \"head\": null,\n    \"proper_name\": null,\n    \"referent_type\": \"unknown\",\n    \"pronoun\": {\n      \"lemma\": \"he\",\n      \"person\": 3,\n      \"referent_number\": \"singular\"\n    },\n    \"determiner\": \"none\",\n    \"number\": \"singular\",\n    \"adjectives\": []\n  },\n  \"predicate\": {\n    \"head\": {\n      \"occurrence_id\": \"sentence.predicate.head\",\n      \"lemma\": \"rinse\",\n      \"pos\": \"verb\"\n    },\n    \"object\": {\n      \"type\": \"noun_phrase\",\n      \"text\": \"the toothbrush\",\n      \"head\": {\n        \"occurrence_id\": \"sentence.predicate.object.head\",\n        \"lemma\": \"toothbrush\",\n        \"pos\": \"noun\"\n      },\n      \"proper_name\": null,\n      \"referent_type\": \"nonperson\",\n      \"pronoun\": null,\n      \"determiner\": \"definite\",\n      \"number\": \"singular\",\n      \"adjectives\": []\n    },\n    \"adverbs\": []\n  }\n}\nsentence.predicate.head: resolved: To wash (something) quickly using water and no soap.\nsentence.predicate.object.head: resolved: A brush, used with toothpaste, for cleaning the teeth.\nSense usage metadata:\n[{\"occurrence_id\": \"sentence.predicate.head\", \"tags\": [\"transitive\"], \"topics\": []}]\nSemantic JSON:\n{\n  \"text\": \"He rinses the toothbrush.\",\n  \"sentence_type\": \"statement\",\n  \"subject\": {\n    \"text\": \"He\",\n    \"head\": null,\n    \"pronoun\": \"he\",\n    \"proper_name\": null,\n    \"referent_type\": \"unknown\",\n    \"referent_number\": \"singular\",\n    \"determiner\": \"none\",\n    \"number\": \"singular\",\n    \"adjectives\": []\n  },\n  \"verb\": {\n    \"text\": \"rinse\",\n    \"head\": {\n      \"lemma\": \"rinse\",\n      \"pos\": \"verb\",\n      \"sense_id\": 0,\n      \"entry_id\": \"b2160c8b84e867dcf69ed8fe9be5ac60fd6d52957aceac8c0e611c04922b21c5\",\n      \"adjective_placement\": null\n    },\n    \"tense\": \"present\",\n    \"past_aspect\": null,\n    \"polarity\": \"positive\",\n    \"adverbs\": []\n  },\n  \"object\": {\n    \"text\": \"the toothbrush\",\n    \"head\": {\n      \"lemma\": \"toothbrush\",\n      \"pos\": \"noun\",\n      \"sense_id\": 0,\n      \"entry_id\": \"798688c20e33410064386cf269f17be6fa8523ed9fadffdeb72e86fa8ce1c8db\",\n      \"adjective_placement\": null\n    },\n    \"pronoun\": null,\n    \"proper_name\": null,\n    \"referent_type\": \"nonperson\",\n    \"referent_number\": \"unknown\",\n    \"determiner\": \"definite\",\n    \"number\": \"singular\",\n    \"adjectives\": []\n  }\n}\nGF lexicon cache: miss\n\nSpanish: él enjuaga el cepillo de dientes\n"
+    }
+  ],
+  "comparison": {
+    "total": 3,
+    "cases_with_output": 3,
+    "exact_reference_matches": 3,
+    "default_reference_matches": 3,
+    "alternative_only_reference_matches": 0,
+    "target_senses_observed": 6,
+    "target_sense_exact_gloss_matches": 6,
+    "cases": [
+      {
+        "id": "heldout-v4-name-01",
+        "sentence": "Sofia rinses the carrot.",
+        "expected_support": "supported",
+        "references": [
+          "Sofia enjuaga la zanahoria."
+        ],
+        "predictions": [
+          "Sofia enjuaga la zanahoria"
+        ],
+        "matched_references": [
+          "Sofia enjuaga la zanahoria"
+        ],
+        "exact_reference_match": true,
+        "default_reference_match": true,
+        "status": "ok",
+        "error": null,
+        "notes": "Proper name is preserved; selected after a live run produced the intended senses and matching translation.",
+        "features": [
+          "proper name",
+          "present",
+          "simple demo"
+        ],
+        "sense_targets": [
+          {
+            "lemma": "rinse",
+            "pos": "verb",
+            "intended_meaning": "wash quickly with water",
+            "acceptable_glosses": [
+              "To wash (something) quickly using water and no soap."
+            ]
+          },
+          {
+            "lemma": "carrot",
+            "pos": "noun",
+            "intended_meaning": "carrot",
+            "acceptable_glosses": [
+              "A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, family Apiaceae, especially the subspecies sativus."
+            ]
+          }
+        ],
+        "sense_results": [
+          {
+            "lemma": "rinse",
+            "pos": "verb",
+            "intended_meaning": "wash quickly with water",
+            "acceptable_glosses": [
+              "To wash (something) quickly using water and no soap."
+            ],
+            "observed": [
+              {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "rinse",
+                "pos": "verb",
+                "status": "resolved",
+                "gloss": "To wash (something) quickly using water and no soap."
+              }
+            ],
+            "exact_gloss_match": true
+          },
+          {
+            "lemma": "carrot",
+            "pos": "noun",
+            "intended_meaning": "carrot",
+            "acceptable_glosses": [
+              "A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, family Apiaceae, especially the subspecies sativus."
+            ],
+            "observed": [
+              {
+                "occurrence_id": "sentence.predicate.object.head",
+                "lemma": "carrot",
+                "pos": "noun",
+                "status": "resolved",
+                "gloss": "A vegetable with a nutritious, juicy, sweet root that is often orange in colour, Daucus carota, family Apiaceae, especially the subspecies sativus."
+              }
+            ],
+            "exact_gloss_match": true
+          }
+        ],
+        "gender_ambiguous": false
+      },
+      {
+        "id": "heldout-v3-easy-02",
+        "sentence": "She rinses the broccoli.",
+        "expected_support": "supported",
+        "references": [
+          "Ella enjuaga el brócoli.",
+          "Enjuaga el brócoli."
+        ],
+        "predictions": [
+          "ella enjuaga el brócoli"
+        ],
+        "matched_references": [
+          "ella enjuaga el brócoli"
+        ],
+        "exact_reference_match": true,
+        "default_reference_match": true,
+        "status": "ok",
+        "error": null,
+        "notes": "Simple demonstrator; selected after observing correct translation and intended English senses.",
+        "features": [
+          "pronoun",
+          "present",
+          "simple demo"
+        ],
+        "sense_targets": [
+          {
+            "lemma": "rinse",
+            "pos": "verb",
+            "intended_meaning": "wash quickly with water",
+            "acceptable_glosses": [
+              "To wash (something) quickly using water and no soap."
+            ]
+          },
+          {
+            "lemma": "broccoli",
+            "pos": "noun",
+            "intended_meaning": "broccoli",
+            "acceptable_glosses": [
+              "A plant, Brassica oleracea var. italica, of the cabbage family, Brassicaceae; especially, the tree-shaped flower and stalk that are eaten as a vegetable."
+            ]
+          }
+        ],
+        "sense_results": [
+          {
+            "lemma": "rinse",
+            "pos": "verb",
+            "intended_meaning": "wash quickly with water",
+            "acceptable_glosses": [
+              "To wash (something) quickly using water and no soap."
+            ],
+            "observed": [
+              {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "rinse",
+                "pos": "verb",
+                "status": "resolved",
+                "gloss": "To wash (something) quickly using water and no soap."
+              }
+            ],
+            "exact_gloss_match": true
+          },
+          {
+            "lemma": "broccoli",
+            "pos": "noun",
+            "intended_meaning": "broccoli",
+            "acceptable_glosses": [
+              "A plant, Brassica oleracea var. italica, of the cabbage family, Brassicaceae; especially, the tree-shaped flower and stalk that are eaten as a vegetable."
+            ],
+            "observed": [
+              {
+                "occurrence_id": "sentence.predicate.object.head",
+                "lemma": "broccoli",
+                "pos": "noun",
+                "status": "resolved",
+                "gloss": "A plant, Brassica oleracea var. italica, of the cabbage family, Brassicaceae; especially, the tree-shaped flower and stalk that are eaten as a vegetable."
+              }
+            ],
+            "exact_gloss_match": true
+          }
+        ],
+        "gender_ambiguous": false
+      },
+      {
+        "id": "heldout-v3-easy-03",
+        "sentence": "He rinses the toothbrush.",
+        "expected_support": "supported",
+        "references": [
+          "Él enjuaga el cepillo de dientes.",
+          "Enjuaga el cepillo de dientes."
+        ],
+        "predictions": [
+          "él enjuaga el cepillo de dientes"
+        ],
+        "matched_references": [
+          "él enjuaga el cepillo de dientes"
+        ],
+        "exact_reference_match": true,
+        "default_reference_match": true,
+        "status": "ok",
+        "error": null,
+        "notes": "Simple demonstrator; selected after observing correct translation and intended English senses.",
+        "features": [
+          "pronoun",
+          "present",
+          "simple demo"
+        ],
+        "sense_targets": [
+          {
+            "lemma": "rinse",
+            "pos": "verb",
+            "intended_meaning": "wash quickly with water",
+            "acceptable_glosses": [
+              "To wash (something) quickly using water and no soap."
+            ]
+          },
+          {
+            "lemma": "toothbrush",
+            "pos": "noun",
+            "intended_meaning": "toothbrush",
+            "acceptable_glosses": [
+              "A brush, used with toothpaste, for cleaning the teeth."
+            ]
+          }
+        ],
+        "sense_results": [
+          {
+            "lemma": "rinse",
+            "pos": "verb",
+            "intended_meaning": "wash quickly with water",
+            "acceptable_glosses": [
+              "To wash (something) quickly using water and no soap."
+            ],
+            "observed": [
+              {
+                "occurrence_id": "sentence.predicate.head",
+                "lemma": "rinse",
+                "pos": "verb",
+                "status": "resolved",
+                "gloss": "To wash (something) quickly using water and no soap."
+              }
+            ],
+            "exact_gloss_match": true
+          },
+          {
+            "lemma": "toothbrush",
+            "pos": "noun",
+            "intended_meaning": "toothbrush",
+            "acceptable_glosses": [
+              "A brush, used with toothpaste, for cleaning the teeth."
+            ],
+            "observed": [
+              {
+                "occurrence_id": "sentence.predicate.object.head",
+                "lemma": "toothbrush",
+                "pos": "noun",
+                "status": "resolved",
+                "gloss": "A brush, used with toothpaste, for cleaning the teeth."
+              }
+            ],
+            "exact_gloss_match": true
+          }
+        ],
+        "gender_ambiguous": false
+      }
+    ],
+    "interpretation": "Exact-reference matches are not semantic accuracy: unlisted valid translations, ambiguous senses, and appropriate refusals require human review."
+  }
+}

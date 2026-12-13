@@ -1,0 +1,29 @@
+{
+  "text": "María helps Juan.",
+  "sentence_type": "statement",
+  "subject": {
+    "text": "María",
+    "proper_name": "María",
+    "referent_type": "person",
+    "determiner": "none",
+    "number": "singular"
+  },
+  "verb": {
+    "text": "helps",
+    "head": {
+      "lemma": "help",
+      "pos": "verb",
+      "sense_id": 0,
+      "entry_id": "e9777325030950b9d5a721b19464098d455e5d260402393bd330d37408b4d799"
+    },
+    "tense": "present",
+    "polarity": "positive"
+  },
+  "object": {
+    "text": "Juan",
+    "proper_name": "Juan",
+    "referent_type": "person",
+    "determiner": "none",
+    "number": "singular"
+  }
+}
