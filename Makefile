@@ -1,4 +1,4 @@
-.PHONY: all sync lint format test smoke benchmark plot eagle3-mtbench eagle3-en-ur plot-eagle3 deploy deploy-warm deploy-hf smoke-api demo clean
+.PHONY: all sync lint format test smoke benchmark plot eagle3-mtbench eagle3-en-ur plot-eagle3 audit-vocabs deploy deploy-warm deploy-hf smoke-api demo clean
 
 all: lint test
 
@@ -33,6 +33,9 @@ eagle3-en-ur:
 
 plot-eagle3:
 	uv run --with matplotlib --with pandas scripts/plot_eagle3.py
+
+audit-vocabs:
+	uv run --with httpx --with tokenizers --with matplotlib --with pandas scripts/audit_eagle3_vocabs.py
 
 deploy:
 	modal deploy scripts/modal_sglang_api.py

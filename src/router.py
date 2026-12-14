@@ -49,7 +49,7 @@ class RouterPolicy:
 # Calibrated directly from the P5 SGLang EAGLE-3 A100-40GB benchmark
 # (Qwen/Qwen3-8B + AngelSlim/Qwen3-8B_eagle3, enable_thinking=False, bf16, tree 5:4:8).
 # English achieves 1.60x speedup (accept_len=2.46, 98.1% t2d vocab coverage), whereas
-# Urdu collapses to 0.70x (accept_len=1.06) because only 18.5% of Urdu output tokens
+# Urdu slows down to 0.70x (accept_len=1.06) because only 18.5% of Urdu output tokens
 # appear in EAGLE-3's 32,000-token t2d draft vocabulary.
 DEFAULT_ROUTER_POLICY = RouterPolicy(
     urdu_script_threshold=0.25,
@@ -72,9 +72,9 @@ DEFAULT_ROUTER_POLICY = RouterPolicy(
             measured_speedup=0.699,
             measured_acceptance_rate=0.1853,
             rationale=(
-                "SGLang EAGLE-3 regresses on Urdu (0.70x speedup, accept_len=1.06) "
-                "because only 18.5% of Urdu output tokens exist in EAGLE-3's 32k "
-                "t2d draft vocab; vanilla SGLang is +44% faster (108.9 vs 75.5 chars/s)."
+                "SGLang EAGLE-3 slows Urdu down (0.70x speedup, accept_len=1.06) "
+                "because only 18.5% of Urdu output tokens appear in the 32k t2d "
+                "draft vocab; vanilla SGLang avoids this 30% slowdown (108.9 vs 75.5 chars/s)."
             ),
         ),
     },

@@ -1,0 +1,11 @@
+repo_id,label,downloads_30d,draft_vocab_size,uses_t2d_pruning,en_token_coverage,mtbench_token_coverage,ur_token_coverage,ur_arabic_script_coverage,ur_unique_type_coverage
+RedHatAI/Qwen3-8B-speculator.eagle3,RedHatAI (32k),45419,32000,True,0.9784,0.9601,0.4053,0.3637,0.133
+AngelSlim/Qwen3-8B_eagle3,"AngelSlim (32k, tested)",5821,32000,True,0.9822,0.9635,0.1857,0.1288,0.064
+Tengyunw/qwen3_8b_eagle3,Tengyunw (32k),1376,32000,True,0.9978,0.9777,0.0653,0.0,0.0542
+ernie-research/DCore-EAGLE3-Qwen3-8B,ERNIE DCore (32k),126,32000,True,0.9962,0.9849,0.5799,0.5505,0.1379
+thoughtworks/Qwen3-8B-Eagle3,Thoughtworks (32k),120,32000,True,0.9908,0.9633,0.0676,0.0025,0.064
+naver-ai/EAGLE3-Qwen3-8B,NAVER AI (32k),61,32000,True,0.9968,0.985,0.6202,0.5937,0.1576
+SwitchXDDD/multilingual-eagle3-qwen3-8b,SwitchXDDD Multilingual (32k),48,32000,True,0.9649,0.9469,0.3363,0.2899,0.1084
+samal92/Qwen3-8B-eagle3-multilingual-redhat-vocab,samal92 Multilingual-RH (32k),69,32000,True,0.9784,0.9601,0.4053,0.3637,0.133
+samal92/Qwen3-8B-eagle3-multilingual-language-vocab,samal92 Multilingual-Lang (32k),67,32000,True,0.9487,0.9155,0.5081,0.4737,0.8424
+deepseek-ai/eagle3_qwen3_8b_ttt7,DeepSeek TTT7 (full 152k),1761,151936,False,1.0,1.0,1.0,1.0,1.0

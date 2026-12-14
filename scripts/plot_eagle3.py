@@ -268,11 +268,11 @@ def plot_accept_and_t2d(en_ur_sum: pd.DataFrame, out_path: Path) -> None:
     ax2.set_ylabel("Output Tokens Covered by 32k Draft Vocab (%)")
     ax2.set_title("Root Cause: EAGLE-3 Draft-Vocab (t2d) Coverage")
     ax2.annotate(
-        "81.5% of Urdu output tokens\nare OUTSIDE EAGLE-3's 32k\ndraft head (impossible to draft)",
+        "81.5% of Urdu output tokens\nare outside the 32k draft vocab\n(cannot be proposed by the draft head)",
         xy=(1, ur_cov + 12),
         xytext=(0.55, 62),
         ha="center",
-        fontsize=9.5,
+        fontsize=9.2,
         arrowprops={"arrowstyle": "->", "color": COLORS["ur"], "lw": 1.4},
         bbox={
             "boxstyle": "round,pad=0.4",
@@ -282,8 +282,8 @@ def plot_accept_and_t2d(en_ur_sum: pd.DataFrame, out_path: Path) -> None:
     )
 
     fig.suptitle(
-        "Why EAGLE-3 Collapses on Urdu (AngelSlim Qwen3-8B_eagle3)",
-        fontsize=14,
+        "Urdu vs. English Acceptance and Draft-Vocab Coverage (AngelSlim Qwen3-8B_eagle3)",
+        fontsize=13.5,
         fontweight="bold",
         y=1.02,
     )
@@ -313,7 +313,7 @@ def plot_chars_per_sec_router(en_ur_sum: pd.DataFrame, out_path: Path) -> None:
 
     labels = [
         "Vanilla SGLang\n(No Speculation)",
-        "Blind EAGLE-3\n(5:4:8 for All)",
+        "Always-On EAGLE-3\n(5:4:8 for All)",
         "Language-Aware\nRouter (Auto)",
     ]
     x = [0, 1, 2]
@@ -363,7 +363,7 @@ def plot_chars_per_sec_router(en_ur_sum: pd.DataFrame, out_path: Path) -> None:
         )
 
     ax.annotate(
-        f"Unrouted gap: {en_e3 / ur_e3:.1f}×\n(Urdu slowed -30%)",
+        f"Always-on gap: {en_e3 / ur_e3:.1f}×\n(Urdu -30% vs. vanilla)",
         xy=(1 + width / 2, ur_e3 + 22),
         xytext=(1.0, 260),
         ha="center",
@@ -376,7 +376,7 @@ def plot_chars_per_sec_router(en_ur_sum: pd.DataFrame, out_path: Path) -> None:
         },
     )
     ax.annotate(
-        f"Router rescues Urdu\n(+{(ur_router / ur_e3 - 1) * 100:.0f}% vs blind EAGLE-3)\nwhile keeping EN 1.60×",
+        "Router avoids 30% Urdu\nslowdown while keeping\nEnglish at 1.60×",
         xy=(2 + width / 2, ur_router + 22),
         xytext=(2.02, 305),
         ha="center",
