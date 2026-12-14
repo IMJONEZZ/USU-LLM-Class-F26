@@ -1,10 +1,15 @@
 [project]
 name = "usu-llm-class-f26"
 version = "0.1.0"
-description = "Repository for USU LLM Class DSAI-5810/6810, Fall 2026"
+description = "English vs. Urdu Speculative Decoding Benchmark, Router API, and Demo (USU DSAI-6810)"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi>=0.115.0",
+    "gradio>=6.0.0",
+    "httpx>=0.28.0",
+    "pydantic>=2.10.0",
+]
 
 [dependency-groups]
 dev = [
@@ -14,4 +19,13 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
-addopts = "--cov=src --cov-fail-under=80"
+testpaths = ["tests"]
+pythonpath = ["."]
+norecursedirs = [".git", ".venv", "archive", "node_modules", "results"]
+addopts = "--cov=src --cov-fail-under=100"
+
+[tool.coverage.report]
+exclude_also = [
+    "if __name__ == .__main__.:",
+    "pragma: no cover",
+]

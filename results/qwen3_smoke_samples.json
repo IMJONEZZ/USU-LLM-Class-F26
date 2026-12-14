@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "smoke": true,
+    "gpu_name": "NVIDIA L4",
+    "gpu_vram_gb": 23.71,
+    "peak_vram_gb": 17.89,
+    "torch_version": "2.6.0+cu124",
+    "transformers_version": "4.51.3",
+    "draft_model": "Qwen/Qwen3-0.6B",
+    "target_model": "Qwen/Qwen3-8B",
+    "dtype": "bfloat16",
+    "enable_thinking": false,
+    "max_new_tokens": 128,
+    "repeats": 2,
+    "k_values": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "sanity_hook": {
+      "k": 4,
+      "baseline_tokens": 32,
+      "actual_target_forwards": 13,
+      "replay_verification_steps": 12,
+      "exact_token_match": false
+    }
+  },
+  "samples": [
+    {
+      "pair_id": "p01_sleep",
+      "category": "health",
+      "language": "en",
+      "prompt": "Explain why getting enough sleep every night is important for students, and share three simple habits that improve sleep quality.",
+      "prompt_tokens": 64,
+      "baseline_tokens": 128,
+      "baseline_chars": 625,
+      "baseline_text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you're well-rested, you're better able to focus in class, retain what you learn, and manage stress. Lack of sleep can lead to irritability, difficulty thinking clearly, and even poor academic performance.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Limit screen time before bed**—the blue light from phones and computers can interfere with your",
+      "speculative": {
+        "k1": {
+          "tokens": 128,
+          "chars": 636,
+          "speedup": 0.9964,
+          "acceptance_rate": 0.7534,
+          "exact_greedy_match": false,
+          "text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you sleep, your body repairs itself, and your brain consolidates what you've learned during the day. Lack of sleep can lead to poor academic performance, mood swings, and even health problems.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Limit screen time before bed**—the blue light from phones and computers can interfere with your ability to fall asleep"
+        },
+        "k2": {
+          "tokens": 128,
+          "chars": 636,
+          "speedup": 0.9687,
+          "acceptance_rate": 0.6518,
+          "exact_greedy_match": false,
+          "text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you sleep, your body repairs itself and your brain consolidates what you've learned during the day. Lack of sleep can lead to poor academic performance, mood swings, and even health problems.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Limit screen time before bed**—the blue light from phones and computers can interfere with your ability to fall asleep."
+        },
+        "k3": {
+          "tokens": 128,
+          "chars": 625,
+          "speedup": 0.9196,
+          "acceptance_rate": 0.6058,
+          "exact_greedy_match": false,
+          "text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you sleep, your body repairs itself, and your brain consolidates what you've learned during the day. Lack of sleep can lead to poor academic performance, mood swings, and even health problems.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Create a relaxing bedtime routine**, like reading a book or taking a warm bath, to signal your body that it"
+        },
+        "k4": {
+          "tokens": 128,
+          "chars": 636,
+          "speedup": 0.8359,
+          "acceptance_rate": 0.5059,
+          "exact_greedy_match": false,
+          "text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you sleep, your body repairs itself, and your brain consolidates what you've learned during the day. Lack of sleep can lead to poor academic performance, mood swings, and even health problems.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Limit screen time before bed**—the blue light from phones and computers can interfere with your ability to fall asleep"
+        }
+      }
+    },
+    {
+      "pair_id": "p01_sleep",
+      "category": "health",
+      "language": "ur",
+      "prompt": "وضاحت کریں کہ طلبہ کے لیے ہر رات پوری نیند لینا کیوں ضروری ہے، اور تین آسان عادتیں بتائیں جن سے نیند بہتر ہو سکتی ہے۔",
+      "prompt_tokens": 154,
+      "baseline_tokens": 128,
+      "baseline_chars": 191,
+      "baseline_text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیزی سے توانائی اور ہارمونز کی تیاری ہوتی ہے، جو ذہنی تیزی اور سیکھ",
+      "speculative": {
+        "k1": {
+          "tokens": 128,
+          "chars": 191,
+          "speedup": 0.8684,
+          "acceptance_rate": 0.6,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیار کی گئی ہارمونز اور ہیمو گلوبن کی مقدار بحال ہوتی ہے، جو ذہنی ت"
+        },
+        "k2": {
+          "tokens": 128,
+          "chars": 190,
+          "speedup": 0.8484,
+          "acceptance_rate": 0.4846,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیزی سے ریکوvery ہوتا ہے، ذہنی تیزی اور توجہ بھی بحال ہوتی ہے، اور"
+        },
+        "k3": {
+          "tokens": 128,
+          "chars": 190,
+          "speedup": 0.7327,
+          "acceptance_rate": 0.4176,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیزی سے ریکووری ہوتی ہے، ذہنی تیزی، توجہ اور یاد دلانے کی صلاحیت ب"
+        },
+        "k4": {
+          "tokens": 128,
+          "chars": 190,
+          "speedup": 0.6565,
+          "acceptance_rate": 0.3689,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیزی سے ریکووری ہوتی ہے، ذہنی تیزی، توجہ اور یاد دلانے کی صلاحیت ب"
+        }
+      }
+    },
+    {
+      "pair_id": "p02_solar",
+      "category": "science",
+      "language": "en",
+      "prompt": "Explain in simple terms how solar panels turn sunlight into electricity and why many homes are starting to use them.",
+      "prompt_tokens": 63,
+      "baseline_tokens": 128,
+      "baseline_chars": 706,
+      "baseline_text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a",
+      "speculative": {
+        "k1": {
+          "tokens": 128,
+          "chars": 706,
+          "speedup": 1.0269,
+          "acceptance_rate": 0.7917,
+          "exact_greedy_match": true,
+          "text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a"
+        },
+        "k2": {
+          "tokens": 128,
+          "chars": 706,
+          "speedup": 0.9618,
+          "acceptance_rate": 0.6228,
+          "exact_greedy_match": true,
+          "text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a"
+        },
+        "k3": {
+          "tokens": 128,
+          "chars": 706,
+          "speedup": 0.9588,
+          "acceptance_rate": 0.5899,
+          "exact_greedy_match": true,
+          "text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a"
+        },
+        "k4": {
+          "tokens": 128,
+          "chars": 706,
+          "speedup": 0.8328,
+          "acceptance_rate": 0.5,
+          "exact_greedy_match": true,
+          "text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a"
+        }
+      }
+    },
+    {
+      "pair_id": "p02_solar",
+      "category": "science",
+      "language": "ur",
+      "prompt": "آسان الفاظ میں سمجھائیں کہ سولر پینل سورج کی روشنی کو بجلی میں کیسے بدلتے ہیں اور بہت سے گھر انہیں کیوں استعمال کر رہے ہیں۔",
+      "prompt_tokens": 154,
+      "baseline_tokens": 128,
+      "baseline_chars": 182,
+      "baseline_text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے چھوٹے چھوٹے",
+      "speculative": {
+        "k1": {
+          "tokens": 128,
+          "chars": 193,
+          "speedup": 0.9574,
+          "acceptance_rate": 0.7067,
+          "exact_greedy_match": false,
+          "text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے مختلف چیزوں کے لیے است"
+        },
+        "k2": {
+          "tokens": 128,
+          "chars": 193,
+          "speedup": 0.8789,
+          "acceptance_rate": 0.5798,
+          "exact_greedy_match": false,
+          "text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے مختلف چیزوں کے لیے است"
+        },
+        "k3": {
+          "tokens": 128,
+          "chars": 182,
+          "speedup": 0.87,
+          "acceptance_rate": 0.5033,
+          "exact_greedy_match": true,
+          "text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے چھوٹے چھوٹے"
+        },
+        "k4": {
+          "tokens": 128,
+          "chars": 193,
+          "speedup": 0.6779,
+          "acceptance_rate": 0.3881,
+          "exact_greedy_match": false,
+          "text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے مختلف چیزوں کے لیے است"
+        }
+      }
+    }
+  ]
+}
