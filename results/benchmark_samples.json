@@ -1,0 +1,1087 @@
+{
+  "meta": {
+    "smoke": false,
+    "gpu_name": "NVIDIA L4",
+    "gpu_vram_gb": 23.71,
+    "peak_vram_gb": 17.89,
+    "torch_version": "2.6.0+cu124",
+    "transformers_version": "4.51.3",
+    "draft_model": "Qwen/Qwen3-0.6B",
+    "target_model": "Qwen/Qwen3-8B",
+    "dtype": "bfloat16",
+    "enable_thinking": false,
+    "max_new_tokens": 180,
+    "repeats": 3,
+    "k_values": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "sanity_hook": {
+      "k": 4,
+      "baseline_tokens": 32,
+      "actual_target_forwards": 13,
+      "replay_verification_steps": 12,
+      "exact_token_match": false
+    }
+  },
+  "samples": [
+    {
+      "pair_id": "p01_sleep",
+      "category": "health",
+      "language": "en",
+      "prompt": "Explain why getting enough sleep every night is important for students, and share three simple habits that improve sleep quality.",
+      "prompt_tokens": 64,
+      "baseline_tokens": 167,
+      "baseline_chars": 787,
+      "baseline_text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you're well-rested, you're better able to focus in class, retain what you learn, and manage stress. Lack of sleep can lead to irritability, difficulty thinking clearly, and even poor academic performance.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Limit screen time before bed**—the blue light from phones and computers can interfere with your ability to fall asleep.  \n3. **Create a calming bedtime routine**, like reading a book or taking a warm bath, to signal to your body that it's time to wind down.",
+      "speculative": {
+        "k1": {
+          "tokens": 163,
+          "chars": 775,
+          "speedup": 1.0073,
+          "acceptance_rate": 0.75,
+          "exact_greedy_match": false,
+          "text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you sleep, your body repairs itself, and your brain consolidates what you've learned during the day. Lack of sleep can lead to poor academic performance, mood swings, and even health problems.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Limit screen time before bed**—the blue light from phones and computers can interfere with your ability to fall asleep.  \n3. **Create a calming bedtime routine**, like reading a book or taking a warm bath, to signal to your body that it's time to wind down."
+        },
+        "k2": {
+          "tokens": 162,
+          "chars": 774,
+          "speedup": 1.0111,
+          "acceptance_rate": 0.6929,
+          "exact_greedy_match": false,
+          "text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you sleep, your body repairs itself and your brain consolidates what you've learned during the day. Lack of sleep can lead to poor academic performance, mood swings, and even health problems.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Limit screen time before bed**—the blue light from phones and computers can interfere with your ability to fall asleep.  \n3. **Create a calming bedtime routine**, like reading a book or taking a warm bath, to signal to your body that it's time to wind down."
+        },
+        "k3": {
+          "tokens": 162,
+          "chars": 777,
+          "speedup": 0.9172,
+          "acceptance_rate": 0.6158,
+          "exact_greedy_match": false,
+          "text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you sleep, your body repairs itself, and your brain consolidates what you've learned during the day. Lack of sleep can lead to poor academic performance, mood swings, and even health problems.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Create a relaxing bedtime routine**, like reading a book or taking a warm bath, to signal your body that it's time to wind down.  \n3. **Limit screen time before bed**, as the blue light from phones and computers can interfere with your ability to fall asleep."
+        },
+        "k4": {
+          "tokens": 163,
+          "chars": 775,
+          "speedup": 0.8577,
+          "acceptance_rate": 0.5302,
+          "exact_greedy_match": false,
+          "text": "Getting enough sleep is crucial for students because it helps the brain process information, improves memory, and boosts concentration. When you sleep, your body repairs itself, and your brain consolidates what you've learned during the day. Lack of sleep can lead to poor academic performance, mood swings, and even health problems.\n\nTo improve sleep quality, try these three simple habits:  \n1. **Stick to a regular sleep schedule** by going to bed and waking up at the same time every day, even on weekends.  \n2. **Limit screen time before bed**—the blue light from phones and computers can interfere with your ability to fall asleep.  \n3. **Create a calming bedtime routine**, like reading a book or taking a warm bath, to signal to your body that it's time to wind down."
+        }
+      }
+    },
+    {
+      "pair_id": "p01_sleep",
+      "category": "health",
+      "language": "ur",
+      "prompt": "وضاحت کریں کہ طلبہ کے لیے ہر رات پوری نیند لینا کیوں ضروری ہے، اور تین آسان عادتیں بتائیں جن سے نیند بہتر ہو سکتی ہے۔",
+      "prompt_tokens": 154,
+      "baseline_tokens": 180,
+      "baseline_chars": 270,
+      "baseline_text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیزی سے توانائی اور ہارمونز کی تیاری ہوتی ہے، جو ذہنی تیزی اور سیکھنے کی صلاحیت کو بہتر بناتی ہے۔ اگر نیند کم ہو جائے تو تھکاوٹ، توجہ کی کمی اور س",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 271,
+          "speedup": 0.8978,
+          "acceptance_rate": 0.5877,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیار کی گئی ہارمونز اور ہیمو گلوبن کی مقدار بحال ہوتی ہے، جو ذہنی تیزی اور سیکھنے کی صلاحیت کو بہتر بناتی ہے۔\n\nنیند بہتر کرنے کے لیے تین آسان عادتی"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 270,
+          "speedup": 0.8472,
+          "acceptance_rate": 0.4731,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیزی سے ریکوvery ہوتا ہے، ذہنی تیزی اور توجہ بھی بحال ہوتی ہے، اور ایک سے زیادہ تھکاوٹ اور اضطراب کم ہوتا ہے۔\n\nنیند بہتر کرنے کے لیے تین آسان عادت"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 262,
+          "speedup": 0.7242,
+          "acceptance_rate": 0.3968,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیزی سے ریکووری ہوتی ہے، ذہنی تیزی، توجہ اور یاد دلانے کی صلاحیت بھی بہتر ہوتی ہے۔ اگر نیند کم ہو جائے تو تھکاوٹ، گری ہوئی توجہ اور امتحان"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 262,
+          "speedup": 0.6265,
+          "acceptance_rate": 0.35,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے ہر رات پوری نیند لینا ضروری ہے کیونکہ نیند جسم اور ذہن کی توانائی کی بحالی کے لیے اہم ہے۔ نیند کے ذریعے جسم میں تیزی سے ریکووری ہوتی ہے، ذہنی تیزی، توجہ اور یاد دلانے کی صلاحیت بھی بہتر ہوتی ہے۔ اگر نیند کم ہو جائے تو تھکاوٹ، گری ہوئی توجہ اور امتحان"
+        }
+      }
+    },
+    {
+      "pair_id": "p02_solar",
+      "category": "science",
+      "language": "en",
+      "prompt": "Explain in simple terms how solar panels turn sunlight into electricity and why many homes are starting to use them.",
+      "prompt_tokens": 63,
+      "baseline_tokens": 135,
+      "baseline_chars": 744,
+      "baseline_text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a practical choice for many homeowners.",
+      "speculative": {
+        "k1": {
+          "tokens": 135,
+          "chars": 744,
+          "speedup": 1.016,
+          "acceptance_rate": 0.7763,
+          "exact_greedy_match": true,
+          "text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a practical choice for many homeowners."
+        },
+        "k2": {
+          "tokens": 135,
+          "chars": 744,
+          "speedup": 0.9344,
+          "acceptance_rate": 0.6333,
+          "exact_greedy_match": true,
+          "text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a practical choice for many homeowners."
+        },
+        "k3": {
+          "tokens": 135,
+          "chars": 744,
+          "speedup": 0.9298,
+          "acceptance_rate": 0.5959,
+          "exact_greedy_match": true,
+          "text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a practical choice for many homeowners."
+        },
+        "k4": {
+          "tokens": 135,
+          "chars": 744,
+          "speedup": 0.8248,
+          "acceptance_rate": 0.5112,
+          "exact_greedy_match": true,
+          "text": "Solar panels turn sunlight into electricity using a process called the photovoltaic effect. When sunlight hits the panels, it shines on special materials, usually silicon, which are designed to absorb the light. This causes electrons in the material to become excited and move, creating an electric current. This current is then captured and can be used to power homes or stored in batteries for later use.\n\nMany homes are starting to use solar panels because they are a clean, renewable energy source that reduces reliance on fossil fuels. They can lower electricity bills and provide energy independence. Plus, as technology improves, solar panels have become more efficient and affordable, making them a practical choice for many homeowners."
+        }
+      }
+    },
+    {
+      "pair_id": "p02_solar",
+      "category": "science",
+      "language": "ur",
+      "prompt": "آسان الفاظ میں سمجھائیں کہ سولر پینل سورج کی روشنی کو بجلی میں کیسے بدلتے ہیں اور بہت سے گھر انہیں کیوں استعمال کر رہے ہیں۔",
+      "prompt_tokens": 154,
+      "baseline_tokens": 180,
+      "baseline_chars": 261,
+      "baseline_text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے چھوٹے چھوٹے کاموں کے لیے استعمال ہوتی ہے۔\n\nبہت سے گھر سولر پینل استعمال کرتے ہیں کیونکہ یہ",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 273,
+          "speedup": 0.9707,
+          "acceptance_rate": 0.7075,
+          "exact_greedy_match": false,
+          "text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے مختلف چیزوں کے لیے استعمال کی جاتی ہے۔\n\nبہت سے گھر سولر پینل استعمال کرتے ہیں کیونکہ یہ بجلی کی قیمت ک"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 273,
+          "speedup": 0.9225,
+          "acceptance_rate": 0.5939,
+          "exact_greedy_match": false,
+          "text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے مختلف چیزوں کے لیے استعمال کی جاتی ہے۔\n\nبہت سے گھر سولر پینل استعمال کرتے ہیں کیونکہ یہ بجلی کی قیمت ک"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 261,
+          "speedup": 0.8677,
+          "acceptance_rate": 0.5093,
+          "exact_greedy_match": true,
+          "text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے چھوٹے چھوٹے کاموں کے لیے استعمال ہوتی ہے۔\n\nبہت سے گھر سولر پینل استعمال کرتے ہیں کیونکہ یہ"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 273,
+          "speedup": 0.7205,
+          "acceptance_rate": 0.4007,
+          "exact_greedy_match": false,
+          "text": "سولر پینل سورج کی روشنی کو بجلی میں تبدیل کرنے والے ہیں۔ ان میں خاص قسم کے چھوٹے چھوٹے ڈیوڈز ہوتے ہیں جو سورج کی روشنی کے ذرات کو لے کر بجلی پیدا کرتے ہیں۔ یہ بجلی گھر کے مختلف چیزوں کے لیے استعمال کی جاتی ہے۔\n\nبہت سے گھر سولر پینل استعمال کرتے ہیں کیونکہ یہ بجلی کی قیمت ک"
+        }
+      }
+    },
+    {
+      "pair_id": "p03_tea",
+      "category": "culture",
+      "language": "en",
+      "prompt": "Describe how to make a good cup of traditional milk tea at home and explain why tea is an important part of hospitality.",
+      "prompt_tokens": 65,
+      "baseline_tokens": 180,
+      "baseline_chars": 804,
+      "baseline_text": "To make a good cup of traditional milk tea at home, start by boiling water and adding a tea bag or loose-leaf tea to a cup. Let it steep for 3–5 minutes, depending on your preferred strength. Once the tea is brewed, add a splash of milk—whole milk is traditional, but you can use any type you prefer—and stir well. You can also add a sweetener like sugar or honey to taste. For a richer flavor, some people prefer to add a bit of butter or a pinch of salt. Serve it hot and enjoy!\n\nTea is an important part of hospitality in many cultures because it symbolizes warmth, care, and welcome. Offering tea to guests is a way to show respect and hospitality, often reflecting the host's effort to make the visitor feel at home. It also fosters conversation and connection, making it a key element in social and",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 806,
+          "speedup": 0.9499,
+          "acceptance_rate": 0.6364,
+          "exact_greedy_match": false,
+          "text": "To make a good cup of traditional milk tea at home, start by boiling water and adding a tea bag or loose-leaf tea to a cup. Let it steep for 3–5 minutes, depending on your preferred strength. Once the tea is brewed, add a splash of milk—whole milk is traditional, but you can use any type you prefer—and stir well. You can also add a sweetener like sugar or honey to taste. For a richer flavor, some people prefer to add a bit of butter or a pinch of salt. Serve it warm and enjoy!\n\nTea is an important part of hospitality in many cultures because it symbolizes care, warmth, and welcome. Offering tea to guests is a way to show respect and hospitality, often reflecting the host's effort to make the visitor feel at home. It also fosters conversation and connection, making it a central part of social and"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 804,
+          "speedup": 0.9309,
+          "acceptance_rate": 0.5621,
+          "exact_greedy_match": true,
+          "text": "To make a good cup of traditional milk tea at home, start by boiling water and adding a tea bag or loose-leaf tea to a cup. Let it steep for 3–5 minutes, depending on your preferred strength. Once the tea is brewed, add a splash of milk—whole milk is traditional, but you can use any type you prefer—and stir well. You can also add a sweetener like sugar or honey to taste. For a richer flavor, some people prefer to add a bit of butter or a pinch of salt. Serve it hot and enjoy!\n\nTea is an important part of hospitality in many cultures because it symbolizes warmth, care, and welcome. Offering tea to guests is a way to show respect and hospitality, often reflecting the host's effort to make the visitor feel at home. It also fosters conversation and connection, making it a key element in social and"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 805,
+          "speedup": 0.7775,
+          "acceptance_rate": 0.4316,
+          "exact_greedy_match": false,
+          "text": "To make a good cup of traditional milk tea at home, start by boiling water and adding a tea bag or loose-leaf tea to a cup. Let it steep for 3–5 minutes, depending on your preferred strength. Once the tea is brewed, add a splash of milk—whole milk is traditional, but you can use any type you prefer—and stir well. You can also add a sweetener like sugar or honey to taste. For a richer flavor, some people prefer to add a bit of butter or a pinch of salt. Serve it warm and enjoy!\n\nTea is an important part of hospitality in many cultures because it symbolizes warmth, care, and welcome. Offering tea to guests is a way to show respect and hospitality, often reflecting the host's effort to make the visitor feel at home. It also fosters conversation and connection, making it a key element in social and"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 806,
+          "speedup": 0.7218,
+          "acceptance_rate": 0.3879,
+          "exact_greedy_match": false,
+          "text": "To make a good cup of traditional milk tea at home, start by boiling water and adding a tea bag or loose-leaf tea to a cup. Let it steep for 3–5 minutes, depending on your preferred strength. Once the tea is brewed, add a splash of milk—whole milk is traditional, but you can use any type you prefer—and stir well. You can also add a sweetener like sugar or honey to taste. For a richer flavor, some people prefer to add a bit of butter or a pinch of salt. Serve it warm and enjoy!\n\nTea is an important part of hospitality in many cultures because it symbolizes care, warmth, and welcome. Offering tea to guests is a way to show respect and hospitality, often reflecting the host's effort to make the visitor feel at home. It also fosters conversation and connection, making it a central part of social and"
+        }
+      }
+    },
+    {
+      "pair_id": "p03_tea",
+      "category": "culture",
+      "language": "ur",
+      "prompt": "گھر میں اچھی روایتی دودھ پتی چائے بنانے کا طریقہ بیان کریں اور بتائیں کہ مہمان نوازی میں چائے کیوں اہم سمجھی جاتی ہے۔",
+      "prompt_tokens": 157,
+      "baseline_tokens": 180,
+      "baseline_chars": 235,
+      "baseline_text": "گھر میں اچھی روایتی دودھ پتی چائے بنانے کے لیے پہلے چائے کا چاول چھوٹا چھوٹا کر لیں۔ پانی میں چاول ڈال کر چھوٹی آنچ پر پکائیں۔ پکنے کے بعد چائے کو چھوٹا چھوٹا کر لیں اور اس میں دودھ ملا دیں۔ اس کے بعد چائے کو چھوٹی چھوٹی چھوٹی چھوٹی چھ",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 243,
+          "speedup": 0.99,
+          "acceptance_rate": 0.6981,
+          "exact_greedy_match": false,
+          "text": "گھر میں اچھی روایتی دودھ پتی چائے بنانے کے لیے پہلے چائے کا چاول چھوٹا چھوٹا کر لیں۔ پانی میں چاول ڈال کر چھوٹا چھوٹا کر لیں اور پھر اچھی طرح پکائیں۔ پکنے کے بعد چائے کو چھوٹا چھوٹا کر لیں اور اس میں دودھ اور چیزیں ملا دیں۔ اس کے بعد چائے کو چ"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 237,
+          "speedup": 0.9082,
+          "acceptance_rate": 0.5904,
+          "exact_greedy_match": false,
+          "text": "گھر میں اچھی روایتی دودھ پتی چائے بنانے کے لیے پہلے چائے کا چاول چھوٹا چھوٹا کر لیں۔ پانی میں چاول ڈال کر چھوٹا چھوٹا کر لیں اور پھر اچھی طرح پکائیں۔ پکنے کے بعد چائے کو چھوٹا چھوٹا کر لیں اور اس میں دودھ اور چیزیں ملا دیں۔ چائے کو چھوٹا"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 235,
+          "speedup": 0.8278,
+          "acceptance_rate": 0.4842,
+          "exact_greedy_match": true,
+          "text": "گھر میں اچھی روایتی دودھ پتی چائے بنانے کے لیے پہلے چائے کا چاول چھوٹا چھوٹا کر لیں۔ پانی میں چاول ڈال کر چھوٹی آنچ پر پکائیں۔ پکنے کے بعد چائے کو چھوٹا چھوٹا کر لیں اور اس میں دودھ ملا دیں۔ اس کے بعد چائے کو چھوٹی چھوٹی چھوٹی چھوٹی چھ"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 235,
+          "speedup": 0.7277,
+          "acceptance_rate": 0.4007,
+          "exact_greedy_match": true,
+          "text": "گھر میں اچھی روایتی دودھ پتی چائے بنانے کے لیے پہلے چائے کا چاول چھوٹا چھوٹا کر لیں۔ پانی میں چاول ڈال کر چھوٹی آنچ پر پکائیں۔ پکنے کے بعد چائے کو چھوٹا چھوٹا کر لیں اور اس میں دودھ ملا دیں۔ اس کے بعد چائے کو چھوٹی چھوٹی چھوٹی چھوٹی چھ"
+        }
+      }
+    },
+    {
+      "pair_id": "p04_internet",
+      "category": "technology",
+      "language": "en",
+      "prompt": "Discuss the main benefits and challenges of using the internet for school learning, giving practical examples.",
+      "prompt_tokens": 59,
+      "baseline_tokens": 180,
+      "baseline_chars": 1070,
+      "baseline_text": "The internet offers many benefits for school learning. It provides access to a vast amount of information, allowing students to research topics, watch educational videos, and use interactive tools to enhance understanding. For example, platforms like Khan Academy and YouTube offer free lessons on various subjects, helping students learn at their own pace. Online collaboration tools like Google Classroom and Microsoft Teams enable students to work together on projects, even if they are not physically present in the same classroom.\n\nHowever, there are also challenges. The internet can be a source of distractions, with students easily tempted to browse social media or games instead of focusing on their studies. Additionally, not all students have equal access to reliable internet or devices, which can create a digital divide. For instance, a student without a stable internet connection may struggle to complete online assignments or participate in virtual classes. Teachers also need to ensure that online resources are accurate and appropriate for educational",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 1067,
+          "speedup": 0.9814,
+          "acceptance_rate": 0.7308,
+          "exact_greedy_match": false,
+          "text": "The internet offers many benefits for school learning. It provides access to a vast amount of information, allowing students to research topics, watch educational videos, and use interactive tools to enhance understanding. For example, platforms like Khan Academy and YouTube offer free lessons on various subjects, helping students learn at their own pace. Online collaboration tools like Google Classroom and Microsoft Teams enable students to work together on projects, even if they are not physically present in the same classroom.\n\nHowever, there are also challenges. The internet can be a source of distractions, with students easily tempted to browse social media or games instead of focusing on their studies. Additionally, not all students have equal access to reliable internet or devices, which can create a digital divide. For instance, a student without a stable internet connection may struggle to complete online assignments or participate in virtual classes. Teachers also need to ensure that online content is accurate and appropriate for educational"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 1067,
+          "speedup": 0.959,
+          "acceptance_rate": 0.625,
+          "exact_greedy_match": false,
+          "text": "The internet offers many benefits for school learning. It provides access to a vast amount of information, allowing students to research topics, watch educational videos, and use interactive tools to enhance understanding. For example, platforms like Khan Academy and YouTube offer free lessons on various subjects, helping students learn at their own pace. Online collaboration tools like Google Classroom and Microsoft Teams enable students to work together on projects, even if they are not physically present in the same classroom.\n\nHowever, there are also challenges. The internet can be a source of distractions, with students easily tempted to browse social media or games instead of focusing on their studies. Additionally, not all students have equal access to reliable internet or devices, which can create a digital divide. For instance, a student without a stable internet connection may struggle to complete online assignments or participate in virtual classes. Teachers also need to ensure that online content is accurate and appropriate for educational"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 1024,
+          "speedup": 0.8795,
+          "acceptance_rate": 0.5263,
+          "exact_greedy_match": false,
+          "text": "The internet offers many benefits for school learning. It provides access to a vast amount of information, allowing students to research topics, watch educational videos, and use interactive tools. For example, a student studying history can watch a documentary or read articles from around the world. Online platforms like Khan Academy or Quizlet also offer practice exercises and quizzes that help reinforce learning. Additionally, the internet enables collaboration through tools like Google Docs or discussion forums, allowing students to work together on projects even if they are not in the same place.\n\nHowever, there are also challenges. One major issue is the risk of distractions, such as social media or games, which can reduce focus. Students may also struggle with information overload, finding it hard to distinguish reliable sources from unreliable ones. Another challenge is the digital divide—students without reliable internet or a computer may be left behind. For instance, a student in a rural area might"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 1024,
+          "speedup": 0.7915,
+          "acceptance_rate": 0.4567,
+          "exact_greedy_match": false,
+          "text": "The internet offers many benefits for school learning. It provides access to a vast amount of information, allowing students to research topics, watch educational videos, and use interactive tools. For example, a student studying history can watch a documentary or read articles from around the world. Online platforms like Khan Academy or Quizlet also offer practice exercises and quizzes that help reinforce learning. Additionally, the internet enables collaboration through tools like Google Docs or discussion forums, allowing students to work together on projects even if they are not in the same place.\n\nHowever, there are also challenges. One major issue is the risk of distractions, such as social media or games, which can reduce focus. Students may also struggle with information overload, finding it hard to distinguish reliable sources from unreliable ones. Another challenge is the digital divide—students without reliable internet or a computer may be left behind. For instance, a student in a rural area might"
+        }
+      }
+    },
+    {
+      "pair_id": "p04_internet",
+      "category": "technology",
+      "language": "ur",
+      "prompt": "اسکول کی پڑھائی کے لیے انٹرنیٹ کے استعمال کے اہم فائدے اور مشکلات بیان کریں، اور عملی مثالیں دیں۔",
+      "prompt_tokens": 133,
+      "baseline_tokens": 180,
+      "baseline_chars": 283,
+      "baseline_text": "اسکول کی پڑھائی کے لیے انٹرنیٹ کا استعمال بہت اہم ہے۔ اس کے فائدے میں آن لائن کتابیں، ویڈیو کلاسز اور تحقیقی معلومات دستیاب ہونا شامل ہے۔ مثال کے طور پر، طالب علم ایک آن لائن پلیٹ فارم پر گنیز بک کی تلاش کر کے اپنی پیش کش کے لیے معلومات حاصل کر سکتا ہے۔ اس کے علاوہ، ڈیجیٹل ٹولز کے ذ",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 278,
+          "speedup": 0.9229,
+          "acceptance_rate": 0.5789,
+          "exact_greedy_match": false,
+          "text": "اسکول کی پڑھائی کے لیے انٹرنیٹ کا استعمال بہت اہم ہے۔ اس کے فائدے میں آن لائن کتابیں، ویڈیو کلاسز اور تحقیقی معلومات دستیاب ہونا شامل ہے۔ مثال کے طور پر، طالب علم ایک آن لائن پلیٹ فارم پر گنیز بک کی تلاش کر سکتا ہے یا ایک ڈیجیٹل کتاب پڑھ سکتا ہے۔ لیکن اس کے ساتھ ہی مشکلات بھی ہ"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 283,
+          "speedup": 0.8163,
+          "acceptance_rate": 0.4574,
+          "exact_greedy_match": true,
+          "text": "اسکول کی پڑھائی کے لیے انٹرنیٹ کا استعمال بہت اہم ہے۔ اس کے فائدے میں آن لائن کتابیں، ویڈیو کلاسز اور تحقیقی معلومات دستیاب ہونا شامل ہے۔ مثال کے طور پر، طالب علم ایک آن لائن پلیٹ فارم پر گنیز بک کی تلاش کر کے اپنی پیش کش کے لیے معلومات حاصل کر سکتا ہے۔ اس کے علاوہ، ڈیجیٹل ٹولز کے ذ"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 283,
+          "speedup": 0.6928,
+          "acceptance_rate": 0.3498,
+          "exact_greedy_match": true,
+          "text": "اسکول کی پڑھائی کے لیے انٹرنیٹ کا استعمال بہت اہم ہے۔ اس کے فائدے میں آن لائن کتابیں، ویڈیو کلاسز اور تحقیقی معلومات دستیاب ہونا شامل ہے۔ مثال کے طور پر، طالب علم ایک آن لائن پلیٹ فارم پر گنیز بک کی تلاش کر کے اپنی پیش کش کے لیے معلومات حاصل کر سکتا ہے۔ اس کے علاوہ، ڈیجیٹل ٹولز کے ذ"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 283,
+          "speedup": 0.6142,
+          "acceptance_rate": 0.2939,
+          "exact_greedy_match": true,
+          "text": "اسکول کی پڑھائی کے لیے انٹرنیٹ کا استعمال بہت اہم ہے۔ اس کے فائدے میں آن لائن کتابیں، ویڈیو کلاسز اور تحقیقی معلومات دستیاب ہونا شامل ہے۔ مثال کے طور پر، طالب علم ایک آن لائن پلیٹ فارم پر گنیز بک کی تلاش کر کے اپنی پیش کش کے لیے معلومات حاصل کر سکتا ہے۔ اس کے علاوہ، ڈیجیٹل ٹولز کے ذ"
+        }
+      }
+    },
+    {
+      "pair_id": "p05_water",
+      "category": "environment",
+      "language": "en",
+      "prompt": "Why is clean drinking water becoming scarce in many cities, and what everyday steps can families take to save water?",
+      "prompt_tokens": 63,
+      "baseline_tokens": 172,
+      "baseline_chars": 976,
+      "baseline_text": "Clean drinking water is becoming scarce in many cities due to a combination of factors, including population growth, climate change, pollution, and mismanagement of water resources. As more people live in urban areas, the demand for water increases, while droughts and changing weather patterns reduce water availability. Contamination from industrial waste, agriculture, and improper disposal of chemicals also reduces the quality of available water.\n\nFamilies can take several everyday steps to save water. Fixing leaks promptly, using water-efficient appliances, and taking shorter showers can significantly reduce usage. Collecting rainwater for gardening and turning off the tap while brushing teeth or washing hands are also effective. Additionally, using a broom instead of a hose to clean driveways and choosing drought-resistant plants for landscaping can help conserve water. Small changes in daily habits can make a big difference in preserving this vital resource.",
+      "speculative": {
+        "k1": {
+          "tokens": 149,
+          "chars": 864,
+          "speedup": 0.9294,
+          "acceptance_rate": 0.6863,
+          "exact_greedy_match": false,
+          "text": "Clean drinking water is becoming scarce in many cities due to a combination of factors, including population growth, climate change, pollution, and mismanagement of water resources. As more people live in urban areas, the demand for water increases, while droughts and changing weather patterns reduce water availability. Contamination from industrial waste and agricultural runoff also makes existing water sources unsafe to drink without treatment.\n\nFamilies can help conserve water by taking simple everyday steps. Fixing leaks promptly, using water-efficient appliances, and taking shorter showers can significantly reduce usage. Collecting rainwater for gardening and turning off the tap while brushing teeth or washing hands are also effective. Encouraging water conservation at home not only helps preserve this vital resource but also lowers utility bills."
+        },
+        "k2": {
+          "tokens": 171,
+          "chars": 972,
+          "speedup": 0.8903,
+          "acceptance_rate": 0.5714,
+          "exact_greedy_match": false,
+          "text": "Clean drinking water is becoming scarce in many cities due to a combination of factors, including population growth, climate change, pollution, and mismanagement of water resources. As more people live in urban areas, the demand for water increases, while droughts and changing weather patterns reduce water availability. Contamination from industrial waste, agriculture, and improper disposal of chemicals also reduces the quality of available water.\n\nFamilies can take several everyday steps to save water. Fixing leaks promptly, using water-efficient appliances, and taking shorter showers can significantly reduce usage. Collecting rainwater for gardening and turning off the tap while brushing teeth or washing hands are also effective. Additionally, using a broom instead of a hose to clean driveways and choosing drought-resistant plants for landscaping can help conserve water. Small, consistent actions can make a big difference in preserving this vital resource."
+        },
+        "k3": {
+          "tokens": 171,
+          "chars": 972,
+          "speedup": 0.8357,
+          "acceptance_rate": 0.5098,
+          "exact_greedy_match": false,
+          "text": "Clean drinking water is becoming scarce in many cities due to a combination of factors, including population growth, climate change, pollution, and mismanagement of water resources. As more people live in urban areas, the demand for water increases, while droughts and changing weather patterns reduce water availability. Contamination from industrial waste, agriculture, and improper disposal of chemicals also reduces the quality of available water.\n\nFamilies can take several everyday steps to save water. Fixing leaks promptly, using water-efficient appliances, and taking shorter showers can significantly reduce usage. Collecting rainwater for gardening and turning off the tap while brushing teeth or washing hands are also effective. Additionally, using a broom instead of a hose to clean driveways and choosing drought-resistant plants for landscaping can help conserve water. Small, consistent actions can make a big difference in preserving this vital resource."
+        },
+        "k4": {
+          "tokens": 171,
+          "chars": 972,
+          "speedup": 0.7076,
+          "acceptance_rate": 0.3955,
+          "exact_greedy_match": false,
+          "text": "Clean drinking water is becoming scarce in many cities due to a combination of factors, including population growth, climate change, pollution, and mismanagement of water resources. As more people live in urban areas, the demand for water increases, while droughts and changing weather patterns reduce water availability. Contamination from industrial waste, agriculture, and improper disposal of chemicals also reduces the quality of available water.\n\nFamilies can take several everyday steps to save water. Fixing leaks promptly, using water-efficient appliances, and taking shorter showers can significantly reduce usage. Collecting rainwater for gardening and turning off the tap while brushing teeth or washing hands are also effective. Additionally, using a broom instead of a hose to clean driveways and choosing drought-resistant plants for landscaping can help conserve water. Small, consistent actions can make a big difference in preserving this vital resource."
+        }
+      }
+    },
+    {
+      "pair_id": "p05_water",
+      "category": "environment",
+      "language": "ur",
+      "prompt": "بہت سے شہروں میں صاف پینے کا پانی کیوں کم ہوتا جا رہا ہے، اور گھرانے پانی بچانے کے لیے روزمرہ کون سے قدم اٹھا سکتے ہیں؟",
+      "prompt_tokens": 159,
+      "baseline_tokens": 180,
+      "baseline_chars": 265,
+      "baseline_text": "بہت سے شہروں میں صاف پینے کا پانی کم ہوتا جا رہا ہے کیونکہ پانی کی مانگ بہت زیادہ ہو گئی ہے، جبکہ ذرائع کم ہیں۔ صنعتی اور کشاکش کی تیزی سے بڑھتی ہوئی ضرورت، پانی کے ذخائر کی تباہی، اور پانی کے ذرائع کی غلط استعمال کی وجہ سے یہ مسئلہ بڑھ رہا ہے۔\n\nگھرانے پانی بچانے ک",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 262,
+          "speedup": 0.927,
+          "acceptance_rate": 0.6071,
+          "exact_greedy_match": false,
+          "text": "بہت سے شہروں میں صاف پینے کا پانی کم ہوتا جا رہا ہے کیونکہ پانی کی مانگ بہت زیادہ ہو گئی ہے، جبکہ ذرائع کم ہیں۔ صنعتی اور کشاکش کی تیزی سے بڑھتی ہوئی ضرورت، پانی کے ذخائر کی تباہی، اور غلط استعمال کی وجہ سے پانی کی کمی ہوتی جا رہی ہے۔\n\nگھرانے پانی بچانے کے لیے ر"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 265,
+          "speedup": 0.8658,
+          "acceptance_rate": 0.5227,
+          "exact_greedy_match": true,
+          "text": "بہت سے شہروں میں صاف پینے کا پانی کم ہوتا جا رہا ہے کیونکہ پانی کی مانگ بہت زیادہ ہو گئی ہے، جبکہ ذرائع کم ہیں۔ صنعتی اور کشاکش کی تیزی سے بڑھتی ہوئی ضرورت، پانی کے ذخائر کی تباہی، اور پانی کے ذرائع کی غلط استعمال کی وجہ سے یہ مسئلہ بڑھ رہا ہے۔\n\nگھرانے پانی بچانے ک"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 265,
+          "speedup": 0.755,
+          "acceptance_rate": 0.4167,
+          "exact_greedy_match": true,
+          "text": "بہت سے شہروں میں صاف پینے کا پانی کم ہوتا جا رہا ہے کیونکہ پانی کی مانگ بہت زیادہ ہو گئی ہے، جبکہ ذرائع کم ہیں۔ صنعتی اور کشاکش کی تیزی سے بڑھتی ہوئی ضرورت، پانی کے ذخائر کی تباہی، اور پانی کے ذرائع کی غلط استعمال کی وجہ سے یہ مسئلہ بڑھ رہا ہے۔\n\nگھرانے پانی بچانے ک"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 265,
+          "speedup": 0.7174,
+          "acceptance_rate": 0.3901,
+          "exact_greedy_match": true,
+          "text": "بہت سے شہروں میں صاف پینے کا پانی کم ہوتا جا رہا ہے کیونکہ پانی کی مانگ بہت زیادہ ہو گئی ہے، جبکہ ذرائع کم ہیں۔ صنعتی اور کشاکش کی تیزی سے بڑھتی ہوئی ضرورت، پانی کے ذخائر کی تباہی، اور پانی کے ذرائع کی غلط استعمال کی وجہ سے یہ مسئلہ بڑھ رہا ہے۔\n\nگھرانے پانی بچانے ک"
+        }
+      }
+    },
+    {
+      "pair_id": "p06_time_mgmt",
+      "category": "education",
+      "language": "en",
+      "prompt": "Give practical advice to a college student who struggles to balance classes, homework, and a part-time job.",
+      "prompt_tokens": 62,
+      "baseline_tokens": 176,
+      "baseline_chars": 884,
+      "baseline_text": "Balancing classes, homework, and a part-time job can be tough, but with some planning, it's manageable. Start by creating a weekly schedule that blocks out time for classes, work, and study. Use a planner or digital calendar to keep track of deadlines and shifts. Prioritize tasks based on importance and deadlines, and try to tackle the hardest work when you're most alert, like early mornings or late nights. Don't forget to include time for rest and self-care—burnout can hurt your performance in all areas.\n\nAlso, communicate with your employer and professors about your schedule. Let them know you're juggling responsibilities so they can offer flexibility if needed. Break larger tasks into smaller steps to avoid feeling overwhelmed. Finally, be kind to yourself—balance isn't about perfection, it's about making consistent progress. Small, consistent efforts add up over time.",
+      "speculative": {
+        "k1": {
+          "tokens": 176,
+          "chars": 884,
+          "speedup": 0.881,
+          "acceptance_rate": 0.5526,
+          "exact_greedy_match": true,
+          "text": "Balancing classes, homework, and a part-time job can be tough, but with some planning, it's manageable. Start by creating a weekly schedule that blocks out time for classes, work, and study. Use a planner or digital calendar to keep track of deadlines and shifts. Prioritize tasks based on importance and deadlines, and try to tackle the hardest work when you're most alert, like early mornings or late nights. Don't forget to include time for rest and self-care—burnout can hurt your performance in all areas.\n\nAlso, communicate with your employer and professors about your schedule. Let them know you're juggling responsibilities so they can offer flexibility if needed. Break larger tasks into smaller steps to avoid feeling overwhelmed. Finally, be kind to yourself—balance isn't about perfection, it's about making consistent progress. Small, consistent efforts add up over time."
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 903,
+          "speedup": 0.8492,
+          "acceptance_rate": 0.4944,
+          "exact_greedy_match": false,
+          "text": "Balancing classes, homework, and a part-time job can be tough, but with some planning, it's manageable. Start by creating a weekly schedule that blocks out time for classes, work, and study. Use a planner or digital calendar to keep track of deadlines and shifts. Prioritize tasks based on importance and deadlines, and try to tackle the hardest work when you're most alert, like early mornings or late nights. Don't forget to include time for rest and self-care—burnout can hurt your performance in all areas.\n\nAlso, communicate with your employer and professors about your schedule. Let them know you're juggling responsibilities so they can offer flexibility if needed. Break larger tasks into smaller steps to avoid feeling overwhelmed. Finally, don't hesitate to ask for help if you're struggling—whether it's from friends, family, or campus resources. Staying organized and proactive will help you"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 907,
+          "speedup": 0.743,
+          "acceptance_rate": 0.3636,
+          "exact_greedy_match": false,
+          "text": "Balancing classes, homework, and a part-time job can be tough, but with some smart planning, it's manageable. Start by creating a weekly schedule that blocks out time for classes, work, and study. Use a planner or digital calendar to keep track of deadlines and shifts. Prioritize tasks based on importance and deadlines, and try to tackle the hardest work when you're most alert, like early mornings or late nights. Don't forget to include time for rest and self-care—burnout can hurt your performance in all areas.\n\nAlso, communicate with your employer and professors about your schedule. Let them know you're juggling responsibilities so they can offer flexibility if needed. Break larger tasks into smaller steps to avoid feeling overwhelmed. Finally, don't hesitate to ask for help when you need it—whether from friends, family, or campus resources. Staying organized and proactive will help you manage"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 907,
+          "speedup": 0.6666,
+          "acceptance_rate": 0.3141,
+          "exact_greedy_match": false,
+          "text": "Balancing classes, homework, and a part-time job can be tough, but with some smart planning, it's manageable. Start by creating a weekly schedule that blocks out time for classes, work, and study. Use a planner or digital calendar to keep track of deadlines and shifts. Prioritize tasks based on importance and deadlines, and try to tackle the hardest work when you're most alert, like early mornings or late nights. Don't forget to include time for rest and self-care—burnout can hurt your performance in all areas.\n\nAlso, communicate with your employer and professors about your schedule. Let them know you're juggling responsibilities so they can offer flexibility if needed. Break larger tasks into smaller steps to avoid feeling overwhelmed. Finally, don't hesitate to ask for help when you need it—whether from friends, family, or campus resources. Staying organized and proactive will help you manage"
+        }
+      }
+    },
+    {
+      "pair_id": "p06_time_mgmt",
+      "category": "education",
+      "language": "ur",
+      "prompt": "ایک کالج کے طالب علم کو عملی مشورے دیں جسے کلاسوں، ہوم ورک اور پارٹ ٹائم نوکری میں توازن رکھنے میں مشکل پیش آتی ہے۔",
+      "prompt_tokens": 151,
+      "baseline_tokens": 180,
+      "baseline_chars": 266,
+      "baseline_text": "کلاسوں، ہوم ورک اور پارٹ ٹائم نوکری کے درمیان توازن رکھنا مشکل ہوسکتا ہے، لیکن اس کو کچھ اہم قدموں سے آسان بنایا جاسکتا ہے۔ پہلے آپ کے وقت کا اہمیت کے مطابق تقسیم کریں، اور ہر دن کے کام کا ایک ٹائم ٹیبل بنائیں۔ ہوم ورک کو ایک خاص وقت میں کریں اور اسے چھوڑ کر نوکری ک",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 272,
+          "speedup": 0.9378,
+          "acceptance_rate": 0.6455,
+          "exact_greedy_match": false,
+          "text": "کلاسوں، ہوم ورک اور پارٹ ٹائم نوکری کے درمیان توازن رکھنا مشکل ہوسکتا ہے، لیکن اس کو کچھ اہم قدموں سے آسان بنایا جاسکتا ہے۔ پہلے آپ کے وقت کا اہمیت کے مطابق تقسیم کریں، اور ہر دن کے کام کا ایک ٹائم ٹیبل بنائیں۔ ہوم ورک کو ایک خاص وقت میں کریں اور اس کے لیے محفوظ جگہ بنائی"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 267,
+          "speedup": 0.8327,
+          "acceptance_rate": 0.4945,
+          "exact_greedy_match": false,
+          "text": "کلاسوں، ہوم ورک اور پارٹ ٹائم نوکری کے درمیان توازن رکھنا مشکل ہوسکتا ہے، لیکن اس کو کچھ اہم قدموں سے آسان بنایا جاسکتا ہے۔ پہلے آپ کے وقت کا اہمیت کے مطابق تقسیم کریں، اور ہر دن کے کام کا ایک ٹائم ٹیبل بنائیں۔ ہوم ورک کو ایک خاص وقت میں کریں اور اسے چھوڑ کر نہیں جائ"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 267,
+          "speedup": 0.7605,
+          "acceptance_rate": 0.4244,
+          "exact_greedy_match": false,
+          "text": "کلاسوں، ہوم ورک اور پارٹ ٹائم نوکری کے درمیان توازن رکھنا مشکل ہوسکتا ہے، لیکن اس کو کچھ اہم قدموں سے آسان بنایا جاسکتا ہے۔ پہلے آپ کے وقت کا اہمیت کے مطابق تقسیم کریں، اور ہر دن کے کام کا ایک ٹائم ٹیبل بنائیں۔ ہوم ورک کو ایک خاص وقت میں کریں اور اسے چھوڑ کر نہیں جائ"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 267,
+          "speedup": 0.6585,
+          "acceptance_rate": 0.3581,
+          "exact_greedy_match": false,
+          "text": "کلاسوں، ہوم ورک اور پارٹ ٹائم نوکری کے درمیان توازن رکھنا مشکل ہوسکتا ہے، لیکن اس کو کچھ اہم قدموں سے آسان بنایا جاسکتا ہے۔ پہلے آپ کے وقت کا اہمیت کے مطابق تقسیم کریں، اور ہر دن کے کام کا ایک ٹائم ٹیبل بنائیں۔ ہوم ورک کو ایک خاص وقت میں کریں اور اسے چھوڑ کر نہیں جائ"
+        }
+      }
+    },
+    {
+      "pair_id": "p07_books_vs_screens",
+      "category": "education",
+      "language": "en",
+      "prompt": "Compare reading printed books with reading on a phone or tablet. What are the advantages and disadvantages of each?",
+      "prompt_tokens": 62,
+      "baseline_tokens": 176,
+      "baseline_chars": 984,
+      "baseline_text": "Reading printed books and reading on a phone or tablet each have their own advantages and disadvantages.\n\nPrinted books offer a tactile experience, with a physical presence that many readers find satisfying. They don’t require electricity or a Wi-Fi connection, making them accessible anywhere. The text is fixed, which can reduce eye strain and distractions. However, printed books are less convenient for carrying multiple titles, and they can be less environmentally friendly due to paper use and production.\n\nOn the other hand, reading on a phone or tablet offers convenience and portability, allowing access to a vast library of books in one place. Digital formats often include features like adjustable text size, night mode, and search functions. However, screen time can cause eye strain, and the constant availability of notifications and apps may lead to distractions. Additionally, digital reading requires a reliable power source and internet connection for some features.",
+      "speculative": {
+        "k1": {
+          "tokens": 154,
+          "chars": 856,
+          "speedup": 0.9022,
+          "acceptance_rate": 0.6,
+          "exact_greedy_match": false,
+          "text": "Reading printed books and reading on a phone or tablet each have their own advantages and disadvantages. Printed books offer a tactile experience, with a physical presence that many readers find satisfying. They don’t require electricity or a Wi-Fi connection, making them accessible in any setting. Additionally, some people find that reading from paper helps them focus better and retain information more effectively.\n\nOn the other hand, reading on a phone or tablet offers convenience and flexibility. E-books can be accessed anywhere, and many devices allow for adjustable text size, night mode, and built-in dictionaries. However, the glow from screens can cause eye strain, and constant notifications may distract from reading. Also, digital reading can sometimes lead to shorter attention spans due to the ease of switching between apps or websites."
+        },
+        "k2": {
+          "tokens": 161,
+          "chars": 917,
+          "speedup": 0.806,
+          "acceptance_rate": 0.5057,
+          "exact_greedy_match": false,
+          "text": "Reading printed books and reading on a phone or tablet each have their own advantages and disadvantages. Printed books offer a tactile experience, with a physical presence that many readers find satisfying. They don’t require electricity or a Wi-Fi connection, making them accessible in any setting. Additionally, some people find that reading from paper helps them focus better and retain information more effectively.\n\nOn the other hand, reading on a phone or tablet offers convenience and flexibility. E-books can be accessed anywhere, and many devices allow for adjustable text size, night mode, and built-in dictionaries. However, the glow from screens can cause eye strain, and constant notifications may distract readers. Also, digital formats can sometimes have formatting issues or require an internet connection for certain features. Ultimately, the choice depends on personal preference and reading habits."
+        },
+        "k3": {
+          "tokens": 150,
+          "chars": 848,
+          "speedup": 0.7073,
+          "acceptance_rate": 0.4153,
+          "exact_greedy_match": false,
+          "text": "Reading printed books and reading on a phone or tablet each have their own advantages and disadvantages. Printed books offer a tactile experience, with a physical presence that many readers find satisfying. They don’t require electricity or a Wi-Fi connection, making them accessible in any setting. Additionally, some people find that reading from paper helps them focus better and retain information more effectively.\n\nOn the other hand, reading on a phone or tablet offers convenience and flexibility. E-books can be accessed anywhere, and many devices allow for adjustable text size, night mode, and built-in dictionaries. However, the glow from screens can cause eye strain, and constant notifications may distract from reading. Also, digital formats can sometimes have formatting issues or require an internet connection for certain features."
+        },
+        "k4": {
+          "tokens": 150,
+          "chars": 848,
+          "speedup": 0.5974,
+          "acceptance_rate": 0.3355,
+          "exact_greedy_match": false,
+          "text": "Reading printed books and reading on a phone or tablet each have their own advantages and disadvantages. Printed books offer a tactile experience, with a physical presence that many readers find satisfying. They don’t require electricity or a Wi-Fi connection, making them accessible in any setting. Additionally, some people find that reading from paper helps them focus better and retain information more effectively.\n\nOn the other hand, reading on a phone or tablet offers convenience and flexibility. E-books can be accessed anywhere, and many devices allow for adjustable text size, night mode, and built-in dictionaries. However, the glow from screens can cause eye strain, and constant notifications may distract from reading. Also, digital formats can sometimes have formatting issues or require an internet connection for certain features."
+        }
+      }
+    },
+    {
+      "pair_id": "p07_books_vs_screens",
+      "category": "education",
+      "language": "ur",
+      "prompt": "چھپی ہوئی کتابیں پڑھنے اور فون یا ٹیبلیٹ پر پڑھنے کا موازنہ کریں۔ دونوں کے کیا فائدے اور نقصانات ہیں؟",
+      "prompt_tokens": 146,
+      "baseline_tokens": 180,
+      "baseline_chars": 236,
+      "baseline_text": "چھپی ہوئی کتابیں پڑھنا آنکھوں کے لیے موزوں ہوتی ہیں کیونکہ چھاپے ہوئے حروف اور سطح کم ہوتی ہے، جو آنکھوں کو کم تھکا دیتی ہیں۔ اس کے علاوہ، چھپی ہوئی کتابیں ایک جذباتی اور فکری تجربہ پیش کرتی ہیں۔ لیکن یہ ہمیشہ سے دستیاب نہیں ہوتیں اور ا",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 243,
+          "speedup": 0.9037,
+          "acceptance_rate": 0.5517,
+          "exact_greedy_match": false,
+          "text": "چھپی ہوئی کتابیں پڑھنا آنکھوں کے لیے آرام دہ ہوتی ہیں کیونکہ چھاپے ہوئے حروف اور سطح ہاتھ سے پڑھنے کی تکلیف کم ہوتی ہے۔ اس کے علاوہ، چھپی ہوئی کتابیں ایک جسمانی تجربہ بھی پیش کرتی ہیں جو ذہنی تیزی اور توجہ کو بہتر بناتی ہے۔ لیکن یہ کتابیں سٹور"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 244,
+          "speedup": 0.7935,
+          "acceptance_rate": 0.4731,
+          "exact_greedy_match": false,
+          "text": "چھپی ہوئی کتابیں پڑھنا آنکھوں کے لیے موزوں ہوتی ہیں کیونکہ چھاپے ہوئے اعداد و شمار آنکھ کے لیے آسان ہوتے ہیں۔ یہ بھی ایک اچھی طریقہ ہے تاکہ آپ کی توجہ مکمل طور پر کتاب پر رکھی جا سکے۔ لیکن چھپی ہوئی کتابیں پڑھنا ایک جگہ پر رہنا پڑتا ہے جو کچھ ہ"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 244,
+          "speedup": 0.7097,
+          "acceptance_rate": 0.4041,
+          "exact_greedy_match": false,
+          "text": "چھپی ہوئی کتابیں پڑھنا آنکھوں کے لیے موزوں ہوتی ہیں کیونکہ چھاپے ہوئے اعداد و شمار آنکھ کے لیے آسان ہوتے ہیں۔ یہ بھی ایک اچھی طریقہ ہے تاکہ آپ کی توجہ مکمل طور پر کتاب پر رکھی جا سکے۔ لیکن چھپی ہوئی کتابیں پڑھنا ایک جگہ پر رہنا پڑتا ہے جو کچھ ہ"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 244,
+          "speedup": 0.6145,
+          "acceptance_rate": 0.3186,
+          "exact_greedy_match": false,
+          "text": "چھپی ہوئی کتابیں پڑھنا آنکھوں کے لیے موزوں ہوتی ہیں کیونکہ چھاپے ہوئے اعداد و شمار آنکھ کے لیے آسان ہوتے ہیں۔ یہ بھی ایک اچھی طریقہ ہے تاکہ آپ کی توجہ مکمل طور پر کتاب پر رکھی جا سکے۔ لیکن چھپی ہوئی کتابیں پڑھنا ایک جگہ پر رہنا پڑتا ہے جو کچھ ہ"
+        }
+      }
+    },
+    {
+      "pair_id": "p08_exercise",
+      "category": "health",
+      "language": "en",
+      "prompt": "How does walking for thirty minutes every day help both physical health and mental mood?",
+      "prompt_tokens": 57,
+      "baseline_tokens": 126,
+      "baseline_chars": 683,
+      "baseline_text": "Walking for thirty minutes every day offers many benefits for both physical health and mental well-being. Physically, it helps improve cardiovascular health, strengthens muscles, and can aid in weight management. It also promotes better circulation and can lower the risk of chronic diseases like diabetes and heart disease.\n\nMentally, walking can reduce stress, improve mood, and enhance cognitive function. It increases blood flow to the brain, which can boost memory and concentration. The rhythmic nature of walking also has a calming effect, helping to reduce anxiety and depression symptoms. Overall, regular walking is a simple and effective way to support both body and mind.",
+      "speculative": {
+        "k1": {
+          "tokens": 115,
+          "chars": 642,
+          "speedup": 0.982,
+          "acceptance_rate": 0.75,
+          "exact_greedy_match": false,
+          "text": "Walking for thirty minutes every day offers many benefits for both physical health and mental well-being. Physically, it helps improve cardiovascular health, strengthens muscles, and can aid in weight management. It also promotes better circulation and can lower the risk of chronic diseases like diabetes and heart disease.\n\nMentally, walking can reduce stress, improve mood, and enhance cognitive function. It increases blood flow to the brain, which can boost focus and creativity. Additionally, being outdoors and engaging in light exercise can help alleviate symptoms of anxiety and depression, promoting a more positive outlook on life."
+        },
+        "k2": {
+          "tokens": 115,
+          "chars": 646,
+          "speedup": 0.9573,
+          "acceptance_rate": 0.6195,
+          "exact_greedy_match": false,
+          "text": "Walking for thirty minutes every day offers many benefits for both physical health and mental well-being. Physically, it helps improve cardiovascular health, strengthens muscles, and can aid in weight management. It also promotes better circulation and can lower the risk of chronic diseases like diabetes and heart disease.\n\nMentally, walking can reduce stress, improve mood, and enhance cognitive function. It increases blood flow to the brain, which can boost memory and concentration. Additionally, being outdoors and engaging in light exercise can help alleviate symptoms of anxiety and depression, promoting a more positive outlook on life."
+        },
+        "k3": {
+          "tokens": 126,
+          "chars": 683,
+          "speedup": 0.9009,
+          "acceptance_rate": 0.5417,
+          "exact_greedy_match": true,
+          "text": "Walking for thirty minutes every day offers many benefits for both physical health and mental well-being. Physically, it helps improve cardiovascular health, strengthens muscles, and can aid in weight management. It also promotes better circulation and can lower the risk of chronic diseases like diabetes and heart disease.\n\nMentally, walking can reduce stress, improve mood, and enhance cognitive function. It increases blood flow to the brain, which can boost memory and concentration. The rhythmic nature of walking also has a calming effect, helping to reduce anxiety and depression symptoms. Overall, regular walking is a simple and effective way to support both body and mind."
+        },
+        "k4": {
+          "tokens": 131,
+          "chars": 728,
+          "speedup": 0.8146,
+          "acceptance_rate": 0.4884,
+          "exact_greedy_match": false,
+          "text": "Walking for thirty minutes every day offers many benefits for both physical health and mental well-being. Physically, it helps improve cardiovascular health, strengthens muscles, and can aid in weight management. It also promotes better circulation and can lower the risk of chronic diseases like diabetes and heart disease.\n\nMentally, walking can reduce stress, improve mood, and enhance cognitive function. It increases blood flow to the brain, which can boost memory and concentration. Additionally, being outdoors and engaging in light exercise can elevate mood by releasing endorphins, helping to combat feelings of anxiety or depression. Regular walking is a simple, accessible way to support overall health and happiness."
+        }
+      }
+    },
+    {
+      "pair_id": "p08_exercise",
+      "category": "health",
+      "language": "ur",
+      "prompt": "روزانہ تیس منٹ پیدل چلنا جسمانی صحت اور ذہنی سکون دونوں کے لیے کس طرح فائدہ مند ہے؟",
+      "prompt_tokens": 127,
+      "baseline_tokens": 180,
+      "baseline_chars": 264,
+      "baseline_text": "روزانہ تیس منٹ پیدل چلنا جسمانی صحت کے لیے بہت فائدہ مند ہے۔ یہ قلب کی دھڑکن کو تیز کرتا ہے، خون کی پھیلاؤ کو بہتر کرتا ہے اور وزن کے کنٹرول میں مدد کرتا ہے۔ اس کے علاوہ، پیدل چلنا ذہنی سکون اور تھکاوٹ کم کرنے میں بھی مدد کرتا ہے۔ یہ ذہن کو تازہ کرتا ہے، اضطراب کم",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 276,
+          "speedup": 0.9244,
+          "acceptance_rate": 0.5789,
+          "exact_greedy_match": false,
+          "text": "روزانہ تیس منٹ پیدل چلنا جسمانی صحت کے لیے بہت فائدہ مند ہے۔ یہ قلب اور خون کے نظام کو مضبوط کرتا ہے، وزن کنٹرول کرنے میں مدد کرتا ہے اور مختلف عضلات کو تقویت دیتا ہے۔ ذہنی سکون کے لیے پیدل چلنے سے تھکاوٹ کم ہوتی ہے، تشویش اور اضطراب کم ہوتا ہے اور ذہنی توازن بہتر ہوتا ہے۔ یہ"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 264,
+          "speedup": 0.8756,
+          "acceptance_rate": 0.5141,
+          "exact_greedy_match": true,
+          "text": "روزانہ تیس منٹ پیدل چلنا جسمانی صحت کے لیے بہت فائدہ مند ہے۔ یہ قلب کی دھڑکن کو تیز کرتا ہے، خون کی پھیلاؤ کو بہتر کرتا ہے اور وزن کے کنٹرول میں مدد کرتا ہے۔ اس کے علاوہ، پیدل چلنا ذہنی سکون اور تھکاوٹ کم کرنے میں بھی مدد کرتا ہے۔ یہ ذہن کو تازہ کرتا ہے، اضطراب کم"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 264,
+          "speedup": 0.7308,
+          "acceptance_rate": 0.3984,
+          "exact_greedy_match": false,
+          "text": "روزانہ تیس منٹ پیدل چلنا جسمانی صحت کے لیے بہت فائدہ مند ہے۔ یہ قلب کی دھڑکن کو تیز کرتا ہے، خون کی پھیلاؤ کو بہتر کرتا ہے اور وزن کے کنٹرول میں مدد کرتا ہے۔ اس کے علاوہ، پیدل چلنا ذہنی سکون اور تھکاوٹ کم کرنے میں بھی مددگار ہے۔ یہ ذہن کو تازہ کرتا ہے، اضطراب کم ک"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 264,
+          "speedup": 0.6581,
+          "acceptance_rate": 0.35,
+          "exact_greedy_match": true,
+          "text": "روزانہ تیس منٹ پیدل چلنا جسمانی صحت کے لیے بہت فائدہ مند ہے۔ یہ قلب کی دھڑکن کو تیز کرتا ہے، خون کی پھیلاؤ کو بہتر کرتا ہے اور وزن کے کنٹرول میں مدد کرتا ہے۔ اس کے علاوہ، پیدل چلنا ذہنی سکون اور تھکاوٹ کم کرنے میں بھی مدد کرتا ہے۔ یہ ذہن کو تازہ کرتا ہے، اضطراب کم"
+        }
+      }
+    },
+    {
+      "pair_id": "p09_public_transport",
+      "category": "cities",
+      "language": "en",
+      "prompt": "Explain how reliable buses and trains improve daily life in a crowded city for workers and students.",
+      "prompt_tokens": 60,
+      "baseline_tokens": 141,
+      "baseline_chars": 897,
+      "baseline_text": "Reliable buses and trains significantly improve daily life in crowded cities by making commuting more efficient and less stressful. When public transportation runs on time and operates smoothly, workers and students can rely on consistent schedules, reducing the frustration of delays and missed connections. This reliability helps people arrive at their destinations on time, allowing them to start their day without unnecessary stress.\n\nAdditionally, dependable transit systems encourage more people to use public transport instead of private vehicles, which helps reduce traffic congestion and air pollution. For students, reliable buses and trains mean they can attend classes regularly and participate in school activities without the worry of transportation issues. Overall, reliable public transportation enhances productivity, accessibility, and quality of life in busy urban environments.",
+      "speculative": {
+        "k1": {
+          "tokens": 144,
+          "chars": 907,
+          "speedup": 0.8744,
+          "acceptance_rate": 0.5161,
+          "exact_greedy_match": false,
+          "text": "Reliable buses and trains significantly improve daily life in crowded cities by making commuting more efficient and less stressful. When public transportation runs on time and operates smoothly, workers and students can rely on consistent schedules, reducing the frustration of delays and missed connections. This reliability helps people arrive at their destinations on time, allowing them to start their day without unnecessary stress.\n\nAdditionally, dependable transit systems encourage more people to use public transport instead of private vehicles, which helps reduce traffic congestion and air pollution. For students, reliable transportation means they can attend school regularly and participate in extracurricular activities without missing out due to transportation issues. Overall, consistent and efficient public transit enhances productivity, accessibility, and quality of life in urban areas."
+        },
+        "k2": {
+          "tokens": 141,
+          "chars": 897,
+          "speedup": 0.8442,
+          "acceptance_rate": 0.5035,
+          "exact_greedy_match": true,
+          "text": "Reliable buses and trains significantly improve daily life in crowded cities by making commuting more efficient and less stressful. When public transportation runs on time and operates smoothly, workers and students can rely on consistent schedules, reducing the frustration of delays and missed connections. This reliability helps people arrive at their destinations on time, allowing them to start their day without unnecessary stress.\n\nAdditionally, dependable transit systems encourage more people to use public transport instead of private vehicles, which helps reduce traffic congestion and air pollution. For students, reliable buses and trains mean they can attend classes regularly and participate in school activities without the worry of transportation issues. Overall, reliable public transportation enhances productivity, accessibility, and quality of life in busy urban environments."
+        },
+        "k3": {
+          "tokens": 153,
+          "chars": 945,
+          "speedup": 0.7163,
+          "acceptance_rate": 0.401,
+          "exact_greedy_match": false,
+          "text": "Reliable buses and trains significantly improve daily life in crowded cities by making commuting more efficient and less stressful. When public transportation runs on time and operates smoothly, workers and students can rely on consistent schedules, reducing the frustration of delays and missed connections. This reliability helps people arrive at their destinations on time, allowing them to start their day without unnecessary stress.\n\nAdditionally, dependable public transit encourages more people to use it instead of private vehicles, which helps reduce traffic congestion and air pollution. This makes cities more livable and accessible for everyone. For students, reliable transportation means they can attend school regularly and participate in extracurricular activities without missing out due to transportation issues. Overall, dependable buses and trains contribute to a more connected, efficient, and sustainable urban environment."
+        },
+        "k4": {
+          "tokens": 141,
+          "chars": 897,
+          "speedup": 0.6581,
+          "acceptance_rate": 0.3417,
+          "exact_greedy_match": true,
+          "text": "Reliable buses and trains significantly improve daily life in crowded cities by making commuting more efficient and less stressful. When public transportation runs on time and operates smoothly, workers and students can rely on consistent schedules, reducing the frustration of delays and missed connections. This reliability helps people arrive at their destinations on time, allowing them to start their day without unnecessary stress.\n\nAdditionally, dependable transit systems encourage more people to use public transport instead of private vehicles, which helps reduce traffic congestion and air pollution. For students, reliable buses and trains mean they can attend classes regularly and participate in school activities without the worry of transportation issues. Overall, reliable public transportation enhances productivity, accessibility, and quality of life in busy urban environments."
+        }
+      }
+    },
+    {
+      "pair_id": "p09_public_transport",
+      "category": "cities",
+      "language": "ur",
+      "prompt": "وضاحت کریں کہ ایک مصروف شہر میں قابلِ اعتماد بسیں اور ٹرینیں ملازمت پیشہ افراد اور طلبہ کی روزمرہ زندگی کو کیسے بہتر بناتی ہیں۔",
+      "prompt_tokens": 156,
+      "baseline_tokens": 180,
+      "baseline_chars": 264,
+      "baseline_text": "موجودہ شہروں میں قابلِ اعتماد بسیں اور ٹرینیں ملازمت پیشہ افراد اور طلبہ کی روزمرہ زندگی کو بہت زیادہ آسان بناتی ہیں۔ یہ سہولتیں لوگوں کو گھر سے کام یا یونیورسٹی تک پہنچنے میں مدد کرتی ہیں، جس سے وقت اور پیسہ کی بچت ہوتی ہے۔ اس کے علاوہ، یہ سیٹیں لوگوں کو ایک ساتھ",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 265,
+          "speedup": 0.9273,
+          "acceptance_rate": 0.6018,
+          "exact_greedy_match": false,
+          "text": "موجودہ شہروں میں قابلِ اعتماد بسیں اور ٹرینیں ملازمت پیشہ افراد اور طلبہ کی روزمرہ زندگی کو بہت آسان بناتی ہیں۔ یہ سہولتیں لوگوں کو گھر سے کام یا یونیورسٹی تک پہنچنے میں مدد کرتی ہیں، جس سے وقت اور پیسہ کی بچت ہوتی ہے۔ اس کے علاوہ، یہ سیٹیں لوگوں کو ایک ساتھ جانے ک"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 267,
+          "speedup": 0.8511,
+          "acceptance_rate": 0.4972,
+          "exact_greedy_match": false,
+          "text": "موجودہ شہروں میں قابلِ اعتماد بسیں اور ٹرینیں ملازمت پیشہ افراد اور طلبہ کی روزمرہ زندگی کو بہت آسان بناتی ہیں۔ یہ سہولتیں لوگوں کو گھر سے کام یا یونیورسٹی تک پہنچنے میں مدد کرتی ہیں، جس سے وقت اور پیسہ کی بچت ہوتی ہے۔ اس کے علاوہ، یہ سیٹیں ایک سے زیادہ مقامات کے درم"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 267,
+          "speedup": 0.7723,
+          "acceptance_rate": 0.4057,
+          "exact_greedy_match": false,
+          "text": "موجودہ شہروں میں قابلِ اعتماد بسیں اور ٹرینیں ملازمت پیشہ افراد اور طلبہ کی روزمرہ زندگی کو بہت آسان بناتی ہیں۔ یہ سہولتیں لوگوں کو گھر سے کام یا یونیورسٹی تک پہنچنے میں مدد کرتی ہیں، جس سے وقت اور پیسہ کی بچت ہوتی ہے۔ اس کے علاوہ، یہ سیٹیں ایک سے زیادہ مقامات کے درم"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 267,
+          "speedup": 0.6901,
+          "acceptance_rate": 0.341,
+          "exact_greedy_match": false,
+          "text": "موجودہ شہروں میں قابلِ اعتماد بسیں اور ٹرینیں ملازمت پیشہ افراد اور طلبہ کی روزمرہ زندگی کو بہت آسان بناتی ہیں۔ یہ سہولتیں لوگوں کو گھر سے کام یا یونیورسٹی تک پہنچنے میں مدد کرتی ہیں، جس سے وقت اور پیسہ کی بچت ہوتی ہے۔ اس کے علاوہ، یہ سیٹیں ایک سے زیادہ مقامات کے درم"
+        }
+      }
+    },
+    {
+      "pair_id": "p10_ai_jobs",
+      "category": "technology",
+      "language": "en",
+      "prompt": "How are modern AI tools changing office work today, and which human skills remain most valuable?",
+      "prompt_tokens": 59,
+      "baseline_tokens": 134,
+      "baseline_chars": 818,
+      "baseline_text": "Modern AI tools are transforming office work by automating repetitive tasks, improving data analysis, and streamlining communication. For example, AI-powered tools can handle email sorting, schedule meetings, and even draft reports, allowing employees to focus on more complex and creative tasks. These tools also enhance decision-making by providing insights from large datasets, making processes more efficient and accurate.\n\nDespite these advancements, certain human skills remain invaluable. Critical thinking, emotional intelligence, and creativity are essential for problem-solving, leadership, and client interactions. Additionally, adaptability and continuous learning are crucial as AI continues to evolve, ensuring that professionals can keep up with new technologies and remain competitive in the workplace.",
+      "speculative": {
+        "k1": {
+          "tokens": 133,
+          "chars": 815,
+          "speedup": 0.9422,
+          "acceptance_rate": 0.675,
+          "exact_greedy_match": false,
+          "text": "Modern AI tools are transforming office work by automating repetitive tasks, improving data analysis, and streamlining communication. For example, AI-powered tools can handle email sorting, schedule meetings, and even draft reports, allowing employees to focus on more complex and creative tasks. These tools also enhance decision-making by providing insights from large datasets, making processes more efficient and accurate.\n\nDespite these advancements, certain human skills remain invaluable. Critical thinking, emotional intelligence, and creativity are essential for problem-solving, leadership, and client interactions. Additionally, adaptability and continuous learning are crucial as AI continues to evolve, ensuring that professionals can stay relevant and effective in a rapidly changing work environment."
+        },
+        "k2": {
+          "tokens": 133,
+          "chars": 815,
+          "speedup": 0.8729,
+          "acceptance_rate": 0.5547,
+          "exact_greedy_match": false,
+          "text": "Modern AI tools are transforming office work by automating repetitive tasks, improving data analysis, and streamlining communication. For example, AI-powered tools can handle email sorting, schedule meetings, and even draft reports, allowing employees to focus on more complex and creative tasks. These tools also enhance decision-making by providing insights from large datasets, making processes more efficient and accurate.\n\nDespite these advancements, certain human skills remain invaluable. Critical thinking, emotional intelligence, and creativity are essential for problem-solving, leadership, and client interactions. Additionally, adaptability and continuous learning are crucial as AI continues to evolve, ensuring that professionals can stay relevant and effective in a rapidly changing work environment."
+        },
+        "k3": {
+          "tokens": 133,
+          "chars": 815,
+          "speedup": 0.7933,
+          "acceptance_rate": 0.4878,
+          "exact_greedy_match": false,
+          "text": "Modern AI tools are transforming office work by automating repetitive tasks, improving data analysis, and streamlining communication. For example, AI-powered tools can handle email sorting, schedule meetings, and even draft reports, allowing employees to focus on more complex and creative tasks. These tools also enhance decision-making by providing insights from large datasets, making processes more efficient and accurate.\n\nDespite these advancements, certain human skills remain invaluable. Critical thinking, emotional intelligence, and creativity are essential for problem-solving, leadership, and client interactions. Additionally, adaptability and continuous learning are crucial as AI continues to evolve, ensuring that professionals can stay relevant and effective in a rapidly changing work environment."
+        },
+        "k4": {
+          "tokens": 136,
+          "chars": 843,
+          "speedup": 0.7047,
+          "acceptance_rate": 0.3905,
+          "exact_greedy_match": false,
+          "text": "Modern AI tools are transforming office work by automating repetitive tasks, improving data analysis, and streamlining communication. For example, AI-powered tools can handle email sorting, schedule meetings, and even draft reports, allowing employees to focus on more complex and creative tasks. These tools also enhance decision-making by providing insights from large datasets, making processes more efficient and accurate.\n\nDespite these advancements, certain human skills remain invaluable. Critical thinking, emotional intelligence, and creativity are essential for solving complex problems, navigating interpersonal relationships, and innovating. Additionally, adaptability and continuous learning are crucial as AI continues to evolve, ensuring that professionals can stay relevant and effective in a rapidly changing work environment."
+        }
+      }
+    },
+    {
+      "pair_id": "p10_ai_jobs",
+      "category": "technology",
+      "language": "ur",
+      "prompt": "آج کل جدید مصنوعی ذہانت کے آلات دفتری کام کو کیسے بدل رہے ہیں، اور کون سی انسانی مہارتیں سب سے زیادہ قیمتی رہیں گی؟",
+      "prompt_tokens": 150,
+      "baseline_tokens": 180,
+      "baseline_chars": 260,
+      "baseline_text": "مصنوعی ذہانت (AI) آج کل دفتری کاموں کو بہت تیزی سے بدل رہی ہے۔ ڈیٹا کی تحلیل، ڈاکومنٹ کی تیاری، اور تھرڈ پارٹی سروسز جیسی کامیں آٹو میٹیک ہو رہے ہیں۔ یہ ہمیں زیادہ وقت اور توجہ کے لیے دفتری کاموں سے آزاد کر رہا ہے۔\n\nاسی وقت، انسانی مہارتیں جیسے کہ ایک اچھا سیک",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 263,
+          "speedup": 0.8813,
+          "acceptance_rate": 0.5339,
+          "exact_greedy_match": false,
+          "text": "مصنوعی ذہانت (AI) آج کل دفتری کاموں کو بہت تیزی سے بدل رہی ہے۔ ڈیٹا کی تحلیل، ڈاکومنٹ کی تیاری، اور تھرڈ پارٹی سروسز جیسی کامیں آٹو میٹیک ہو رہے ہیں۔ یہ ہمیں زیادہ وقت اور توجہ کے لیے دفتری کاموں سے آزاد کر رہا ہے۔\n\nاسی وقت، انسانی مہارتیں جیسے کہ ایک اچھا احساس،"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 263,
+          "speedup": 0.7519,
+          "acceptance_rate": 0.3892,
+          "exact_greedy_match": false,
+          "text": "مصنوعی ذہانت (AI) آج کل دفتری کاموں کو بہت تیزی سے بدل رہی ہے۔ ڈیٹا کی تحلیل، ڈاکومنٹ کی تیاری، اور تھرڈ پارٹی سروسز جیسی کامیں آٹو میٹیک ہو رہے ہیں۔ یہ ہمیں زیادہ وقت اور توجہ کے لیے دفتری کاموں سے آزاد کر رہا ہے۔\n\nاسی وقت، انسانی مہارتیں جیسے کہ ایک اچھا احساس،"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 260,
+          "speedup": 0.6706,
+          "acceptance_rate": 0.3188,
+          "exact_greedy_match": true,
+          "text": "مصنوعی ذہانت (AI) آج کل دفتری کاموں کو بہت تیزی سے بدل رہی ہے۔ ڈیٹا کی تحلیل، ڈاکومنٹ کی تیاری، اور تھرڈ پارٹی سروسز جیسی کامیں آٹو میٹیک ہو رہے ہیں۔ یہ ہمیں زیادہ وقت اور توجہ کے لیے دفتری کاموں سے آزاد کر رہا ہے۔\n\nاسی وقت، انسانی مہارتیں جیسے کہ ایک اچھا سیک"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 260,
+          "speedup": 0.5591,
+          "acceptance_rate": 0.2629,
+          "exact_greedy_match": true,
+          "text": "مصنوعی ذہانت (AI) آج کل دفتری کاموں کو بہت تیزی سے بدل رہی ہے۔ ڈیٹا کی تحلیل، ڈاکومنٹ کی تیاری، اور تھرڈ پارٹی سروسز جیسی کامیں آٹو میٹیک ہو رہے ہیں۔ یہ ہمیں زیادہ وقت اور توجہ کے لیے دفتری کاموں سے آزاد کر رہا ہے۔\n\nاسی وقت، انسانی مہارتیں جیسے کہ ایک اچھا سیک"
+        }
+      }
+    },
+    {
+      "pair_id": "p11_budget",
+      "category": "finance",
+      "language": "en",
+      "prompt": "Outline a simple monthly budget plan for a young person who just started their first job and wants to build savings.",
+      "prompt_tokens": 63,
+      "baseline_tokens": 128,
+      "baseline_chars": 653,
+      "baseline_text": "A simple monthly budget plan for a young person starting their first job and wanting to build savings should focus on tracking income and expenses while prioritizing savings. Start by listing all monthly income, including your salary and any side income. Then, categorize expenses into needs (rent, utilities, groceries) and wants (entertainment, dining out). Aim to allocate at least 10-20% of your income to savings, using automatic transfers to ensure consistency. Set a budget for needs and wants, and review it monthly to adjust as needed. This approach helps build good financial habits and ensures you're saving while covering essential expenses.",
+      "speculative": {
+        "k1": {
+          "tokens": 146,
+          "chars": 751,
+          "speedup": 0.9312,
+          "acceptance_rate": 0.6753,
+          "exact_greedy_match": false,
+          "text": "A simple monthly budget plan for a young person starting their first job and wanting to build savings should focus on tracking income and expenses while prioritizing savings. Start by listing all monthly income, including your salary and any side income. Then, categorize expenses into needs (rent, utilities, groceries) and wants (entertainment, dining out). Aim to allocate at least 10-20% of your income to savings, using automatic transfers to ensure consistency. Set a budget for discretionary spending and stick to it. Review your budget monthly to adjust for changes in income or expenses, and consider using budgeting apps to stay on track. Building savings early helps create a financial cushion and sets a strong foundation for future goals."
+        },
+        "k2": {
+          "tokens": 128,
+          "chars": 653,
+          "speedup": 0.8932,
+          "acceptance_rate": 0.5492,
+          "exact_greedy_match": true,
+          "text": "A simple monthly budget plan for a young person starting their first job and wanting to build savings should focus on tracking income and expenses while prioritizing savings. Start by listing all monthly income, including your salary and any side income. Then, categorize expenses into needs (rent, utilities, groceries) and wants (entertainment, dining out). Aim to allocate at least 10-20% of your income to savings, using automatic transfers to ensure consistency. Set a budget for needs and wants, and review it monthly to adjust as needed. This approach helps build good financial habits and ensures you're saving while covering essential expenses."
+        },
+        "k3": {
+          "tokens": 138,
+          "chars": 697,
+          "speedup": 0.7346,
+          "acceptance_rate": 0.478,
+          "exact_greedy_match": false,
+          "text": "A simple monthly budget plan for a young person starting their first job and wanting to build savings should focus on tracking income and expenses, and setting aside money for savings early. Start by listing all monthly income, including your salary and any side income. Then, categorize expenses into needs (rent, utilities, groceries) and wants (entertainment, dining out). Aim to allocate at least 10-20% of your income to savings, using automatic transfers to ensure consistency. Prioritize needs first, then allocate money to wants, and finally use any remaining funds for savings. This approach helps build good financial habits and ensures you're saving regularly, even on a limited income."
+        },
+        "k4": {
+          "tokens": 128,
+          "chars": 653,
+          "speedup": 0.7645,
+          "acceptance_rate": 0.4385,
+          "exact_greedy_match": true,
+          "text": "A simple monthly budget plan for a young person starting their first job and wanting to build savings should focus on tracking income and expenses while prioritizing savings. Start by listing all monthly income, including your salary and any side income. Then, categorize expenses into needs (rent, utilities, groceries) and wants (entertainment, dining out). Aim to allocate at least 10-20% of your income to savings, using automatic transfers to ensure consistency. Set a budget for needs and wants, and review it monthly to adjust as needed. This approach helps build good financial habits and ensures you're saving while covering essential expenses."
+        }
+      }
+    },
+    {
+      "pair_id": "p11_budget",
+      "category": "finance",
+      "language": "ur",
+      "prompt": "ایک نوجوان کے لیے سادہ ماہانہ بجٹ کا منصوبہ بتائیں جس نے ابھی پہلی نوکری شروع کی ہے اور بچت کرنا چاہتا ہے۔",
+      "prompt_tokens": 147,
+      "baseline_tokens": 180,
+      "baseline_chars": 255,
+      "baseline_text": "نوجوان کے لیے سادہ ماہانہ بجٹ منصوبہ یہ ہو سکتا ہے کہ آپ اپنی آمدنی کو چار حصوں میں تقسیم کریں۔ پہلا حصہ اپنی ضروری خرچوں کے لیے ہو، جیسے کریڈٹ کارڈ کی ریچارج، کریڈٹ یا دیگر اثاثوں کی ادائیگی، اور روزانہ کی ضروریات۔ دوسرا حصہ اپنی بچت کے لیے ہو، جس کا ہدف",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 257,
+          "speedup": 0.9198,
+          "acceptance_rate": 0.5739,
+          "exact_greedy_match": false,
+          "text": "نوجوان کے لیے سادہ ماہانہ بجٹ منصوبہ یہ ہو سکتا ہے کہ آپ اپنی آمدنی کو چار حصوں میں تقسیم کریں۔ پہلا حصہ اپنی ضروری خرچوں کے لیے ہو، جیسے کریڈٹ کارڈ کی ریچارج، کریڈٹ یا دیگر اثاثوں کی ادائیگی، اور روزانہ کی ضروریات۔ دوسرا حصہ اپنی اہم ضروریات کے لیے ہو، جیس"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 258,
+          "speedup": 0.8022,
+          "acceptance_rate": 0.398,
+          "exact_greedy_match": false,
+          "text": "نوجوان کے لیے سادہ ماہانہ بجٹ منصوبہ یہ ہو سکتا ہے کہ آپ اپنی آمدنی کو چار حصوں میں تقسیم کریں۔ پہلا حصہ اپنی ضروری خرچوں کے لیے ہو، جیسے کریڈٹ کارڈ کی ادائیگی، رہائش، اور کھانے پینے کی لاگت۔ دوسرا حصہ اپنی اہم ضروریات کے لیے ہو، جیسے کہ کپڑے یا ٹرانسپورٹ کی"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 273,
+          "speedup": 0.749,
+          "acceptance_rate": 0.3643,
+          "exact_greedy_match": false,
+          "text": "نوجوان کے لیے سادہ ماہانہ بجٹ منصوبہ یہ ہو سکتا ہے کہ وہ اپنی آمدنی کا 50 فیصد روزانہ کی ضروریات کے لیے استعمال کرے، جیسے کھانا، کریڈٹ کارڈ، اور ٹرانسپورٹ۔ 25 فیصد کو بچت کے لیے مختص کرے اور باقی 25 فیصد کو اضافی خرچوں کے لیے استعمال کرے۔ اس کے علاوہ، اپنی آمدنی کا ایک چھو"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 273,
+          "speedup": 0.6553,
+          "acceptance_rate": 0.2874,
+          "exact_greedy_match": false,
+          "text": "نوجوان کے لیے سادہ ماہانہ بجٹ منصوبہ یہ ہو سکتا ہے کہ وہ اپنی آمدنی کا 50 فیصد روزانہ کی ضروریات کے لیے استعمال کرے، جیسے کھانا، کریڈٹ کارڈ، اور ٹرانسپورٹ۔ 25 فیصد کو بچت کے لیے مختص کرے اور باقی 25 فیصد کو اضافی خرچوں کے لیے استعمال کرے۔ اس کے علاوہ، اپنی آمدنی کا ایک چھو"
+        }
+      }
+    },
+    {
+      "pair_id": "p12_story_garden",
+      "category": "storytelling",
+      "language": "en",
+      "prompt": "Write a short, warm story about two neighbors who work together to turn an empty corner of their street into a small garden.",
+      "prompt_tokens": 66,
+      "baseline_tokens": 161,
+      "baseline_chars": 753,
+      "baseline_text": "Mrs. Thompson and Mr. Patel had lived next door to each other for years, but their paths rarely crossed. One spring morning, Mrs. Thompson spotted an empty lot at the end of the street and smiled. \"It's perfect for a garden,\" she said to Mr. Patel, who was watering his plants. Intrigued, they decided to team up.\n\nTogether, they cleared the land, planted flowers, and built a small wooden bench. They shared tools, seeds, and stories, and soon the space became a peaceful spot for the whole neighborhood. Children played nearby, and even the stray cats found a sunny spot to nap. The garden became a symbol of friendship and community, proving that with a little effort and a shared dream, even the smallest spaces could bloom into something beautiful.",
+      "speculative": {
+        "k1": {
+          "tokens": 161,
+          "chars": 753,
+          "speedup": 0.9399,
+          "acceptance_rate": 0.6531,
+          "exact_greedy_match": true,
+          "text": "Mrs. Thompson and Mr. Patel had lived next door to each other for years, but their paths rarely crossed. One spring morning, Mrs. Thompson spotted an empty lot at the end of the street and smiled. \"It's perfect for a garden,\" she said to Mr. Patel, who was watering his plants. Intrigued, they decided to team up.\n\nTogether, they cleared the land, planted flowers, and built a small wooden bench. They shared tools, seeds, and stories, and soon the space became a peaceful spot for the whole neighborhood. Children played nearby, and even the stray cats found a sunny spot to nap. The garden became a symbol of friendship and community, proving that with a little effort and a shared dream, even the smallest spaces could bloom into something beautiful."
+        },
+        "k2": {
+          "tokens": 156,
+          "chars": 755,
+          "speedup": 0.8742,
+          "acceptance_rate": 0.5125,
+          "exact_greedy_match": false,
+          "text": "Mrs. Thompson and Mr. Patel had lived next door to each other for years, but their paths rarely crossed. One spring morning, Mrs. Thompson spotted Mr. Patel digging in the empty lot at the end of the street. Curious, she walked over and asked what he was doing. He smiled and said he was thinking about turning the space into a garden. Inspired, she offered to help.\n\nTogether, they cleared the land, planted flowers, and built a small wooden bench. They invited their neighbors to join, and soon the corner became a peaceful gathering spot. Children played, families sat and chatted, and the once-empty space bloomed with life. The garden became a symbol of friendship and community, proving that even the smallest efforts could grow something beautiful."
+        },
+        "k3": {
+          "tokens": 156,
+          "chars": 755,
+          "speedup": 0.7748,
+          "acceptance_rate": 0.4101,
+          "exact_greedy_match": false,
+          "text": "Mrs. Thompson and Mr. Patel had lived next door to each other for years, but their paths rarely crossed. One spring morning, Mrs. Thompson spotted Mr. Patel digging in the empty lot at the end of the street. Curious, she walked over and asked what he was doing. He smiled and said he was thinking about turning the space into a garden. Inspired, she offered to help.\n\nTogether, they cleared the land, planted flowers, and built a small wooden bench. They invited their neighbors to join, and soon the corner became a peaceful gathering spot. Children played, families sat and chatted, and the once-empty space bloomed with life. The garden became a symbol of friendship and community, proving that even the smallest efforts could grow something beautiful."
+        },
+        "k4": {
+          "tokens": 156,
+          "chars": 755,
+          "speedup": 0.6689,
+          "acceptance_rate": 0.3333,
+          "exact_greedy_match": false,
+          "text": "Mrs. Thompson and Mr. Patel had lived next door to each other for years, but their paths rarely crossed. One spring morning, Mrs. Thompson spotted Mr. Patel digging in the empty lot at the end of the street. Curious, she walked over and asked what he was doing. He smiled and said he was thinking about turning the space into a garden. Inspired, she offered to help.\n\nTogether, they cleared the land, planted flowers, and built a small wooden bench. They invited their neighbors to join, and soon the corner became a peaceful gathering spot. Children played, families sat and chatted, and the once-empty space bloomed with life. The garden became a symbol of friendship and community, proving that even the smallest efforts could grow something beautiful."
+        }
+      }
+    },
+    {
+      "pair_id": "p12_story_garden",
+      "category": "storytelling",
+      "language": "ur",
+      "prompt": "دو پڑوسیوں کے بارے میں ایک مختصر اور دلچسپ کہانی لکھیں جو مل کر اپنی گلی کے ایک خالی کونے کو چھوٹے سے باغیچے میں بدل دیتے ہیں۔",
+      "prompt_tokens": 167,
+      "baseline_tokens": 180,
+      "baseline_chars": 249,
+      "baseline_text": "دو پڑوسیوں، سلیم اور فاطمہ، گلی کے ایک خالی کونے پر بیٹھے ہوئے تھے۔ وہاں کچھ دنوں سے کوئی بھی کام نہیں ہو رہا تھا۔ ایک دن سلیم نے فاطمہ سے کہا کہ ہم اس کونے کو باغیچے میں بدل دیں۔ دونوں نے مل کر کچھ پتیوں اور گیل کے ٹکڑوں کو لے کر کام شروع کیا۔ دو ہ",
+      "speculative": {
+        "k1": {
+          "tokens": 180,
+          "chars": 242,
+          "speedup": 0.9119,
+          "acceptance_rate": 0.5789,
+          "exact_greedy_match": false,
+          "text": "دو پڑوسیوں، سلیم اور فاطمہ، گلی کے ایک خالی کونے پر بیٹھے ہوئے تھے۔ وہاں کچھ دنوں سے کوئی بھی کام نہیں ہو رہا تھا۔ سلیم نے فاطمہ سے کہا کہ چھوٹا سا باغیچہ بنائیں۔ دونوں نے اپنی گھر کی چھوٹی چھوٹی چیزیں لے کر کام شروع کیا۔ چند دنوں میں وہاں پھ"
+        },
+        "k2": {
+          "tokens": 180,
+          "chars": 242,
+          "speedup": 0.8494,
+          "acceptance_rate": 0.4809,
+          "exact_greedy_match": false,
+          "text": "دو پڑوسیوں، سلیم اور فاطمہ، گلی کے ایک خالی کونے پر بیٹھے ہوئے تھے۔ وہاں کچھ دنوں سے کوئی بھی کام نہیں ہو رہا تھا۔ سلیم نے فاطمہ سے کہا کہ چھوٹا سا باغیچہ بنائیں۔ دونوں نے اپنی گھر کی چھوٹی چھوٹی چیزیں لے کر کام شروع کیا۔ چند دنوں میں وہاں پھ"
+        },
+        "k3": {
+          "tokens": 180,
+          "chars": 242,
+          "speedup": 0.7513,
+          "acceptance_rate": 0.3755,
+          "exact_greedy_match": false,
+          "text": "دو پڑوسیوں، سلیم اور فاطمہ، گلی کے ایک خالی کونے پر بیٹھے ہوئے تھے۔ وہاں کچھ دنوں سے کوئی بھی کام نہیں ہو رہا تھا۔ سلیم نے فاطمہ سے کہا کہ چھوٹا سا باغیچہ بنائیں۔ دونوں نے اپنی گھر کی چھوٹی چھوٹی چیزیں لے کر کام شروع کیا۔ چند دنوں میں وہاں پھ"
+        },
+        "k4": {
+          "tokens": 180,
+          "chars": 242,
+          "speedup": 0.6812,
+          "acceptance_rate": 0.3165,
+          "exact_greedy_match": false,
+          "text": "دو پڑوسیوں، سلیم اور فاطمہ، گلی کے ایک خالی کونے پر بیٹھے ہوئے تھے۔ وہاں کچھ دنوں سے کوئی بھی کام نہیں ہو رہا تھا۔ سلیم نے فاطمہ سے کہا کہ چھوٹا سا باغیچہ بنائیں۔ دونوں نے اپنی گھر کی چھوٹی چھوٹی چیزیں لے کر کام شروع کیا۔ چند دنوں میں وہاں پھ"
+        }
+      }
+    }
+  ]
+}

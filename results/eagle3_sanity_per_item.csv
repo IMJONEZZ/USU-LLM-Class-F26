@@ -1,0 +1,11 @@
+item_id,category,language,condition,prompt_tokens,completion_tokens,output_chars,median_e2e_s,median_wall_s,tokens_per_char,tokens_per_sec,chars_per_sec,speedup,median_spec_verify_ct,accept_length,t2d_vocab_coverage
+mt_81,writing,en,baseline,34,512,2375,6.841761,6.84482,0.215579,74.8345,347.1329,1.0,,,
+mt_82,writing,en,baseline,58,98,467,1.325247,1.32789,0.20985,73.9485,352.3871,1.0,,,
+mt_83,writing,en,baseline,69,222,1029,2.977221,2.979959,0.215743,74.5662,345.6243,1.0,,,
+mt_84,writing,en,baseline,51,328,1507,4.394565,4.397393,0.217651,74.6376,342.9236,1.0,,,
+mt_85,writing,en,baseline,34,179,792,2.400521,2.403237,0.22601,74.5671,329.9284,1.0,,,
+mt_81,writing,en,eagle3,34,512,2426,4.595932,4.598598,0.211047,111.4029,527.8581,1.4887,221,2.3167,
+mt_82,writing,en,eagle3,58,98,467,0.858853,0.861164,0.20985,114.1057,543.7485,1.543,40,2.45,
+mt_83,writing,en,eagle3,69,192,964,1.627732,1.630009,0.19917,117.9555,592.2351,1.5819,76,2.5263,
+mt_84,writing,en,eagle3,51,309,1400,3.08505,3.087572,0.220714,100.1605,453.8014,1.342,145,2.131,
+mt_85,writing,en,eagle3,34,207,890,2.263588,2.266788,0.232584,91.4477,393.1811,1.2264,104,1.9904,

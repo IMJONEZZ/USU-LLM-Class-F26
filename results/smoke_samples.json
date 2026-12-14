@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "smoke": true,
+    "gpu_name": "NVIDIA L4",
+    "gpu_vram_gb": 23.71,
+    "torch_version": "2.6.0+cu124",
+    "transformers_version": "4.51.3",
+    "draft_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "target_model": "Qwen/Qwen2.5-3B-Instruct",
+    "dtype": "bfloat16",
+    "max_new_tokens": 64,
+    "repeats": 2,
+    "k_values": [
+      2,
+      4,
+      8
+    ],
+    "sanity_hook": {
+      "k": 4,
+      "baseline_tokens": 32,
+      "actual_target_forwards": 9,
+      "replay_verification_steps": 9,
+      "exact_token_match": true
+    }
+  },
+  "samples": [
+    {
+      "pair_id": "p01_sleep",
+      "category": "health",
+      "language": "en",
+      "prompt": "Explain why getting enough sleep every night is important for students, and share three simple habits that improve sleep quality.",
+      "prompt_tokens": 60,
+      "baseline_tokens": 64,
+      "baseline_chars": 392,
+      "baseline_text": "Getting enough sleep every night is crucial for students because it significantly impacts their cognitive function, emotional well-being, and physical health. Adequate sleep helps students retain information better, improves their mood, and enhances their overall health, which in turn supports academic performance. Sleep also plays a vital role in memory consolidation, allowing students to",
+      "speculative": {
+        "k2": {
+          "tokens": 64,
+          "chars": 392,
+          "speedup": 0.922,
+          "acceptance_rate": 0.6207,
+          "exact_greedy_match": true,
+          "text": "Getting enough sleep every night is crucial for students because it significantly impacts their cognitive function, emotional well-being, and physical health. Adequate sleep helps students retain information better, improves their mood, and enhances their overall health, which in turn supports academic performance. Sleep also plays a vital role in memory consolidation, allowing students to"
+        },
+        "k4": {
+          "tokens": 64,
+          "chars": 392,
+          "speedup": 0.7919,
+          "acceptance_rate": 0.4719,
+          "exact_greedy_match": true,
+          "text": "Getting enough sleep every night is crucial for students because it significantly impacts their cognitive function, emotional well-being, and physical health. Adequate sleep helps students retain information better, improves their mood, and enhances their overall health, which in turn supports academic performance. Sleep also plays a vital role in memory consolidation, allowing students to"
+        },
+        "k8": {
+          "tokens": 64,
+          "chars": 384,
+          "speedup": 0.4755,
+          "acceptance_rate": 0.2606,
+          "exact_greedy_match": false,
+          "text": "Getting enough sleep every night is crucial for students because it significantly impacts their cognitive function, emotional well-being, and physical health. Adequate sleep helps students retain information better, improves their mood, and enhances their overall health, which in turn supports academic performance. \n\nTo improve sleep quality, students can adopt three simple habits:"
+        }
+      }
+    },
+    {
+      "pair_id": "p01_sleep",
+      "category": "health",
+      "language": "ur",
+      "prompt": "وضاحت کریں کہ طلبہ کے لیے ہر رات پوری نیند لینا کیوں ضروری ہے، اور تین آسان عادتیں بتائیں جن سے نیند بہتر ہو سکتی ہے۔",
+      "prompt_tokens": 150,
+      "baseline_tokens": 64,
+      "baseline_chars": 101,
+      "baseline_text": "طلبہ کے لیے نیند کا ضروری تعلق ہے کیونکہ اسے اپنے جسم کو مہارت دینے میں مدد کر سکتا ہے۔ اس وقت جس وقت",
+      "speculative": {
+        "k2": {
+          "tokens": 64,
+          "chars": 98,
+          "speedup": 0.6519,
+          "acceptance_rate": 0.3038,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے نیند کا ضروری تعلق ہے کیونکہ اسے اپنے جسم کو مہارت دینے کی تجربہ کرنا ہے اور اس کے سات"
+        },
+        "k4": {
+          "tokens": 64,
+          "chars": 99,
+          "speedup": 0.511,
+          "acceptance_rate": 0.2029,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے نیند کا ضروری تعلق ہے کیونکہ اسے اپنے جسم کو مہارت دینے کے لیے مدد کر سکتا ہے۔ اس وقت ج"
+        },
+        "k8": {
+          "tokens": 64,
+          "chars": 96,
+          "speedup": 0.3064,
+          "acceptance_rate": 0.1181,
+          "exact_greedy_match": false,
+          "text": "طلبہ کے لیے نیند کا ضروری تعلق ہے کیونکہ اسے اپنے جسم کو مہارت دینے کے لیے مدد کر سکتا ہے۔ اگر ط"
+        }
+      }
+    },
+    {
+      "pair_id": "p02_solar",
+      "category": "science",
+      "language": "en",
+      "prompt": "Explain in simple terms how solar panels turn sunlight into electricity and why many homes are starting to use them.",
+      "prompt_tokens": 59,
+      "baseline_tokens": 64,
+      "baseline_chars": 335,
+      "baseline_text": "Solar panels work by capturing sunlight and converting it into electricity using a process called the photovoltaic effect. When sunlight hits the solar cells in a panel, it excites electrons, causing them to move and generate an electric current. This current is then directed through wires to power homes or be sent to the grid.\n\nMany",
+      "speculative": {
+        "k2": {
+          "tokens": 64,
+          "chars": 338,
+          "speedup": 0.8038,
+          "acceptance_rate": 0.5238,
+          "exact_greedy_match": false,
+          "text": "Solar panels work by capturing sunlight and converting it into electricity using a process called the photovoltaic effect. When sunlight hits the solar cells in a panel, it excites electrons, causing them to move and generate an electric current. This current is then directed through wires to power homes or be sent to the electric grid."
+        },
+        "k4": {
+          "tokens": 64,
+          "chars": 335,
+          "speedup": 0.7333,
+          "acceptance_rate": 0.4167,
+          "exact_greedy_match": true,
+          "text": "Solar panels work by capturing sunlight and converting it into electricity using a process called the photovoltaic effect. When sunlight hits the solar cells in a panel, it excites electrons, causing them to move and generate an electric current. This current is then directed through wires to power homes or be sent to the grid.\n\nMany"
+        },
+        "k8": {
+          "tokens": 64,
+          "chars": 338,
+          "speedup": 0.5069,
+          "acceptance_rate": 0.253,
+          "exact_greedy_match": false,
+          "text": "Solar panels work by capturing sunlight and converting it into electricity using a process called the photovoltaic effect. When sunlight hits the solar cells in a panel, it excites electrons, causing them to move and generate an electric current. This current is then directed through wires to power homes or be sent to the electric grid."
+        }
+      }
+    },
+    {
+      "pair_id": "p02_solar",
+      "category": "science",
+      "language": "ur",
+      "prompt": "آسان الفاظ میں سمجھائیں کہ سولر پینل سورج کی روشنی کو بجلی میں کیسے بدلتے ہیں اور بہت سے گھر انہیں کیوں استعمال کر رہے ہیں۔",
+      "prompt_tokens": 150,
+      "baseline_tokens": 64,
+      "baseline_chars": 100,
+      "baseline_text": "سولر پینل، سورج کی روشنی کو بجلی میں کیسے بدلتا ہے، اس میں روشنی کو بجلی میں تبدیل کرنے والی یونیورس",
+      "speculative": {
+        "k2": {
+          "tokens": 64,
+          "chars": 100,
+          "speedup": 0.9333,
+          "acceptance_rate": 0.6316,
+          "exact_greedy_match": true,
+          "text": "سولر پینل، سورج کی روشنی کو بجلی میں کیسے بدلتا ہے، اس میں روشنی کو بجلی میں تبدیل کرنے والی یونیورس"
+        },
+        "k4": {
+          "tokens": 64,
+          "chars": 100,
+          "speedup": 0.7311,
+          "acceptance_rate": 0.4457,
+          "exact_greedy_match": true,
+          "text": "سولر پینل، سورج کی روشنی کو بجلی میں کیسے بدلتا ہے، اس میں روشنی کو بجلی میں تبدیل کرنے والی یونیورس"
+        },
+        "k8": {
+          "tokens": 64,
+          "chars": 100,
+          "speedup": 0.5871,
+          "acceptance_rate": 0.3191,
+          "exact_greedy_match": true,
+          "text": "سولر پینل، سورج کی روشنی کو بجلی میں کیسے بدلتا ہے، اس میں روشنی کو بجلی میں تبدیل کرنے والی یونیورس"
+        }
+      }
+    }
+  ]
+}

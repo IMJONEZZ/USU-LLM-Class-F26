@@ -1,0 +1,94 @@
+{
+  "task": "mtbench",
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "gpu_vram_gb": 42.43,
+  "sglang_image": "lmsysorg/sglang:v0.5.2-cu126",
+  "target_model": "Qwen/Qwen3-8B",
+  "draft_model": "AngelSlim/Qwen3-8B_eagle3",
+  "enable_thinking": false,
+  "temperature": 0.0,
+  "batch_size": 1,
+  "max_new_tokens": 512,
+  "repeats": 1,
+  "spec_steps": 5,
+  "spec_topk": 4,
+  "spec_draft_tokens": 16,
+  "t2d_vocab_size": null,
+  "baseline_server_info": {
+    "model_path": "Qwen/Qwen3-8B",
+    "speculative_algorithm": null,
+    "speculative_draft_model_path": null,
+    "speculative_num_steps": null,
+    "speculative_eagle_topk": null,
+    "speculative_num_draft_tokens": null,
+    "disable_cuda_graph": false,
+    "attention_backend": null
+  },
+  "eagle3_server_info": {
+    "model_path": "Qwen/Qwen3-8B",
+    "speculative_algorithm": "EAGLE3",
+    "speculative_draft_model_path": "AngelSlim/Qwen3-8B_eagle3",
+    "speculative_num_steps": 5,
+    "speculative_eagle_topk": 4,
+    "speculative_num_draft_tokens": 16,
+    "disable_cuda_graph": false,
+    "attention_backend": null
+  },
+  "eagle3_meta_keys": [
+    "cached_tokens",
+    "completion_tokens",
+    "e2e_latency",
+    "finish_reason",
+    "id",
+    "prompt_tokens",
+    "spec_verify_ct",
+    "weight_version"
+  ],
+  "eagle3_metrics_before": {
+    "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 12.787634352526263,
+    "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 2.0
+  },
+  "eagle3_metrics_after": {
+    "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 99.05418351962754,
+    "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 2.175
+  },
+  "eagle3_log_accepts_tail": [
+    {
+      "accept_len": 2.6
+    },
+    {
+      "accept_len": 2.37
+    },
+    {
+      "accept_len": 2.46
+    },
+    {
+      "accept_len": 2.55
+    },
+    {
+      "accept_len": 2.0
+    },
+    {
+      "accept_len": 2.3
+    },
+    {
+      "accept_len": 1.98
+    },
+    {
+      "accept_len": 2.2
+    },
+    {
+      "accept_len": 1.88
+    },
+    {
+      "accept_len": 2.17
+    }
+  ],
+  "eagle3_cuda_graph_lines": [
+    "[2026-12-14 15:52:04] Decode batch. #running-req: 1, #token: 185, token usage: 0.00, accept len: 2.30, cuda graph: True, gen throughput (token/s): 108.73, #queue-req: 0, ",
+    "[2026-12-14 15:52:05] Decode batch. #running-req: 1, #token: 264, token usage: 0.00, accept len: 1.98, cuda graph: True, gen throughput (token/s): 93.95, #queue-req: 0, ",
+    "[2026-12-14 15:52:06] Decode batch. #running-req: 1, #token: 352, token usage: 0.00, accept len: 2.20, cuda graph: True, gen throughput (token/s): 104.72, #queue-req: 0, ",
+    "[2026-12-14 15:52:07] Decode batch. #running-req: 1, #token: 103, token usage: 0.00, accept len: 1.88, cuda graph: True, gen throughput (token/s): 87.29, #queue-req: 0, ",
+    "[2026-12-14 15:52:08] Decode batch. #running-req: 1, #token: 190, token usage: 0.00, accept len: 2.17, cuda graph: True, gen throughput (token/s): 99.05, #queue-req: 0, "
+  ]
+}

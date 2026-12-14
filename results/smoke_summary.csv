@@ -1,0 +1,9 @@
+language,condition,k,n_prompts,mean_generated_tokens,mean_output_chars,mean_tokens_per_char,median_tokens_per_sec,mean_tokens_per_sec,median_chars_per_sec,mean_chars_per_sec,median_speedup,mean_speedup,mean_acceptance_rate,mean_accepted_per_step,mean_tokens_per_step,mean_position_match_rate,exact_match_fraction
+en,baseline,0,2,64,363.5,0.1772,22.0,22.0,125.05,125.05,1.0,1.0,,,1.0,,1.0
+en,spec_k2,2,2,64,365,0.1763,19.0,19.0,108.97,108.97,0.8629,0.8629,0.5723,1.1363,2.1035,0.6719,0.5
+en,spec_k4,4,2,64,363.5,0.1772,16.78,16.78,95.68,95.68,0.7626,0.7626,0.4443,1.713,2.6713,0.6719,1.0
+en,spec_k8,8,2,64,361,0.178,10.8,10.8,60.84,60.84,0.4912,0.4912,0.2568,1.8903,2.8458,0.6719,0.0
+ur,baseline,0,2,64,100.5,0.6368,22.27,22.27,34.97,34.97,1.0,1.0,,,1.0,,1.0
+ur,spec_k2,2,2,64,99,0.6465,17.74,17.74,27.51,27.51,0.7926,0.7926,0.4677,0.9207,1.9035,0.6094,0.5
+ur,spec_k4,4,2,64,99.5,0.6432,13.9,13.9,21.64,21.64,0.621,0.621,0.3243,1.243,2.2222,0.6094,0.5
+ur,spec_k8,8,2,64,98,0.6533,10.04,10.04,15.48,15.48,0.4467,0.4467,0.2186,1.5662,2.5412,0.6094,0.5
