@@ -26,6 +26,7 @@ PROMPT_LOOKUP: dict[str, PromptPair] = {
     f"{pair.pair_id} ({pair.category})": pair for pair in BENCHMARK_PROMPTS
 }
 PROMPT_CHOICES = list(PROMPT_LOOKUP.keys())
+DEMO_PAIR: PromptPair = BENCHMARK_PROMPTS[1]  # p02_solar (matched EN/UR)
 
 CSS = """
 #app { max-width: 1280px; margin: 0 auto; }
@@ -243,6 +244,111 @@ def run_mode_comparison(
     )
 
 
+def run_single_preset(
+    api_url: str,
+    prompt: str,
+    mode: DecodingMode,
+    k_choice: str,
+    max_new_tokens: int,
+    do_sample: bool,
+    temperature: float,
+    top_p: float,
+    *,
+    client_factory: Callable[[str], SpeculativeApiClient] = SpeculativeApiClient,
+) -> tuple[str, str]:
+    """Run one pre-filled demo preset against the Modal API."""
+    if not api_url.strip():
+        return "", "⚠️ Set the Modal API URL first."
+    if not prompt.strip():
+        return "", "⚠️ Enter a prompt first."
+
+    k_val = parse_k_choice(k_choice)
+    try:
+        resp = client_factory(api_url).generate(
+            prompt,
+            mode=mode,
+            k=k_val,
+            max_new_tokens=int(max_new_tokens),
+            do_sample=bool(do_sample),
+            temperature=float(temperature),
+            top_p=float(top_p),
+        )
+    except (SpeculativeApiError, ValueError) as exc:
+        return "", f"⚠️ Request failed: {exc}"
+    return resp.text, format_stats_markdown(resp)
+
+
+def run_demo_presets(
+    api_url: str,
+    en_prompt: str,
+    ur_auto_prompt: str,
+    ur_forced_prompt: str,
+    k_choice: str,
+    max_new_tokens: int,
+    do_sample: bool,
+    temperature: float,
+    top_p: float,
+    *,
+    client_factory: Callable[[str], SpeculativeApiClient] = SpeculativeApiClient,
+) -> tuple[str, str, str, str, str, str]:
+    """Run the 3 presentation presets: EN auto, UR auto, and UR forced EAGLE-3."""
+    if not api_url.strip():
+        msg = "⚠️ Set the Modal API URL first."
+        return "", msg, "", msg, "", msg
+    if (
+        not en_prompt.strip()
+        or not ur_auto_prompt.strip()
+        or not ur_forced_prompt.strip()
+    ):
+        msg = "⚠️ All three demo prompts must be non-empty."
+        return "", msg, "", msg, "", msg
+
+    k_val = parse_k_choice(k_choice)
+    try:
+        client = client_factory(api_url)
+        en_resp = client.generate(
+            en_prompt,
+            mode="auto",
+            k=k_val,
+            max_new_tokens=int(max_new_tokens),
+            do_sample=bool(do_sample),
+            temperature=float(temperature),
+            top_p=float(top_p),
+        )
+        ur_auto_resp = client.generate(
+            ur_auto_prompt,
+            mode="auto",
+            k=k_val,
+            max_new_tokens=int(max_new_tokens),
+            do_sample=bool(do_sample),
+            temperature=float(temperature),
+            top_p=float(top_p),
+        )
+        ur_forced_resp = client.generate(
+            ur_forced_prompt,
+            mode="speculative",
+            k=k_val,
+            max_new_tokens=int(max_new_tokens),
+            do_sample=bool(do_sample),
+            temperature=float(temperature),
+            top_p=float(top_p),
+        )
+    except (SpeculativeApiError, ValueError) as exc:
+        err = f"⚠️ Request failed: {exc}"
+        return "", err, "", err, "", err
+
+    return (
+        en_resp.text,
+        format_stats_markdown(en_resp),
+        ur_auto_resp.text,
+        format_stats_markdown(ur_auto_resp),
+        ur_forced_resp.text,
+        format_stats_markdown(
+            ur_forced_resp, baseline_chars_per_sec=ur_auto_resp.stats.chars_per_sec
+        ),
+    )
+
+
 def build_demo(
     default_api_url: str = "",
     *,
@@ -301,6 +407,56 @@ def build_demo(
                     step=0.05,
                     label="Top-p",
                 )
+
+            with gr.Tab("Live Demo (3 Presets)"):
+                run_all_presets_btn = gr.Button(
+                    "Run All 3 Demo Presets (EN Auto · UR Auto · UR Forced EAGLE-3)",
+                    variant="primary",
+                )
+                with gr.Row():
+                    with gr.Column():
+                        preset_en_prompt = gr.Textbox(
+                            value=DEMO_PAIR.en,
+                            label="1. English — Auto (routes to EAGLE-3)",
+                            lines=3,
+                        )
+                        run_preset_en_btn = gr.Button("Run EN Auto")
+                        preset_en_out = gr.Textbox(
+                            label="English Auto output", lines=7, interactive=False
+                        )
+                        preset_en_stats = gr.Markdown(elem_classes=["stats-card"])
+                    with gr.Column():
+                        preset_ur_auto_prompt = gr.Textbox(
+                            value=DEMO_PAIR.ur,
+                            label="2. Urdu — Auto (router selects Vanilla)",
+                            lines=3,
+                            elem_classes=["urdu-output"],
+                        )
+                        run_preset_ur_auto_btn = gr.Button("Run UR Auto")
+                        preset_ur_auto_out = gr.Textbox(
+                            label="Urdu Auto output (اردو)",
+                            lines=7,
+                            interactive=False,
+                            elem_classes=["urdu-output"],
+                        )
+                        preset_ur_auto_stats = gr.Markdown(elem_classes=["stats-card"])
+                    with gr.Column():
+                        preset_ur_forced_prompt = gr.Textbox(
+                            value=DEMO_PAIR.ur,
+                            label="3. Urdu — Forced EAGLE-3 (mode=speculative)",
+                            lines=3,
+                            elem_classes=["urdu-output"],
+                        )
+                        run_preset_ur_forced_btn = gr.Button("Run UR Forced EAGLE-3")
+                        preset_ur_forced_out = gr.Textbox(
+                            label="Urdu Forced EAGLE-3 output (اردو)",
+                            lines=7,
+                            interactive=False,
+                            elem_classes=["urdu-output"],
+                        )
+                        preset_ur_forced_stats = gr.Markdown(
+                            elem_classes=["stats-card"]
+                        )
 
             with gr.Tab("English vs. Urdu (Side-by-Side)"):
                 with gr.Row():
@@ -435,6 +591,108 @@ def build_demo(
                 auto_out,
                 auto_stats,
             ],
+        )
+        run_all_presets_btn.click(
+            lambda u, ep, uap, ufp, kc, mt, ds, t, tp: run_demo_presets(
+                u,
+                ep,
+                uap,
+                ufp,
+                kc,
+                mt,
+                ds,
+                t,
+                tp,
+                client_factory=client_factory,
+            ),
+            inputs=[
+                api_url,
+                preset_en_prompt,
+                preset_ur_auto_prompt,
+                preset_ur_forced_prompt,
+                k_choice,
+                max_tokens,
+                do_sample,
+                temperature,
+                top_p,
+            ],
+            outputs=[
+                preset_en_out,
+                preset_en_stats,
+                preset_ur_auto_out,
+                preset_ur_auto_stats,
+                preset_ur_forced_out,
+                preset_ur_forced_stats,
+            ],
+        )
+        run_preset_en_btn.click(
+            lambda u, p, kc, mt, ds, t, tp: run_single_preset(
+                u,
+                p,
+                "auto",
+                kc,
+                mt,
+                ds,
+                t,
+                tp,
+                client_factory=client_factory,
+            ),
+            inputs=[
+                api_url,
+                preset_en_prompt,
+                k_choice,
+                max_tokens,
+                do_sample,
+                temperature,
+                top_p,
+            ],
+            outputs=[preset_en_out, preset_en_stats],
+        )
+        run_preset_ur_auto_btn.click(
+            lambda u, p, kc, mt, ds, t, tp: run_single_preset(
+                u,
+                p,
+                "auto",
+                kc,
+                mt,
+                ds,
+                t,
+                tp,
+                client_factory=client_factory,
+            ),
+            inputs=[
+                api_url,
+                preset_ur_auto_prompt,
+                k_choice,
+                max_tokens,
+                do_sample,
+                temperature,
+                top_p,
+            ],
+            outputs=[preset_ur_auto_out, preset_ur_auto_stats],
+        )
+        run_preset_ur_forced_btn.click(
+            lambda u, p, kc, mt, ds, t, tp: run_single_preset(
+                u,
+                p,
+                "speculative",
+                kc,
+                mt,
+                ds,
+                t,
+                tp,
+                client_factory=client_factory,
+            ),
+            inputs=[
+                api_url,
+                preset_ur_forced_prompt,
+                k_choice,
+                max_tokens,
+                do_sample,
+                temperature,
+                top_p,
+            ],
+            outputs=[preset_ur_forced_out, preset_ur_forced_stats],
         )
     return demo
 

@@ -4,14 +4,17 @@ from dataclasses import dataclass
 
 from src.api_client import SpeculativeApiError
 from src.frontend import (
+    DEMO_PAIR,
     PROMPT_CHOICES,
     build_demo,
     check_health,
     format_pair_comparison,
     format_stats_markdown,
     parse_k_choice,
+    run_demo_presets,
     run_mode_comparison,
     run_side_by_side,
+    run_single_preset,
     select_prompt_pair,
 )
 from src.schemas import (
@@ -235,8 +238,8 @@ def test_formatting_and_build_demo():
     assert demo is not None
     # Invoke wired Gradio callback lambdas directly for 100% coverage without launching
     fns = [dep.fn for dep in demo.fns.values() if dep.fn is not None]
-    assert len(fns) >= 4
-    # Call health, preset, side-by-side, and mode comparison handlers
+    assert len(fns) >= 8
+    # Call health, preset, side-by-side, mode comparison, and 3-way demo preset handlers
     assert "NVIDIA L4" in fns[0]("https://demo.modal.run")
     assert len(fns[1](PROMPT_CHOICES[0])) == 2
     assert (
@@ -258,3 +261,116 @@ def test_formatting_and_build_demo():
     assert (
         len(fns[3]("https://demo.modal.run", "Hello", "Auto", 64, False, 0.7, 0.9)) == 6
     )
+    assert (
+        len(
+            fns[4](
+                "https://demo.modal.run",
+                DEMO_PAIR.en,
+                DEMO_PAIR.ur,
+                DEMO_PAIR.ur,
+                "Auto",
+                64,
+                False,
+                0.7,
+                0.9,
+            )
+        )
+        == 6
+    )
+    assert (
+        len(fns[5]("https://demo.modal.run", DEMO_PAIR.en, "Auto", 64, False, 0.7, 0.9))
+        == 2
+    )
+    assert (
+        len(fns[6]("https://demo.modal.run", DEMO_PAIR.ur, "Auto", 64, False, 0.7, 0.9))
+        == 2
+    )
+    assert (
+        len(fns[7]("https://demo.modal.run", DEMO_PAIR.ur, "Auto", 64, False, 0.7, 0.9))
+        == 2
+    )
+
+
+def test_demo_preset_runners():
+    fail_factory = lambda u: FakeApiClient(u, fail=True)
+
+    # Single preset guards and errors
+    assert (
+        "Set the Modal API URL"
+        in run_single_preset("", "hi", "auto", "Auto", 64, False, 0.7, 0.9)[1]
+    )
+    assert (
+        "Enter a prompt"
+        in run_single_preset("https://x", "  ", "auto", "Auto", 64, False, 0.7, 0.9)[1]
+    )
+    assert (
+        "Request failed"
+        in run_single_preset(
+            "https://x",
+            "hi",
+            "auto",
+            "Auto",
+            64,
+            False,
+            0.7,
+            0.9,
+            client_factory=fail_factory,
+        )[1]
+    )
+
+    # Single preset happy path
+    out, stats = run_single_preset(
+        "https://demo.modal.run",
+        DEMO_PAIR.en,
+        "auto",
+        "Auto",
+        64,
+        False,
+        0.7,
+        0.9,
+        client_factory=FakeApiClient,
+    )
+    assert "English answer" in out
+    assert "speculative" in stats
+
+    # 3-preset runner guards and errors
+    assert (
+        "Set the Modal API URL"
+        in run_demo_presets("", "a", "ب", "ب", "Auto", 64, False, 0.7, 0.9)[1]
+    )
+    assert (
+        "must be non-empty"
+        in run_demo_presets("https://x", "a", "  ", "ب", "Auto", 64, False, 0.7, 0.9)[1]
+    )
+    assert (
+        "Request failed"
+        in run_demo_presets(
+            "https://x",
+            "a",
+            "ب",
+            "ب",
+            "Auto",
+            64,
+            False,
+            0.7,
+            0.9,
+            client_factory=fail_factory,
+        )[1]
+    )
+
+    # 3-preset runner happy path
+    en_o, en_s, ua_o, ua_s, uf_o, uf_s = run_demo_presets(
+        "https://demo.modal.run",
+        DEMO_PAIR.en,
+        DEMO_PAIR.ur,
+        DEMO_PAIR.ur,
+        "Auto",
+        64,
+        False,
+        0.7,
+        0.9,
+        client_factory=FakeApiClient,
+    )
+    assert "English answer" in en_o and "speculative" in en_s
+    assert "اردو" in ua_o and "baseline" in ua_s
+    assert "اردو" in uf_o and "Speedup vs. baseline" in uf_s
