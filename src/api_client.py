@@ -56,7 +56,9 @@ class SpeculativeApiClient:
                     method, url, timeout=self.timeout, **kwargs
                 )
             else:
-                with httpx.Client(timeout=self.timeout) as client:
+                with httpx.Client(
+                    timeout=self.timeout, follow_redirects=True
+                ) as client:
                     resp = client.request(method, url, **kwargs)
             resp.raise_for_status()
             return resp.json()

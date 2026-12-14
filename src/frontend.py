@@ -58,12 +58,16 @@ def format_stats_markdown(
         ratio = s.chars_per_sec / baseline_chars_per_sec
         speedup_line = f" · **Speedup vs. baseline:** `{ratio:.2f}x`"
 
+    accept_part = (
+        f" · `accept_len={s.accept_length:.2f}`" if s.accept_length is not None else ""
+    )
+
     return (
         f"**Router:** `{r.requested_mode}` → **`{path_label}`** "
         f"(lang=`{r.detected_language}`, Arabic-script=`{r.arabic_script_ratio:.0%}`)  \n"
         f"*{r.reason}*  \n"
         f"**Speed:** `{s.tokens_per_sec:.1f} tok/s` · **`{s.chars_per_sec:.1f} chars/s`**"
-        f"{speedup_line}  \n"
+        f"{speedup_line}{accept_part}  \n"
         f"**Output:** `{s.generated_tokens} tokens` · `{s.output_chars} chars` · "
         f"`{s.tokens_per_char:.3f} tok/char` · `{s.latency_seconds:.2f} s` · "
         f"sampling=`{s.sampling_method}`"
@@ -250,9 +254,9 @@ def build_demo(
         with gr.Column(elem_id="app"):
             gr.Markdown(
                 "# English vs. Urdu Speculative Decoding\n"
-                "Live comparison of target-only vs. speculative decoding "
-                "(`Qwen3-0.6B` → `Qwen3-8B`, `enable_thinking=False`, `bf16` on Modal L4) "
-                "with a language-aware router."
+                "Live comparison of vanilla SGLang vs. **SGLang EAGLE-3** "
+                "(`Qwen3-8B` + `AngelSlim/Qwen3-8B_eagle3`, `steps=5, topk=4, draft=8`, "
+                "`bf16` on Modal `A100-40GB`) with a language-aware router."
             )
             with gr.Row():
                 api_url = gr.Textbox(
@@ -263,14 +267,14 @@ def build_demo(
                 )
                 health_btn = gr.Button("Check /health", scale=1)
             health_md = gr.Markdown(
-                "Click **Check /health** to verify the warm Modal L4 container."
+                "Click **Check /health** to verify the Modal SGLang A100 container."
             )
 
             with gr.Row():
                 k_choice = gr.Dropdown(
-                    choices=["Auto", "1", "2", "3", "4"],
+                    choices=["Auto", "5"],
                     value="Auto",
-                    label="Draft length k",
+                    label="EAGLE-3 depth (k)",
                 )
                 max_tokens = gr.Slider(
                     minimum=32,

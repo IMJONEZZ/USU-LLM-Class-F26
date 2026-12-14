@@ -13,15 +13,19 @@ def test_router_modes_and_policy_serialization():
     router = LanguageAwareRouter(DEFAULT_ROUTER_POLICY)
     policy_dict = DEFAULT_ROUTER_POLICY.to_dict()
     assert policy_dict["urdu_script_threshold"] == 0.25
-    assert policy_dict["default_speculative_k"] == 1
+    assert policy_dict["default_speculative_k"] == 5
     assert "en" in policy_dict["rules"]
     assert "ur" in policy_dict["rules"]
 
-    # Under the P1-calibrated eager-HF L4 policy, auto disables speculation for both EN & UR.
+    # Under the P5 SGLang EAGLE-3 policy: auto enables EAGLE-3 for EN, disables for UR.
     en_auto = router.decide("Explain how solar panels work.", mode="auto")
     assert en_auto.detected_language == "en"
-    assert en_auto.resolved_path == "baseline"
-    assert en_auto.k is None
+    assert en_auto.resolved_path == "speculative"
+    assert en_auto.k == 5
+
+    en_auto_override = router.decide("Explain how solar panels work.", mode="auto", k=3)
+    assert en_auto_override.resolved_path == "speculative"
+    assert en_auto_override.k == 3
 
     ur_auto = router.decide("سولر پینل کیسے کام کرتے ہیں؟", mode="auto")
     assert ur_auto.detected_language == "ur"
@@ -33,10 +37,10 @@ def test_router_modes_and_policy_serialization():
     assert en_base.resolved_path == "baseline"
     assert en_base.k is None
 
-    # Explicit speculative uses default_speculative_k or caller override
+    # Explicit speculative uses rule k, default k, or caller override
     en_spec = router.decide("Explain solar panels.", mode="speculative")
     assert en_spec.resolved_path == "speculative"
-    assert en_spec.k == 1
+    assert en_spec.k == 5
 
     ur_spec = router.decide("سولر پینل کیسے کام کرتے ہیں؟", mode="speculative")
     assert ur_spec.resolved_path == "speculative"

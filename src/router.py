@@ -46,35 +46,35 @@ class RouterPolicy:
         }
 
 
-# Calibrated directly from the 12-pair P1 Modal L4 benchmark
-# (Qwen/Qwen3-0.6B -> Qwen/Qwen3-8B, enable_thinking=False, bf16, eager HF).
-# Neither language cleared 1.0x median speedup in eager HF assisted generation, so
-# auto mode honestly disables speculation for both languages while preserving
-# k=1 as the least-overhead default when callers explicitly force mode="speculative".
+# Calibrated directly from the P5 SGLang EAGLE-3 A100-40GB benchmark
+# (Qwen/Qwen3-8B + AngelSlim/Qwen3-8B_eagle3, enable_thinking=False, bf16, tree 5:4:8).
+# English achieves 1.60x speedup (accept_len=2.46, 98.1% t2d vocab coverage), whereas
+# Urdu collapses to 0.70x (accept_len=1.06) because only 18.5% of Urdu output tokens
+# appear in EAGLE-3's 32,000-token t2d draft vocabulary.
 DEFAULT_ROUTER_POLICY = RouterPolicy(
     urdu_script_threshold=0.25,
-    default_speculative_k=1,
+    default_speculative_k=5,
     rules={
         "en": LanguageRouteRule(
-            use_speculative=False,
-            k=None,
-            measured_speedup=0.941,
-            measured_acceptance_rate=0.6668,
+            use_speculative=True,
+            k=5,
+            measured_speedup=1.603,
+            measured_acceptance_rate=0.9808,
             rationale=(
-                "P1 L4 benchmark (n=12): best median speedup was 0.941x at k=1 "
-                "(66.7% acceptance, 2/12 prompts > 1.0x); eager HF draft overhead "
-                "exceeds gains, so target-only baseline is faster."
+                "SGLang EAGLE-3 (steps=5, topk=4, draft=8) on A100-40GB: 1.60x "
+                "speedup (120.4 vs 75.2 tok/s; 646.6 vs 404.2 chars/s), "
+                "accept_len=2.46, 98.1% t2d draft-vocab coverage."
             ),
         ),
         "ur": LanguageRouteRule(
             use_speculative=False,
             k=None,
-            measured_speedup=0.9237,
-            measured_acceptance_rate=0.6037,
+            measured_speedup=0.699,
+            measured_acceptance_rate=0.1853,
             rationale=(
-                "P1 L4 benchmark (n=12): best median speedup was 0.924x at k=1 "
-                "(60.4% acceptance, 0/12 prompts > 1.0x) atop a 3.71x tokens/char "
-                "fertility tax; baseline avoids 7.6%-34.2% extra slowdown."
+                "SGLang EAGLE-3 regresses on Urdu (0.70x speedup, accept_len=1.06) "
+                "because only 18.5% of Urdu output tokens exist in EAGLE-3's 32k "
+                "t2d draft vocab; vanilla SGLang is +44% faster (108.9 vs 75.5 chars/s)."
             ),
         ),
     },

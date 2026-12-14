@@ -1,0 +1,4 @@
+language,condition,n_items,total_completion_tokens,mean_tokens_per_char,agg_tokens_per_sec,median_tokens_per_sec,agg_chars_per_sec,median_chars_per_sec,agg_speedup,agg_chars_speedup,median_speedup,agg_accept_length,mean_accept_length,mean_t2d_vocab_coverage
+en,baseline,80,34520,0.2819,74.8,74.86,312.14,293.84,1.0,1.0,1.0,1.0,1.0,0.9601
+en,eagle3_s3_k1_d4,80,34964,0.2819,108.19,107.16,453.02,433.05,1.4464,1.4513,1.4362,1.9588,2.0185,0.9608
+en,eagle3_s5_k4_d8,80,34420,0.2821,119.12,119.7,497.48,476.46,1.5924,1.5938,1.6087,2.4025,2.452,0.9603

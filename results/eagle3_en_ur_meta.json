@@ -1,0 +1,328 @@
+{
+  "task": "en_ur",
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "gpu_vram_gb": 42.43,
+  "sglang_image": "lmsysorg/sglang:v0.5.2-cu126",
+  "target_model": "Qwen/Qwen3-8B",
+  "draft_model": "AngelSlim/Qwen3-8B_eagle3",
+  "enable_thinking": false,
+  "temperature": 0.0,
+  "batch_size": 1,
+  "max_new_tokens": 180,
+  "repeats": 3,
+  "eagle_configs": [
+    {
+      "name": "eagle3_s1_k1_d2",
+      "spec_steps": 1,
+      "spec_topk": 1,
+      "spec_draft_tokens": 2
+    },
+    {
+      "name": "eagle3_s2_k1_d3",
+      "spec_steps": 2,
+      "spec_topk": 1,
+      "spec_draft_tokens": 3
+    },
+    {
+      "name": "eagle3_s3_k1_d4",
+      "spec_steps": 3,
+      "spec_topk": 1,
+      "spec_draft_tokens": 4
+    },
+    {
+      "name": "eagle3_s5_k4_d8",
+      "spec_steps": 5,
+      "spec_topk": 4,
+      "spec_draft_tokens": 8
+    }
+  ],
+  "t2d_vocab_size": 32000,
+  "baseline_server_info": {
+    "model_path": "Qwen/Qwen3-8B",
+    "speculative_algorithm": null,
+    "speculative_draft_model_path": null,
+    "speculative_num_steps": null,
+    "speculative_eagle_topk": null,
+    "speculative_num_draft_tokens": null,
+    "disable_cuda_graph": false,
+    "attention_backend": null
+  },
+  "eagle3_runs": {
+    "eagle3_s1_k1_d2": {
+      "server_info": {
+        "model_path": "Qwen/Qwen3-8B",
+        "speculative_algorithm": "EAGLE3",
+        "speculative_draft_model_path": "AngelSlim/Qwen3-8B_eagle3",
+        "speculative_num_steps": 1,
+        "speculative_eagle_topk": 1,
+        "speculative_num_draft_tokens": 2,
+        "disable_cuda_graph": false,
+        "attention_backend": null
+      },
+      "meta_keys": [
+        "cached_tokens",
+        "completion_tokens",
+        "e2e_latency",
+        "finish_reason",
+        "id",
+        "prompt_tokens",
+        "spec_verify_ct",
+        "weight_version"
+      ],
+      "metrics_before": {
+        "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 9.083220076302235,
+        "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 1.5909090909090908
+      },
+      "metrics_after": {
+        "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 61.47598842302132,
+        "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 1.05
+      },
+      "log_accepts_tail": [
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.05
+        }
+      ],
+      "cuda_graph_lines": [
+        "[2026-12-14 16:25:55] Decode batch. #running-req: 1, #token: 331, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 61.59, #queue-req: 0, ",
+        "[2026-12-14 16:25:56] Decode batch. #running-req: 1, #token: 209, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 43.43, #queue-req: 0, ",
+        "[2026-12-14 16:25:57] Decode batch. #running-req: 1, #token: 249, token usage: 0.00, accept len: 1.00, cuda graph: True, gen throughput (token/s): 58.58, #queue-req: 0, ",
+        "[2026-12-14 16:25:58] Decode batch. #running-req: 1, #token: 289, token usage: 0.00, accept len: 1.00, cuda graph: True, gen throughput (token/s): 58.43, #queue-req: 0, ",
+        "[2026-12-14 16:25:58] Decode batch. #running-req: 1, #token: 331, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 61.48, #queue-req: 0, "
+      ]
+    },
+    "eagle3_s2_k1_d3": {
+      "server_info": {
+        "model_path": "Qwen/Qwen3-8B",
+        "speculative_algorithm": "EAGLE3",
+        "speculative_draft_model_path": "AngelSlim/Qwen3-8B_eagle3",
+        "speculative_num_steps": 2,
+        "speculative_eagle_topk": 1,
+        "speculative_num_draft_tokens": 3,
+        "disable_cuda_graph": false,
+        "attention_backend": null
+      },
+      "meta_keys": [
+        "cached_tokens",
+        "completion_tokens",
+        "e2e_latency",
+        "finish_reason",
+        "id",
+        "prompt_tokens",
+        "spec_verify_ct",
+        "weight_version"
+      ],
+      "metrics_before": {
+        "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 13.858242042070408,
+        "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 1.7555555555555555
+      },
+      "metrics_after": {
+        "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 60.697506523454656,
+        "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 1.05
+      },
+      "log_accepts_tail": [
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.05
+        }
+      ],
+      "cuda_graph_lines": [
+        "[2026-12-14 16:29:27] Decode batch. #running-req: 1, #token: 331, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 60.54, #queue-req: 0, ",
+        "[2026-12-14 16:29:28] Decode batch. #running-req: 1, #token: 209, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 42.77, #queue-req: 0, ",
+        "[2026-12-14 16:29:29] Decode batch. #running-req: 1, #token: 249, token usage: 0.00, accept len: 1.00, cuda graph: True, gen throughput (token/s): 57.75, #queue-req: 0, ",
+        "[2026-12-14 16:29:30] Decode batch. #running-req: 1, #token: 289, token usage: 0.00, accept len: 1.00, cuda graph: True, gen throughput (token/s): 57.75, #queue-req: 0, ",
+        "[2026-12-14 16:29:30] Decode batch. #running-req: 1, #token: 331, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 60.70, #queue-req: 0, "
+      ]
+    },
+    "eagle3_s3_k1_d4": {
+      "server_info": {
+        "model_path": "Qwen/Qwen3-8B",
+        "speculative_algorithm": "EAGLE3",
+        "speculative_draft_model_path": "AngelSlim/Qwen3-8B_eagle3",
+        "speculative_num_steps": 3,
+        "speculative_eagle_topk": 1,
+        "speculative_num_draft_tokens": 4,
+        "disable_cuda_graph": false,
+        "attention_backend": null
+      },
+      "meta_keys": [
+        "cached_tokens",
+        "completion_tokens",
+        "e2e_latency",
+        "finish_reason",
+        "id",
+        "prompt_tokens",
+        "spec_verify_ct",
+        "weight_version"
+      ],
+      "metrics_before": {
+        "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 15.167666862898207,
+        "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 1.7777777777777777
+      },
+      "metrics_after": {
+        "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 58.34713591559742,
+        "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 1.05
+      },
+      "log_accepts_tail": [
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.05
+        }
+      ],
+      "cuda_graph_lines": [
+        "[2026-12-14 16:33:01] Decode batch. #running-req: 1, #token: 331, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 58.23, #queue-req: 0, ",
+        "[2026-12-14 16:33:02] Decode batch. #running-req: 1, #token: 209, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 41.16, #queue-req: 0, ",
+        "[2026-12-14 16:33:03] Decode batch. #running-req: 1, #token: 249, token usage: 0.00, accept len: 1.00, cuda graph: True, gen throughput (token/s): 55.53, #queue-req: 0, ",
+        "[2026-12-14 16:33:03] Decode batch. #running-req: 1, #token: 289, token usage: 0.00, accept len: 1.00, cuda graph: True, gen throughput (token/s): 55.55, #queue-req: 0, ",
+        "[2026-12-14 16:33:04] Decode batch. #running-req: 1, #token: 331, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 58.35, #queue-req: 0, "
+      ]
+    },
+    "eagle3_s5_k4_d8": {
+      "server_info": {
+        "model_path": "Qwen/Qwen3-8B",
+        "speculative_algorithm": "EAGLE3",
+        "speculative_draft_model_path": "AngelSlim/Qwen3-8B_eagle3",
+        "speculative_num_steps": 5,
+        "speculative_eagle_topk": 4,
+        "speculative_num_draft_tokens": 8,
+        "disable_cuda_graph": false,
+        "attention_backend": null
+      },
+      "meta_keys": [
+        "cached_tokens",
+        "completion_tokens",
+        "e2e_latency",
+        "finish_reason",
+        "id",
+        "prompt_tokens",
+        "spec_verify_ct",
+        "weight_version"
+      ],
+      "metrics_before": {
+        "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 16.38586080117167,
+        "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 1.8666666666666667
+      },
+      "metrics_after": {
+        "sglang:gen_throughput{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 54.780148024443406,
+        "sglang:spec_accept_length{engine_type=\"unified\",model_name=\"Qwen/Qwen3-8B\",pp_rank=\"0\",tp_rank=\"0\"}": 1.1
+      },
+      "log_accepts_tail": [
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.1
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.1
+        },
+        {
+          "accept_len": 1.05
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.0
+        },
+        {
+          "accept_len": 1.1
+        }
+      ],
+      "cuda_graph_lines": [
+        "[2026-12-14 16:36:50] Decode batch. #running-req: 1, #token: 333, token usage: 0.00, accept len: 1.10, cuda graph: True, gen throughput (token/s): 54.75, #queue-req: 0, ",
+        "[2026-12-14 16:36:51] Decode batch. #running-req: 1, #token: 209, token usage: 0.00, accept len: 1.05, cuda graph: True, gen throughput (token/s): 38.43, #queue-req: 0, ",
+        "[2026-12-14 16:36:52] Decode batch. #running-req: 1, #token: 249, token usage: 0.00, accept len: 1.00, cuda graph: True, gen throughput (token/s): 49.88, #queue-req: 0, ",
+        "[2026-12-14 16:36:53] Decode batch. #running-req: 1, #token: 289, token usage: 0.00, accept len: 1.00, cuda graph: True, gen throughput (token/s): 49.84, #queue-req: 0, ",
+        "[2026-12-14 16:36:54] Decode batch. #running-req: 1, #token: 333, token usage: 0.00, accept len: 1.10, cuda graph: True, gen throughput (token/s): 54.78, #queue-req: 0, "
+      ]
+    }
+  }
+}

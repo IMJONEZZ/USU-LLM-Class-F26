@@ -47,6 +47,7 @@ class GenerationStats(BaseModel):
     chars_per_sec: float
     tokens_per_char: float
     sampling_method: str
+    accept_length: float | None = None
 
 
 class GenerateResponse(BaseModel):

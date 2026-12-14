@@ -33,7 +33,16 @@ def main() -> None:
 
     cases = [
         (
-            "EN auto (greedy)",
+            "EN baseline (greedy)",
+            {
+                "prompt": "Explain in two sentences how solar panels generate electricity.",
+                "mode": "baseline",
+                "max_new_tokens": args.max_new_tokens,
+                "do_sample": False,
+            },
+        ),
+        (
+            "EN auto -> EAGLE-3 (greedy)",
             {
                 "prompt": "Explain in two sentences how solar panels generate electricity.",
                 "mode": "auto",
@@ -42,17 +51,7 @@ def main() -> None:
             },
         ),
         (
-            "EN speculative k=1 (greedy)",
-            {
-                "prompt": "Explain in two sentences how solar panels generate electricity.",
-                "mode": "speculative",
-                "k": 1,
-                "max_new_tokens": args.max_new_tokens,
-                "do_sample": False,
-            },
-        ),
-        (
-            "UR auto (greedy)",
+            "UR auto -> Vanilla baseline (greedy)",
             {
                 "prompt": "دو جملوں میں بتائیں کہ سولر پینل بجلی کیسے بناتے ہیں۔",
                 "mode": "auto",
@@ -61,11 +60,11 @@ def main() -> None:
             },
         ),
         (
-            "UR speculative k=2 (nucleus sampling)",
+            "UR forced EAGLE-3 (nucleus sampling)",
             {
                 "prompt": "دو جملوں میں بتائیں کہ سولر پینل بجلی کیسے بناتے ہیں۔",
                 "mode": "speculative",
-                "k": 2,
+                "k": 5,
                 "max_new_tokens": args.max_new_tokens,
                 "do_sample": True,
                 "temperature": 0.7,
@@ -81,7 +80,7 @@ def main() -> None:
             f"path={resp.routing.resolved_path} (k={resp.routing.k}) | "
             f"lang={resp.routing.detected_language} ({resp.routing.arabic_script_ratio:.0%}) | "
             f"tok/s={resp.stats.tokens_per_sec} | chars/s={resp.stats.chars_per_sec} | "
-            f"tok/ch={resp.stats.tokens_per_char} | sampling={resp.stats.sampling_method}"
+            f"accept_len={resp.stats.accept_length} | sampling={resp.stats.sampling_method}"
         )
         print(f"reason: {resp.routing.reason}")
         print(f"text: {resp.text[:220]}")

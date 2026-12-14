@@ -31,6 +31,7 @@ class RawGenerationOutput:
     prompt_tokens: int
     generated_tokens: int
     latency_seconds: float
+    accept_length: float | None = None
 
 
 class SpeculativeRuntime(Protocol):
@@ -73,8 +74,8 @@ def create_app(
     app = FastAPI(
         title="English vs. Urdu Speculative Decoding API",
         description=(
-            "Language-aware speculative decoding service backed by "
-            "Qwen3-0.6B (draft) and Qwen3-8B (target)."
+            "Language-aware speculative decoding service backed by SGLang + "
+            "Qwen3-8B and AngelSlim EAGLE-3 (steps=5, topk=4, draft=8)."
         ),
         version="1.0.0",
     )
@@ -136,6 +137,11 @@ def create_app(
                     do_sample=request.do_sample,
                     temperature=request.temperature,
                     top_p=request.top_p,
+                ),
+                accept_length=(
+                    round(raw.accept_length, 3)
+                    if raw.accept_length is not None
+                    else None
                 ),
             ),
             routing=decision,

@@ -44,6 +44,7 @@ def _make_response(
             chars_per_sec=round(chars / latency, 2),
             tokens_per_char=round(tokens / chars, 4),
             sampling_method="greedy",
+            accept_length=2.46 if path == "speculative" else None,
         ),
         routing=RouterDecisionInfo(
             requested_mode=mode,  # type: ignore[arg-type]

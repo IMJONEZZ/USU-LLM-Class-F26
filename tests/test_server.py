@@ -50,6 +50,7 @@ class FakeRuntime:
             prompt_tokens=25,
             generated_tokens=10,
             latency_seconds=0.2,
+            accept_length=2.45 if use_speculative else None,
         )
 
 
@@ -64,7 +65,7 @@ def test_health_and_generate_auto_routing():
     assert body["target_model"] == "Qwen/Qwen2.5-3B-Instruct"
     assert "rules" in body["router_policy"]
 
-    # English prompt in auto mode -> baseline under P1-calibrated eager HF policy
+    # English prompt in auto mode -> speculative EAGLE-3 under P5 SGLang policy
     en_resp = client.post(
         "/generate",
         json={"prompt": "Explain solar panels.", "mode": "auto", "max_new_tokens": 64},
@@ -72,8 +73,10 @@ def test_health_and_generate_auto_routing():
     assert en_resp.status_code == 200
     en_data = en_resp.json()
     assert en_data["routing"]["detected_language"] == "en"
-    assert en_data["routing"]["resolved_path"] == "baseline"
+    assert en_data["routing"]["resolved_path"] == "speculative"
+    assert en_data["routing"]["k"] == 5
     assert en_data["stats"]["sampling_method"] == "greedy"
+    assert en_data["stats"]["accept_length"] == 2.45
     assert runtime.calls[-1]["system_prompt"] == SYSTEM_PROMPTS["en"]
 
     # Explicit speculative request invokes draft model with pinned k
