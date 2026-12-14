@@ -15,7 +15,7 @@ from src.api_client import SpeculativeApiClient, SpeculativeApiError
 from src.prompts import BENCHMARK_PROMPTS, PromptPair
 from src.schemas import DecodingMode, GenerateResponse, HealthResponse
 
-DEFAULT_SERVER_NAME = "127.0.0.1"
+DEFAULT_SERVER_NAME = "0.0.0.0"
 DEFAULT_SERVER_PORT = 7860
 DEFAULT_API_URL = (
     "https://shahzad-talha202--urdu-speculative-api-speculativeservic-f300e1."
@@ -698,12 +698,14 @@ def build_demo(
 
 
 def main() -> None:  # pragma: no cover
-    """Launch the local Gradio UI pointing at ``MODAL_API_URL``."""
+    """Launch the Gradio UI pointing at ``MODAL_API_URL``."""
     default_url = os.environ.get("MODAL_API_URL", DEFAULT_API_URL)
     build_demo(default_url).launch(
         server_name=os.environ.get("GRADIO_SERVER_NAME", DEFAULT_SERVER_NAME),
         server_port=int(os.environ.get("GRADIO_SERVER_PORT", DEFAULT_SERVER_PORT)),
         css=CSS,
+        strict_cors=False,
+        ssr_mode=False,
     )
 
 

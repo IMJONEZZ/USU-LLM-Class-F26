@@ -183,3 +183,6 @@ cython_debug/
 # Transient run logs / exit codes
 results/*.log
 results/*.rc
+
+# Local figure export bundle for slide upload
+slides_figures/

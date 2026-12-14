@@ -9,6 +9,21 @@ An empirical benchmark, draft-vocabulary audit, Modal FastAPI serving pipeline, 
 
 ---
 
+## Try It Yourself
+
+* **Live Gradio Demo (temporary Cloudflare tunnel during the presentation):** https://terminology-chemicals-lion-cited.trycloudflare.com
+  *(Temporary quick tunnel; after the presentation this will be replaced by a permanent CPU-only Gradio endpoint hosted on Modal.)*
+* **Deployed Modal FastAPI URL (`A100-40GB`, dual SGLang Vanilla + EAGLE-3):** https://shahzad-talha202--urdu-speculative-api-speculativeservic-f300e1.us-east.modal.run
+  *(Kept warm during the live demo; scaled back to `min_containers=0` afterward to avoid idle GPU charges — the first request after idle takes ~2–3 minutes for cold start while both SGLang backends initialize.)*
+
+```bash
+curl -s -X POST https://shahzad-talha202--urdu-speculative-api-speculativeservic-f300e1.us-east.modal.run/generate \
+  -H "Content-Type: application/json" \
+  -d '{"prompt":"Explain in simple terms how solar panels turn sunlight into electricity.","mode":"auto","max_new_tokens":160,"do_sample":false}'
+```
+
+---
+
 ## Summary of Findings
 
 | Finding | Measured Evidence |
